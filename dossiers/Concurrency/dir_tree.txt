@@ -1,0 +1,11 @@
+﻿.github
+.github\workflows
+cmake
+cmake\modules
+examples
+examples\map_benchmark
+examples\simple
+include
+include\concurrency
+tests
+tools

@@ -1,0 +1,10 @@
+﻿.github
+.github\workflows
+examples
+include
+include\bw
+include\bw\sqlitemap
+test
+test\catch2
+test\catch2\unit_tests
+tools

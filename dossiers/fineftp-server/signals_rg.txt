@@ -1,0 +1,88 @@
+﻿C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\README.md:32:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\README.md:45:// Start the FTP Server with a thread-pool size of 4.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\README.md:49:for (;;) std::this_thread::sleep_for(std::chrono::milliseconds(100));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\cmake\fineftpConfig.cmake.in:4:find_dependency(Threads)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\CMakeLists.txt:13:find_package(Threads REQUIRED)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\CMakeLists.txt:71:Threads::Threads
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\CMakeLists.txt:92:-Wall -Wextra>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\include\fineftp\server.h:150:* @param thread_count: The size of the thread pool to use. Must not be 0.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\include\fineftp\server.h:154:FINEFTP_EXPORT bool start(size_t thread_count = 1);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\filesystem.cpp:7:#include <mutex> // IWYU pragma: keep
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\filesystem.cpp:208:static std::mutex mtx;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\filesystem.cpp:210:std::lock_guard<std::mutex> lock(mtx);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\filesystem.cpp:322:static std::mutex mtx;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\filesystem.cpp:324:std::lock_guard<std::mutex> lock(mtx);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\server.cpp:44:bool FtpServer::start(size_t thread_count)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\server.cpp:46:assert(thread_count > 0);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\server.cpp:47:return ftp_server_->start(thread_count);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\server_impl.cpp:8:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\server_impl.cpp:44:bool FtpServerImpl::start(size_t thread_count)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\server_impl.cpp:109:for (size_t i = 0; i < thread_count; i++)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\server_impl.cpp:111:thread_pool_.emplace_back([this] {io_context_.run(); });
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\server_impl.cpp:120:for (std::thread& thread : thread_pool_)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\server_impl.cpp:122:thread.join();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\server_impl.cpp:124:thread_pool_.clear();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\server_impl.h:3:#include <atomic>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\server_impl.h:8:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\server_impl.h:38:bool start(size_t thread_count = 1);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\server_impl.h:57:std::vector<std::thread> thread_pool_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\server_impl.h:61:std::atomic<int> open_connection_count_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\user_database.cpp:4:#include <mutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\user_database.cpp:26:const std::lock_guard<decltype(database_mutex_)> database_lock(database_mutex_);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\user_database.cpp:65:const std::lock_guard<decltype(database_mutex_)> database_lock(database_mutex_);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\user_database.h:3:#include <mutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\user_database.h:25:mutable std::mutex                              database_mutex_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\unix\file_man.cpp:9:#include <mutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\unix\file_man.cpp:20:std::mutex                                         guard;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\unix\file_man.cpp:31:const std::lock_guard<std::mutex> lock{guard};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\unix\file_man.cpp:41:const std::lock_guard<std::mutex> lock{guard};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\unix\file_man.h:19:/// @note The implementation is NOT thread safe!
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\win32\file_man.cpp:9:#include <mutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\win32\file_man.cpp:28:std::mutex                                               guard;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\win32\file_man.cpp:44:const std::lock_guard<std::mutex> lock{guard};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\win32\file_man.cpp:69:const std::lock_guard<std::mutex> lock{guard};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\fineftp-server\src\win32\file_man.h:18:/// @note The implementation is NOT thread safe!
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\samples\fineftp_example\src\main.cpp:5:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\samples\fineftp_example\src\main.cpp:26:// Start the FTP server with 4 threads. More threads will increase the
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\samples\fineftp_example\src\main.cpp:33:std::this_thread::sleep_for(std::chrono::milliseconds(100));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\samples\integration_test\CMakeLists.txt:5:set(CMAKE_CXX_STANDARD 14)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\CMakeLists.txt:5:find_package(Threads REQUIRED)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\CMakeLists.txt:29:target_compile_features(${PROJECT_NAME} PRIVATE cxx_std_17)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:16:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:243:std::vector<std::thread> threads;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:244:threads.reserve(num_clients);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:247:threads.emplace_back([&, i]() {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:253:for (auto& thread : threads)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:255:thread.join();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:268:std::vector<std::thread> threads;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:269:threads.reserve(num_clients);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:272:threads.emplace_back([&, i]() {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:278:for (auto& thread : threads)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:280:thread.join();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:284:std::this_thread::sleep_for(std::chrono::milliseconds(100));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:365:std::vector<std::thread> threads;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:366:threads.reserve(num_clients);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:369:threads.emplace_back([&, i]() {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:404:for (auto& thread : threads)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:406:thread.join();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:469:std::vector<std::thread> threads;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:470:threads.reserve(num_clients);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:473:threads.emplace_back([&, i]() {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:525:std::this_thread::sleep_for(std::chrono::milliseconds(100));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:536:for (auto& thread : threads)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:538:thread.join();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:601:std::vector<std::thread> threads;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:602:threads.reserve(num_clients);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:605:threads.emplace_back([&, i]() {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:637:for (auto& thread : threads)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:639:thread.join();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:711:std::vector<std::thread> threads;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:712:threads.reserve(num_clients);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:715:threads.emplace_back([&, i]() {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:743:for (auto& thread : threads)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:745:thread.join();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:831:std::vector<std::thread> threads;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:832:threads.reserve(num_clients);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:835:threads.emplace_back([&, i]() {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:866:for (auto& thread : threads)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\fineftp-server\tests\fineftp_test\src\fineftp_stresstest.cpp:868:thread.join();

@@ -1,0 +1,210 @@
+{
+    "version": 6,
+    "cmakeMinimumRequired": {
+        "major": 3,
+        "minor": 21,
+        "patch": 0
+    },
+    "configurePresets": [
+        {
+            "name": "base",
+            "hidden": true,
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/build/${presetName}",
+            "cacheVariables": {
+                "CMAKE_CXX_STANDARD": "17",
+                "CMAKE_CXX_STANDARD_REQUIRED": "ON",
+                "CMAKE_CXX_EXTENSIONS": "OFF",
+                "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
+            }
+        },
+        {
+            "name": "vcpkg-base",
+            "hidden": true,
+            "inherits": "base",
+            "toolchainFile": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake",
+            "cacheVariables": {
+                "VCPKG_TARGET_TRIPLET": "x64-windows"
+            }
+        },
+        {
+            "name": "windows-msvc-debug",
+            "displayName": "Windows MSVC Debug",
+            "description": "Debug build with MSVC on Windows",
+            "inherits": "vcpkg-base",
+            "architecture": {
+                "value": "x64",
+                "strategy": "external"
+            },
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Debug",
+                "CMAKE_MSVC_RUNTIME_LIBRARY": "MultiThreadedDebugDLL"
+            },
+            "vendor": {
+                "microsoft.com/VisualStudioSettings/CMake/1.0": {
+                    "hostOS": ["Windows"]
+                }
+            }
+        },
+        {
+            "name": "windows-msvc-release",
+            "displayName": "Windows MSVC Release",
+            "description": "Release build with MSVC on Windows",
+            "inherits": "vcpkg-base",
+            "architecture": {
+                "value": "x64",
+                "strategy": "external"
+            },
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Release",
+                "CMAKE_MSVC_RUNTIME_LIBRARY": "MultiThreadedDLL"
+            }
+        },
+        {
+            "name": "windows-msvc-relwithdebinfo",
+            "displayName": "Windows MSVC RelWithDebInfo",
+            "description": "Release with debug info for profiling",
+            "inherits": "vcpkg-base",
+            "architecture": {
+                "value": "x64",
+                "strategy": "external"
+            },
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+                "CMAKE_MSVC_RUNTIME_LIBRARY": "MultiThreadedDLL"
+            }
+        },
+        {
+            "name": "windows-msvc-asan",
+            "displayName": "Windows MSVC + AddressSanitizer",
+            "description": "Debug build with Address Sanitizer enabled",
+            "inherits": "windows-msvc-debug",
+            "cacheVariables": {
+                "CMAKE_CXX_FLAGS": "/fsanitize=address /Zi",
+                "CMAKE_C_FLAGS": "/fsanitize=address /Zi",
+                "CMAKE_EXE_LINKER_FLAGS": "/DEBUG"
+            }
+        },
+        {
+            "name": "windows-no-vcpkg",
+            "displayName": "Windows MSVC (No vcpkg)",
+            "description": "For repos with bundled dependencies",
+            "inherits": "base",
+            "architecture": {
+                "value": "x64",
+                "strategy": "external"
+            },
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Release",
+                "CMAKE_MSVC_RUNTIME_LIBRARY": "MultiThreadedDLL"
+            }
+        },
+        {
+            "name": "default",
+            "displayName": "Default (Release)",
+            "description": "Default preset for quick builds",
+            "inherits": "windows-msvc-release"
+        }
+    ],
+    "buildPresets": [
+        {
+            "name": "debug",
+            "displayName": "Debug Build",
+            "configurePreset": "windows-msvc-debug",
+            "configuration": "Debug"
+        },
+        {
+            "name": "release",
+            "displayName": "Release Build",
+            "configurePreset": "windows-msvc-release",
+            "configuration": "Release"
+        },
+        {
+            "name": "relwithdebinfo",
+            "displayName": "RelWithDebInfo Build",
+            "configurePreset": "windows-msvc-relwithdebinfo",
+            "configuration": "RelWithDebInfo"
+        },
+        {
+            "name": "asan",
+            "displayName": "ASAN Build",
+            "configurePreset": "windows-msvc-asan",
+            "configuration": "Debug"
+        },
+        {
+            "name": "default",
+            "displayName": "Default Build",
+            "configurePreset": "default",
+            "configuration": "Release"
+        }
+    ],
+    "testPresets": [
+        {
+            "name": "debug",
+            "displayName": "Debug Tests",
+            "configurePreset": "windows-msvc-debug",
+            "output": {
+                "outputOnFailure": true,
+                "verbosity": "default"
+            },
+            "execution": {
+                "noTestsAction": "ignore",
+                "stopOnFailure": false
+            }
+        },
+        {
+            "name": "release",
+            "displayName": "Release Tests",
+            "configurePreset": "windows-msvc-release",
+            "output": {
+                "outputOnFailure": true
+            },
+            "execution": {
+                "noTestsAction": "ignore"
+            }
+        },
+        {
+            "name": "default",
+            "displayName": "Default Tests",
+            "configurePreset": "default",
+            "output": {
+                "outputOnFailure": true
+            },
+            "execution": {
+                "noTestsAction": "ignore"
+            }
+        }
+    ],
+    "workflowPresets": [
+        {
+            "name": "full-debug",
+            "displayName": "Full Debug Workflow",
+            "description": "Configure, build, and test in Debug mode",
+            "steps": [
+                { "type": "configure", "name": "windows-msvc-debug" },
+                { "type": "build", "name": "debug" },
+                { "type": "test", "name": "debug" }
+            ]
+        },
+        {
+            "name": "full-release",
+            "displayName": "Full Release Workflow",
+            "description": "Configure, build, and test in Release mode",
+            "steps": [
+                { "type": "configure", "name": "windows-msvc-release" },
+                { "type": "build", "name": "release" },
+                { "type": "test", "name": "release" }
+            ]
+        },
+        {
+            "name": "default",
+            "displayName": "Default Workflow",
+            "description": "Quick build and test",
+            "steps": [
+                { "type": "configure", "name": "default" },
+                { "type": "build", "name": "default" },
+                { "type": "test", "name": "default" }
+            ]
+        }
+    ]
+}

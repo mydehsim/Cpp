@@ -1,0 +1,662 @@
+﻿C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\CMakeLists.txt:105:set(VGC_PEDANTIC_COMPILE_FLAGS -Wall -Wextra -Wshadow=compatible-local)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\CMakeLists.txt:107:set(VGC_PEDANTIC_COMPILE_FLAGS -Wall -Wextra)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\CMakeLists.txt:113:set(VGC_PEDANTIC_COMPILE_FLAGS -Wall -Wextra -Wshadow)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\CMakeLists.txt:129:set(CMAKE_CXX_STANDARD 17)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\CMakeLists.txt:285:set(VGC_QT_CORE Qt::Core)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\CMakeLists.txt:286:set(VGC_QT_GUI Qt::Gui)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\CMakeLists.txt:287:set(VGC_QT_WIDGETS Qt::Widgets)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\CMakeLists.txt:288:set(VGC_QT_SVG Qt::Svg)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\CMakeLists.txt:289:set(VGC_QT_OPENGL Qt::OpenGL)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\CMakeLists.txt:290:set(VGC_QT_OPENGLWIDGETS Qt::OpenGLWidgets)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\cppstyleguide.md:7:VGC uses clang-format to automatically format the code. See the `.clang-format` file in the `libs` and `apps` directory. We recommend to set up your IDE such that it automatically calls `clang-format` on save.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\cppstyleguide.md:36:Note that clang-format reorders automatically, so make sure to separate groups by a blank line even
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\cppstyleguide.md:303:with `// clang-format off` and `// clang-format on`.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\cppstyleguide.md:399:formatted with `clang-format`, so use `clang-format off` whenever relevant.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\cppstyleguide.md:449:- [Reddit thread 1](https://www.reddit.com/r/cpp/comments/ml73y3/arthur_odwyer_static_constexpr_unsigned_long_is/)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\cppstyleguide.md:450:- [Reddit thread 2](https://www.reddit.com/r/cpp/comments/12w0k42/is_there_an_accepted_way_to_order_qualifiers/)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\cppstyleguide.md:457:- storage: `extern`, `static`, `inline`, `thread_local`
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\README.md:167:Note: You can change `--parallel 8` to `--parallel <n>` where `<n>` is the number of desired thread. A reasonable number is "CPU cores + 2".
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\README.md:191:Note 2: You can change `--parallel 8` to `--parallel <n>` where `<n>` is the number of desired thread. A reasonable number is "CPU cores + 2".
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\.github\workflows\clang-format-check.yml:1:name: Clang-Format
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\.github\workflows\clang-format-check.yml:14:- name: Run clang-format
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\.github\workflows\clang-format-check.yml:16:clang-format --version
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\.github\workflows\clang-format-check.yml:18:find . -iname '*.h' -o -iname '*.cpp' | xargs clang-format -i
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\.github\workflows\clang-format-check.yml:21:find . -iname '*.h' -o -iname '*.cpp' | xargs clang-format -i
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\.github\workflows\clang-format-comment.yml:1:name: Clang-Format Comment
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\.github\workflows\clang-format-comment.yml:5:workflows: ["Clang-Format"]
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\.github\workflows\clang-format-comment.yml:50:+ "1. manually modify and/or call `clang-format -i somefile.cpp` on the files with non-conforming style, or\n"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\.github\workflows\clang-format-comment.yml:53:+ "If clang-format makes your code ugly, it can usually be solved with minimal refactoring, such as using temporary variables or helper functions to make lines of code shorter. "
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\.github\workflows\clang-format-comment.yml:54:+ "For a better user experience, we recommend to configure your IDE such that clang-format is automatically called on save, or via a dedicated shortcut. "
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\apps\uitest\main.cpp:144:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\apps\uitest\main.cpp:155:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\app\api.h:28:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\app\canvasapplication.cpp:163:messageBox.setTextFormat(Qt::RichText); // makes the links clickable
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\app\nativemenubar.cpp:203:qAction->setShortcutContext(Qt::ApplicationShortcut); // XXX required?
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\app\nativemenubar.cpp:212:Qt::Key key = static_cast<Qt::Key>(shortcut.key());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\app\nativemenubar.cpp:213:Qt::KeyboardModifiers keyboardModifiers = toQt(shortcut.modifierKeys());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\app\qtwidgetsapplication.cpp:97:static void setAttribute(Qt::ApplicationAttribute attribute, bool on = true) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\app\qtwidgetsapplication.cpp:166:setAttribute(Qt::AA_ShareOpenGLContexts);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\app\qtwidgetsapplication.cpp:168:setAttribute(Qt::AA_SynthesizeMouseForUnhandledTabletEvents, false);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\app\qtwidgetsapplication.cpp:182:setAttribute(Qt::AA_DisableHighDpiScaling, true);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\canvas\api.h:28:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\canvas\debugdraw.cpp:41:std::lock_guard<std::mutex> lockDebugDraws() {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\canvas\debugdraw.cpp:42:static std::mutex mutex;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\canvas\debugdraw.cpp:43:return std::lock_guard<std::mutex>(mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\canvas\debugdraw.h:20:#include <mutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\canvas\debugdraw.h:66:std::lock_guard<std::mutex> lockDebugDraws();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\api.h:28:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\arithmetic.cpp:24:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\arithmetic.cpp:28:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\arithmetic.cpp:40:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\arithmetic.cpp:46:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\arithmetic.h:478:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\arithmetic.h:489:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\arithmetic.h:573:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\arithmetic.h:691:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\arithmetic.h:1239:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\arithmetic.h:1242:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\arithmetic.h:1432:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\arithmetic.h:1436:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\color.h:301:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\color.h:309:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\colors.h:30:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\colors.h:37:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\defs.h:143:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\defs.h:146:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\dll.h:237:/// // clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\dll.h:382:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\enum.cpp:99:static std::mutex* mutex = new std::mutex();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\enum.cpp:102:std::lock_guard<std::mutex> lock(*mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\enum.h:588:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\enum.h:702:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\exceptions.h:120:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\exceptions.h:123:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\exceptions.h:275:/// 4. Graphical user input: This should always be sanitized by code handling
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\flags.h:77:/// `hasAny(flags)`, `hasAll(flags)`, and `clear()`.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\flags.h:150:/// `hasAll()` or `hasAny()` for better readability.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\flags.h:172:constexpr bool hasAny(Flags flags) const noexcept {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\history.cpp:28:// XXX make this thread-safe ?
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\id.cpp:19:#include <atomic>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\id.cpp:25:using AtomicId = std::atomic<Id>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\id.cpp:27:AtomicId lastId = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\id.cpp:29:static_assert(AtomicId::is_always_lock_free);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\logging.h:24:#include <mutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\logging.h:155:std::lock_guard<std::mutex> lock(self->mutex_);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\logging.h:163:std::mutex mutex_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\logging.h:178:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\logging.h:191:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\object.cpp:517:// implementation avoids the following clang-tidy false positive warning:
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\object.h:2375:/// store in non-local scope (possibly enforced via clang-tidy).
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\preprocessor.h:20:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\preprocessor.h:454:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\profile.cpp:21:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\profile.cpp:52:std::string generateThreadName() {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\profile.cpp:54:ss << std::this_thread::get_id();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\profile.cpp:62:std::string threadName;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\profile.cpp:67:threadName = generateThreadName();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\profile.cpp:72:thread_local ProfilerGlobals g;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\profile.cpp:104:void printThreadName(std::string& out, const std::string& threadName) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\profile.cpp:105:out.append("[Thread ");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\profile.cpp:106:out.append(threadName);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\profile.cpp:173:printThreadName(out, g.threadName);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\profile.h:68:/// [Thread 12216]
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\random.cpp:21:// Instanciates one random_device per thread.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\random.cpp:24:thread_local std::random_device randomDevice_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\random.h:48:// This simply calls operator() on a thread-local instance of std::random_device.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\span.h:647:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\span.h:650:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\stringid.cpp:19:#include <mutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\stringid.cpp:34:// intentionally "leak" the pool (and its mutex) to allow other objects
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\stringid.cpp:51:// https://www.reddit.com/r/cpp/comments/7j3s46/threadsafe_leaky_singleton/dr3scmq/
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\stringid.cpp:53:static std::mutex* mutex = new std::mutex;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\stringid.cpp:56:std::lock_guard<std::mutex> lock(*mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\stringid.h:47:/// a lookup in the global pool and a mutex lock for thread safety.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\stringid.h:102:/// and even thread-safe since C++11. See the following for details:
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\templateutil.h:47:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\templateutil.h:1070:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\detail\signal.cpp:25:// XXX make this thread-safe ?
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\detail\signal.cpp:33:thread_local Object* emitter = nullptr;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\detail\signal.cpp:38:// XXX make this thread-safe ?
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\detail\signal.cpp:43:// XXX make this thread-safe ?
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\detail\signal.cpp:51:// thread-local value
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\detail\signal.h:46:/// For now, the VGC signal-slot mechanism is not thread-safe.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\detail\signal.h:1192:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\detail\signal.h:1212:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\detail\signal.h:1214:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\detail\signal.h:1231:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\tests\test_arithmetic.cpp:537:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\tests\test_arithmetic.cpp:587:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\tests\test_flags.cpp:130:EXPECT_TRUE(x.hasAny(MyEnum::FooBar));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\tests\test_flags.cpp:139:EXPECT_TRUE(x.hasAny(MyEnum::FooBar));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\tests\test_flags.cpp:148:EXPECT_TRUE(x.hasAny(MyEnum::FooBar));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\tests\test_format.cpp:380:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\tests\test_format.cpp:425:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\tests\test_format.cpp:429:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\tests\test_format.cpp:650:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\tests\test_preprocessor.cpp:53:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\tests\test_preprocessor.cpp:68:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\tests\test_preprocessor.cpp:94:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\tests\test_preprocessor.cpp:109:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\tests\test_zero.cpp:23:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\tests\test_zero.cpp:143:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\wraps\signal.h:246:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\core\wraps\signal.h:251:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\dom\api.h:28:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\dom\attribute.cpp:71:authored, but authoring is cleared later, possibly in another thread?
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\dom\element.cpp:105:// TODO: implement Document::sanitizeNewId(id)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\dom\node.cpp:157:// TODO: record atomic operations
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\dom\operation.cpp:187:// XXX make this thread-safe ?
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\dom\path.h:58:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\dom\path.h:66:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\dom\path.h:71:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\dom\path.h:76:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\dom\schema.cpp:103:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\dom\schema.cpp:144:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\dom\value.cpp:19:#include <mutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\dom\value.cpp:48:static std::mutex* mutex = new std::mutex();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\dom\value.cpp:51:std::lock_guard<std::mutex> lock(*mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\dom\tests\test_value.cpp:24:thread_local size_t numDefaultConstruct = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\dom\tests\test_value.cpp:25:thread_local size_t numCopyConstruct = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\dom\tests\test_value.cpp:26:thread_local size_t numMoveConstruct = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\dom\tests\test_value.cpp:27:thread_local size_t numCopyAssign = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\dom\tests\test_value.cpp:28:thread_local size_t numMoveAssign = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\dom\tests\test_value.cpp:29:thread_local size_t numDestruct = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\api.h:28:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\bezier.h:231:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\bezier.h:239:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\bezier.h:449:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\bezier.h:460:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\bezier.h:477:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\bezier.h:486:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\bezier.h:554:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\bezier.h:561:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\bezierspline.h:143:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\bezierspline.h:155:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\camera2.h:273:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\camera2.h:277:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\catmullrom.h:369:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\catmullrom.h:375:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\interpolatingstroke.cpp:304:// Sanitize numWraps, and compute whether the substroke is reduced to a point.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\interpolatingstroke.cpp:2889:// Sanitize widths_.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat2.h:61:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat2.h:69:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat2.h:101:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat2.h:110:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat2.h:116:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat2.h:120:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat2.h:484:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat2.h:488:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat2.h:530:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat2.h:536:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat3.h:68:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat3.h:78:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat3.h:140:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat3.h:144:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat3.h:169:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat3.h:173:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat3.h:178:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat3.h:189:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat3.h:195:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat3.h:200:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat3.h:519:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat3.h:523:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat3.h:547:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat3.h:551:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat3.h:567:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat3.h:571:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat3.h:596:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat3.h:600:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat3.h:609:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat3.h:613:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat3.h:619:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat3.h:626:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat3.h:709:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat3.h:714:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat3.h:759:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat3.h:767:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:73:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:85:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:164:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:169:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:201:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:206:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:232:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:237:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:268:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:273:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:278:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:291:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:297:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:303:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:428:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:445:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:540:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:546:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:720:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:725:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:750:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:755:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:772:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:777:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:806:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:815:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:828:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:833:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:839:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:864:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:947:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:953:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:1001:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\mat4.h:1011:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\rangealign.h:39:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\rangealign.h:47:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\rangeanchor.h:32:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\rangeanchor.h:38:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\rectalign.h:48:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\rectalign.h:80:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\rectanchor.h:35:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\rectanchor.h:49:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\segment.h:52:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\segment2.h:507:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\segment2.h:511:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\stroke.cpp:606:SampledCurveParameter sanitizedParam(
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\stroke.cpp:611:return normalizeParameter(resolveParameter_(sanitizedParam));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\stroke.h:1086:// Assumes l1 and l2 are sanitized and numWraps == 0 for open strokes.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\vec2.h:228:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\vec2.h:232:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\vec3.h:251:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\vec3.h:257:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\vec4.h:271:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\vec4.h:279:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\yuksel.h:230:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\yuksel.h:236:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\wraps\wrap_mat.cpp:89:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\wraps\wrap_mat.cpp:92:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\wraps\wrap_mat.cpp:105:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\wraps\wrap_mat.cpp:109:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\wraps\wrap_mat.cpp:123:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\wraps\wrap_mat.cpp:128:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\wraps\wrap_mat.cpp:252:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\geometry\wraps\wrap_mat.cpp:268:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\api.h:28:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:79:if (isMultithreadingEnabled()) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:80:stopRenderThread_();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:89:// sanitize create info
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:90:SwapChainCreateInfo sanitizedCreateInfo = createInfo;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:91:sanitize_(sanitizedCreateInfo);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:93:return constructSwapChain_(sanitizedCreateInfo);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:118:// sanitize create info
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:119:BufferCreateInfo sanitizedCreateInfo = createInfo;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:120:sanitize_(sanitizedCreateInfo);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:122:BufferPtr buffer = constructBuffer_(sanitizedCreateInfo);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:151:GeometryViewCreateInfo sanitizedCreateInfo = createInfo;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:152:sanitize_(sanitizedCreateInfo);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:154:GeometryViewPtr geometryView = constructGeometryView_(sanitizedCreateInfo);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:189:// sanitize create info
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:190:ImageCreateInfo sanitizedCreateInfo = createInfo;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:191:sanitize_(sanitizedCreateInfo);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:200:ImagePtr image(constructImage_(sanitizedCreateInfo));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:217:// sanitize create info
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:218:ImageCreateInfo sanitizedCreateInfo = createInfo;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:219:sanitize_(sanitizedCreateInfo);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:221:if (sanitizedCreateInfo.isMultisampled()) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:226:return createImage(sanitizedCreateInfo);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:230:ImagePtr image(constructImage_(sanitizedCreateInfo));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:251:// sanitize create info
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:252:ImageViewCreateInfo sanitizedCreateInfo = createInfo;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:253:sanitize_(sanitizedCreateInfo);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:255:ImageViewPtr imageView = constructImageView_(sanitizedCreateInfo, image);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:269:ImageViewCreateInfo sanitizedCreateInfo = createInfo;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:270:sanitize_(sanitizedCreateInfo);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:273:sanitizedCreateInfo, buffer, format, core::int_cast<UInt32>(numElements));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:313:SamplerStateCreateInfo sanitizedCreateInfo = createInfo;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:314:sanitize_(sanitizedCreateInfo);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:316:SamplerStatePtr samplerState = constructSamplerState_(sanitizedCreateInfo);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:328:BlendStateCreateInfo sanitizedCreateInfo = createInfo;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:329:sanitize_(sanitizedCreateInfo);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:331:BlendStatePtr blendState = constructBlendState_(sanitizedCreateInfo);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:342:RasterizerStateCreateInfo sanitizedCreateInfo = createInfo;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:343:sanitize_(sanitizedCreateInfo);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:345:RasterizerStatePtr rasterizerState = constructRasterizerState_(sanitizedCreateInfo);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:766:if (!isMultithreadingEnabled()) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:773:else if (shouldWait && shouldPresentWaitFromSyncedUserThread_()) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:814:if (!isMultithreadingEnabled()) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:917:if (isMultithreadingEnabled()) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:918:startRenderThread_();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:927:// QglEngine::initContext_ is not thread-safe (static Qt create() functions
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:930:if (isMultithreadingEnabled()) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1142:// -- render thread + sync --
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1145:void Engine::renderThreadProc_() {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1148:std::unique_lock<std::mutex> lock(mutex_, std::defer_lock);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1153:wakeRenderThreadConditionVariable_.wait(
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1167:renderThreadEventConditionVariable_.notify_all();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1172://VGC_PROFILE_SCOPE("RenderThread:CommandListExecution");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1187://VGC_PROFILE_SCOPE("RenderThread:NotifyEndOfCommandListExecution");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1190://VGC_PROFILE_SCOPE("RenderThread:Lock");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1196:renderThreadEventConditionVariable_.notify_all();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1200://VGC_PROFILE_SCOPE("RenderThread:GarbageCollection");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1209:void Engine::startRenderThread_() {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1213:if (!isThreadRunning_) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1214:renderThread_ = std::thread([=] { this->renderThreadProc_(); });
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1215:isThreadRunning_ = true;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1219:void Engine::stopRenderThread_() {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1222:if (isThreadRunning_) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1223:std::unique_lock<std::mutex> lock(mutex_);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1226:wakeRenderThreadConditionVariable_.notify_all();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1227:VGC_CORE_ASSERT(renderThread_.joinable());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1228:renderThread_.join();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1229:isThreadRunning_ = false;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1235:std::unique_lock<std::mutex> lock(mutex_);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1236:bool notifyRenderThread = false;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1239:notifyRenderThread = commandQueue_.isEmpty();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1245:if (notifyRenderThread) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1246:wakeRenderThreadConditionVariable_.notify_all();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1252:std::unique_lock<std::mutex> lock(mutex_);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1256:renderThreadEventConditionVariable_.wait(
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1262:std::unique_lock<std::mutex> lock(mutex_);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1266:void Engine::sanitize_(SwapChainCreateInfo& createInfo) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1271:void Engine::sanitize_(BufferCreateInfo& createInfo) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1309:void Engine::sanitize_(ImageCreateInfo& createInfo) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1446:void Engine::sanitize_(ImageViewCreateInfo& createInfo) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1451:void Engine::sanitize_(SamplerStateCreateInfo& createInfo) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1457:void Engine::sanitize_(GeometryViewCreateInfo& createInfo) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1462:void Engine::sanitize_(BlendStateCreateInfo& createInfo) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.cpp:1467:void Engine::sanitize_(RasterizerStateCreateInfo& createInfo) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:21:#include <atomic>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:23:#include <condition_variable>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:27:#include <mutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:28:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:130:bool isMultithreadingEnabled() const {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:131:return isMultithreadingEnabled_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:134:void setMultithreadingEnabled(bool enabled) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:135:isMultithreadingEnabled_ = enabled;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:140:bool isMultithreadingEnabled_ = false;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:181:// Note: all public methods should be called from the user thread.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:189:/// Returns whether multithreading is enabled for this engine.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:191:bool isMultithreadingEnabled() const {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:192:return createInfo_.isMultithreadingEnabled();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:468:/// presentedCallback is called from an unspecified thread.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:526:/// Submits the current command list for execution by the render thread.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:550:// -- USER THREAD implementation functions --
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:578:virtual bool shouldPresentWaitFromSyncedUserThread_() {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:582:// -- RENDER THREAD implementation functions --
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:687:if (!isMultithreadingEnabled()) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:696:if (!isMultithreadingEnabled()) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:712:if (!isMultithreadingEnabled()) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:761:// -- pipeline state on the user thread --
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:822:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:847:// called in user thread
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:867:// -- render thread + sync --
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:869:std::thread renderThread_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:870:std::mutex mutex_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:871:std::condition_variable wakeRenderThreadConditionVariable_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:872:std::condition_variable renderThreadEventConditionVariable_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:875:bool isThreadRunning_ = false;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:888:void renderThreadProc_();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:889:void startRenderThread_();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:890:void stopRenderThread_(); // blocking
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:892:// -- threads sync --
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:903:void sanitize_(SwapChainCreateInfo& createInfo);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:904:void sanitize_(BufferCreateInfo& createInfo);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:905:void sanitize_(ImageCreateInfo& createInfo);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:906:void sanitize_(ImageViewCreateInfo& createInfo);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:907:void sanitize_(SamplerStateCreateInfo& createInfo);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:908:void sanitize_(GeometryViewCreateInfo& createInfo);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:909:void sanitize_(BlendStateCreateInfo& createInfo);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:910:void sanitize_(RasterizerStateCreateInfo& createInfo);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:998:std::lock_guard<std::mutex> lock(mutex_);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:1082:if (isMultithreadingEnabled()) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\engine.h:1089:if (isMultithreadingEnabled()) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\enums.h:28:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\enums.h:90://SharedKeyedMutex = 0x100,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\enums.h:370:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\font.cpp:19:#include <mutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\font.cpp:44:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\font.cpp:56:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\font.cpp:75:// Call hb_language_get_default(), protected by a mutex, to avoid
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\font.cpp:76:// thread-safety problems later. See:
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\font.cpp:82://   function is, in many implementations, NOT threadsafe. To avoid
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\font.cpp:83://   problems, call this function once before multiple threads can call it.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\font.cpp:87:static std::mutex* mutex = new std::mutex; // trusty leaky singleton
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\font.cpp:88:std::lock_guard<std::mutex> lock(*mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\font.cpp:176:std::mutex glyphsMutex;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\font.cpp:178:std::mutex sizedFontsMutex;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\font.cpp:507:// Prevent two threads from modifying the glyphsMap at the same time
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\font.cpp:508:const std::lock_guard<std::mutex> lock(impl_->sizedFontsMutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\font.cpp:534:// Prevent two threads from modifying the glyphsMap at the same time
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\font.cpp:535:const std::lock_guard<std::mutex> lock(impl_->glyphsMutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\font.cpp:640:// Prevent two threads from modifying the glyphsMap at the same time
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\font.cpp:641:const std::lock_guard<std::mutex> lock(impl_->glyphsMutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\font.h:20:#include <mutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\font.h:190:std::mutex glyphsMutex;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\resource.h:20:#include <atomic>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\resource.h:21:#include <mutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\resource.h:41:object must be released on the rendering thread.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\resource.h:44:two different counts, one for the user thread, and another for the
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\resource.h:45:rendering thread.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\resource.h:59:// must be called from a thread in which we can release resources
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\resource.h:62:// must be called from a thread in which we can release resources
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\resource.h:73:std::lock_guard<std::mutex> lg(mutex_);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\resource.h:81:std::lock_guard<std::mutex> lg(mutex_);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\resource.h:108:std::mutex mutex_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\resource.h:109:std::atomic<Int64> refCount_ = 1;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\resource.h:110:std::atomic<bool> releasedByEngine_ = false;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\resource.h:122:// Should be called in the user thread, not the rendering thread.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\resource.h:163:// This function is called only in the rendering thread.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\resource.h:201:std::atomic<Int64> refCount_ = uninitializedCountValue_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\resource.h:207:static_assert(std::atomic<Int64>::is_always_lock_free);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\resource.h:213:std::lock_guard<std::mutex> lg(mutex_);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\resource.h:228:std::lock_guard<std::mutex> lg(mutex_);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\resource.h:403:/// and destruction in the rendering thread by the Engine that created it.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\richtext.cpp:68:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\richtext.cpp:132:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\richtext.cpp:212:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\richtext.cpp:232:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\richtext.cpp:436:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\richtext.cpp:446:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\svg.cpp:606:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\svg.cpp:611:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\svg.cpp:653:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\svg.cpp:658:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\svg.cpp:667:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\svg.cpp:672:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\svg.cpp:743:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\svg.cpp:765:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\swapchain.h:20:#include <atomic>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\swapchain.h:131:std::atomic_uint32_t numPendingPresents_ = 0; // to limit queuing in the Engine.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\text.cpp:74:// XXX thread-safety? What if two threads create two ShapedTexts at the
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\text.cpp:76://     the reference counts? Shouldn't we make the reference counts atomic,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\text.cpp:77://     or else protect the assignment to this facePtr by a mutex?
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\text.cpp:298:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\text.cpp:325:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\text.cpp:416:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\text.cpp:663:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\text.h:120:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\text.h:193:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\text.h:282:/// Note that for performance and thread-safety reasons, a ShapedGlyph stores a
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\text.h:384:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\text.h:425:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\text.h:576:/// Note that the fill functions of this class are not thread-safe. In
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\text.h:577:/// particular, two threads cannot concurrently call fill functions on the same
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\text.h:678:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\text.h:754:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\d3d11\d3d11engine.cpp:21:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\d3d11\d3d11engine.cpp:34:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\d3d11\d3d11engine.cpp:251:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\d3d11\d3d11engine.cpp:297:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\d3d11\d3d11engine.cpp:665://if (resourceMiscFlags & ResourceMiscFlag::SharedKeyedMutex) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\d3d11\d3d11engine.cpp:666://    x |= D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\d3d11\d3d11engine.cpp:822:// Note 2: We could use D3D11_CREATE_DEVICE_SINGLETHREADED
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\d3d11\d3d11engine.cpp:862:// USER THREAD pimpl functions
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\d3d11\d3d11engine.cpp:1286:// -- RENDER THREAD functions --
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\d3d11\d3d11engine.h:23:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\d3d11\d3d11engine.h:42:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\d3d11\d3d11engine.h:70:// -- USER THREAD implementation functions --
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\d3d11\d3d11engine.h:96:bool shouldPresentWaitFromSyncedUserThread_() override {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\d3d11\d3d11engine.h:100://--  RENDER THREAD implementation functions --
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\detail\pixelformats.h:21:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\detail\pixelformats.h:84:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\tests\test_text.cpp:27:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\graphics\tests\test_text.cpp:58:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\style\api.h:28:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\api.h:28:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\colorpalette.cpp:138:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\colorpalette.cpp:144:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\colorpalette.cpp:151:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\colorpalette.cpp:157:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\colorpalette.cpp:305:cursorChanger_.set(Qt::CrossCursor); // TODO: custom picker-shaped cursor
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\colorpalette.cpp:978:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\colorpalette.cpp:1029:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\colorpalette.cpp:1037:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\colorpalette.cpp:1138:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\colorpalette.cpp:1464:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\colorpalette.cpp:1472:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\select.cpp:1075:if (!keys.hasAny(unsupportedKeys)) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\sketch.cpp:763:painter.setPen(QPen(Qt::color1, 1.0));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\sketch.cpp:775:bitmapPainter.fillRect(0, 0, 32, 32, QBrush(Qt::color0));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\sketch.cpp:781:maskPainter.fillRect(0, 0, 32, 32, QBrush(Qt::color0));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\sketchpasses.cpp:1161:// Handles case n == 2 of quadraticFitWithFixedEndpointsAndStartTangent().
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\sketchpasses.cpp:1202:geometry::QuadraticBezier2d quadraticFitWithFixedEndpointsAndStartTangent_n2(
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\sketchpasses.cpp:1256:geometry::QuadraticBezier2d quadraticFitWithFixedEndpointsAndStartTangent(
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\sketchpasses.cpp:1278:return quadraticFitWithFixedEndpointsAndStartTangent_n2(B0, B2, startTangent, t2);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\sketchpasses.cpp:1310:return quadraticFitWithFixedEndpointsAndStartTangent_n2(B0, B2, startTangent, t2);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\sketchpasses.cpp:1920:geometry::QuadraticBezier2d quadraticFitWithFixedEndpointsAndStartTangent(
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\sketchpasses.cpp:1936:bezier = quadraticFitWithFixedEndpointsAndStartTangent(
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\sketchpasses.cpp:1944:quadraticFitWithFixedEndpointsAndStartTangent(
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\sketchpasses.cpp:1950:return quadraticFitWithFixedEndpointsAndStartTangent(
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\sketchpasses.cpp:2089:bezier = quadraticFitWithFixedEndpointsAndStartTangent(
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\sketchpasses.cpp:3218:// XXX: sanitize instead of throw?
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\transform.cpp:152:image.fill(Qt::transparent);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\transform.cpp:155:painter.setPen(QPen(Qt::red, 1.0));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\transform.cpp:163:mask.fill(Qt::color0);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\tools\transform.cpp:165:maskPainter.setPen(QPen(Qt::color1, 1.0));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\api.h:28:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\command.cpp:34:, mutex_() {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\command.cpp:45:std::lock_guard<std::mutex> lock(registry->mutex_);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\command.cpp:58:std::lock_guard<std::mutex> lock(registry->mutex_);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\command.cpp:66:std::lock_guard<std::mutex> lock(registry->mutex_);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\command.h:20:#include <mutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\command.h:232:std::mutex mutex_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\key.h:27:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\key.h:36:/// enum value is the same as used in Qt::Key. However, note that the enum
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\key.h:37:/// names are not always exactly the same as in Qt::Key, either to increase
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\key.h:540:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\lineedit.cpp:284:cursorChanger_.set(Qt::IBeamCursor);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\modifierkey.h:27:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\modifierkey.h:69:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\module.cpp:42:// Note that it's important to release this map mutex before calling
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\module.cpp:46:// This is why we use a mutex for insertion into the map, and then a separate
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\module.cpp:47:// mutex for each module to be created.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\module.cpp:50:std::lock_guard<std::mutex> lock(mapMutex_);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\module.cpp:62:// If a value was just inserted in the map, this means that this thread
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\module.cpp:66:VGC_ASSERT(info.value.creationThread == std::this_thread::get_id());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\module.cpp:68:// Make other threads asking for the same module wait until this thread
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\module.cpp:71:std::lock_guard<std::mutex> lock(info.value.creationMutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\module.cpp:93:if (info.value.creationThread == std::this_thread::get_id()) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\module.cpp:95:// No need for a mutex lock before reading info.value.module, since
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\module.cpp:96:// we are the only thread potentially mutating it.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\module.cpp:100:// If this thread is the same thread as the one responsible for
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\module.cpp:115:// Wait for the creation thread to finish creating the module
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\module.cpp:116:std::lock_guard<std::mutex> lock(info.value.creationMutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\module.h:21:#include <mutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\module.h:22:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\module.h:124:// Enable having two threads concurrently asking for the same module,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\module.h:126:std::thread::id creationThread;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\module.h:127:std::mutex creationMutex;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\module.h:130:: creationThread(std::this_thread::get_id()) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\module.h:133:std::mutex mapMutex_; // Prevent inserting concurrently in the map
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\mousebutton.h:27:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\mousebutton.h:67:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\numberedit.cpp:280:std::atomic<Int> numInfiniteDragDialogs = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\numberedit.cpp:504:Qt::CursorShape cursorShape = Qt::SizeHorCursor;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\numberedit.cpp:508:cursorShape = Qt::SplitHCursor;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\numberedit.cpp:516:cursorChangerOnValueDrag_.set(Qt::BlankCursor);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\panelarea.cpp:856:// onChildrenChanged_, which is swallowed thanks to isUpdatingSplitData_.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\panelarea.cpp:906:Qt::CursorShape cursor = (type() == PanelAreaType::HorizontalSplit)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\panelarea.cpp:907:? Qt::SplitHCursor
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\panelarea.cpp:908:: Qt::SplitVCursor;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\panelmanager.cpp:31:createPanelsMenu_();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\panelmanager.cpp:138:void PanelManager::createPanelsMenu_() {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\panelmanager.cpp:141:panelsMenu_ = menuBar->createSubMenu("Panels");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\panelmanager.cpp:161:void PanelManager::updatePanelsMenu_() {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\panelmanager.cpp:162:if (auto panelsMenu = panelsMenu_.lock()) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\panelmanager.cpp:173:for (const MenuItem& otherItem : panelsMenu->items()) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\panelmanager.cpp:181:panelsMenu->addItemAt(index, action.get());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\panelmanager.h:109:updatePanelsMenu_();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\panelmanager.h:201:MenuWeakPtr panelsMenu_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\panelmanager.h:202:void createPanelsMenu_();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\panelmanager.h:203:void updatePanelsMenu_();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\qtutil.cpp:84:Qt::KeyboardModifiers toQt(const ui::ModifierKeys& modifierKeys) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\qtutil.cpp:85:Qt::KeyboardModifiers modifiers = Qt::NoModifier;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\qtutil.cpp:87:modifiers.setFlag(Qt::ShiftModifier);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\qtutil.cpp:90:modifiers.setFlag(Qt::ControlModifier);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\qtutil.cpp:93:modifiers.setFlag(Qt::AltModifier);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\qtutil.cpp:96:modifiers.setFlag(Qt::MetaModifier);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\qtutil.cpp:101:ModifierKeys fromQt(const Qt::KeyboardModifiers& modifiers) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\qtutil.cpp:103:if (modifiers.testFlag(Qt::ShiftModifier)) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\qtutil.cpp:106:if (modifiers.testFlag(Qt::ControlModifier)) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\qtutil.cpp:109:if (modifiers.testFlag(Qt::AltModifier)) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\qtutil.cpp:112:if (modifiers.testFlag(Qt::MetaModifier)) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\qtutil.cpp:207:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\qtutil.cpp:225:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\qtutil.h:106:Qt::KeyboardModifiers toQt(const ui::ModifierKeys& modifiers);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\qtutil.h:111:ui::ModifierKeys fromQt(const Qt::KeyboardModifiers& modifiers);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\shortcut.h:509:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\shortcut.h:513:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\widget.cpp:2291:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\widget.cpp:2330:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\widget.h:53:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\widget.h:93:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\widget.h:644:/// `Widget::paint()` whenever possible. In a multithreaded rendering
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\widget.h:1559:/// thread in `onPaintPrepare()`, then in `onPaintDraw()`, if the
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\window.cpp:576:QKeyEvent keyEvent(QEvent::KeyPress, 0, Qt::NoModifier, event->commitString());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\window.cpp:582:Qt::InputMethodQueries queries = event->queries();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\window.cpp:584:Qt::InputMethodQuery query = static_cast<Qt::InputMethodQuery>(1 << i);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\window.cpp:593:QVariant Window::inputMethodQuery(Qt::InputMethodQuery query) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\window.cpp:617:if (query == Qt::ImEnabled) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\window.cpp:1063:engineCreateInfo.setMultithreadingEnabled(false);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\window.cpp:1065:engineCreateInfo.setMultithreadingEnabled(true);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\window.cpp:1311:QGuiApplication::inputMethod()->update(Qt::ImEnabled);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\window.h:209:/// `Qt::InputMethodQuery` in `event->queries()`:
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\window.h:224:virtual QVariant inputMethodQuery(Qt::InputMethodQuery query);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\detail\paintutil.cpp:26:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\detail\paintutil.cpp:126:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\detail\paintutil.h:35:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\detail\paintutil.h:85:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\detail\qopenglengine.cpp:346:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\detail\qopenglengine.cpp:392:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\detail\qopenglengine.cpp:862:// Engine::destroyContext_ and call it on thread stop.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\detail\qopenglengine.cpp:882:// Multithreading not supported atm, Qt does thread affinity
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\detail\qopenglengine.cpp:883:VGC_CORE_ASSERT(!createInfo.isMultithreadingEnabled());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\detail\qopenglengine.cpp:902:// -- USER THREAD implementation functions --
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\detail\qopenglengine.cpp:998:if (hasAnisotropicFilteringSupport_) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\detail\qopenglengine.cpp:999:// Value has already been sanitized by Engine.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\detail\qopenglengine.cpp:1071://--  RENDER THREAD implementation functions --
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\detail\qopenglengine.cpp:1088:// must be create here since the QWindow constructor is not thread-safe
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\detail\qopenglengine.cpp:1089:// (can't construct windows is parallel threads)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\detail\qopenglengine.cpp:1104:hasAnisotropicFilteringSupport_ =
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\detail\qopenglengine.cpp:1118:if (hasAnisotropicFilteringSupport_) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\detail\qopenglengine.cpp:1913:// here because preBeginFrame_() is called in the user thread, not the
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\detail\qopenglengine.cpp:1914:// render thread. In practice, it's ok since we have `kind == QWidget`, in
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\detail\qopenglengine.cpp:1915:// which case there is no multithreading.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\detail\qopenglengine.h:89:// -- USER THREAD implementation functions --
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\detail\qopenglengine.h:117://--  RENDER THREAD implementation functions --
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\ui\detail\qopenglengine.h:219:bool hasAnisotropicFilteringSupport_ = false;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\vacomplex\api.h:28:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\vacomplex\cell.h:70:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\vacomplex\cell.h:76:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\vacomplex\cell.h:80:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\vacomplex\cell.h:85:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\vacomplex\cell.h:89:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\vacomplex\cell.h:99:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\vacomplex\cell.h:471:bool canBeAtomicallyUncut_ = false;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\vacomplex\operations.h:254:/// Performs an atomic simplification at the given `KeyVertex`, if possible.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\vacomplex\operations.h:256:/// Such atomic simplification is possible in the following cases:
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\vacomplex\operations.h:272:/// If an atomic simplification is not possible then nothing happens (the
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\vacomplex\operations.h:280:/// Performs an atomic simplification at the given `KeyEdge`, if possible.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\vacomplex\operations.h:282:/// If the edge is an open edge, such atomic simplification is possible in the
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\vacomplex\operations.h:306:/// If the edge is a closed edge, such atomic simplification is possible in the
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\vacomplex\operations.h:322:/// If an atomic simplification is not possible then nothing happens (the edge
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\workspace\api.h:28:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\workspace\face.cpp:183:if ((flags.hasAny(fillOptions) || !flags.has(PaintOption::Outline))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\vgc\libs\vgc\workspace\vertex.cpp:173:if (flags.hasAny(

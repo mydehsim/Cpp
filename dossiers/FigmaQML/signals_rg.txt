@@ -1,0 +1,73 @@
+﻿C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\CMakeLists.txt:13:set(CMAKE_CXX_STANDARD 17)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\CMakeLists.txt:14:set(CMAKE_CXX_STANDARD_REQUIRED ON)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\CMakeLists.txt:132:target_compile_options(${PROJECT_NAME} PRIVATE -Wall -Wextra -Wpedantic -Werror)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\.github\workflows\figmaqml.yml:57:arch: 'wasm_singlethread'
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\.github\workflows\figmaqml.yml:297:arch: 'wasm_singlethread'
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\.github\workflows\figmaqml.yml:350:#        arch: 'wasm_singlethread'
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\.github\workflows\figmaqml.yml:376:name: "FigmaQML.wapp-wasm_singlethread-${{  env.RELEASE_VERSION }}"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\app_figma\CMakeLists.txt:6:set(CMAKE_CXX_STANDARD 17)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\app_figma\CMakeLists.txt:7:set(CMAKE_CXX_STANDARD_REQUIRED ON)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\app_figma\CMakeLists.txt:28:target_compile_options(${PROJECT_NAME} PRIVATE -Wall -Wextra -Wpedantic -Werror)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\app_figma\FigmaQmlInterface\CMakeLists.txt:5:set(CMAKE_CXX_STANDARD 17)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\app_figma\FigmaQmlInterface\CMakeLists.txt:6:set(CMAKE_CXX_STANDARD_REQUIRED ON)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\figmadata.h:7:#include <QMutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\figmadata.h:11:#define MUTEX_LOCK(m) QMutexLocker _l(&m);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\figmadata.h:17:MUTEX_LOCK(m_mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\figmadata.h:22:MUTEX_LOCK(m_mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\figmadata.h:28:MUTEX_LOCK(m_mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\figmadata.h:34:MUTEX_LOCK(m_mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\figmadata.h:41:MUTEX_LOCK(m_mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\figmadata.h:47:MUTEX_LOCK(m_mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\figmadata.h:53:MUTEX_LOCK(m_mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\figmadata.h:61:MUTEX_LOCK(m_mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\figmadata.h:68:MUTEX_LOCK(m_mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\figmadata.h:73://Atomic get and set
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\figmadata.h:75:MUTEX_LOCK(m_mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\figmadata.h:86:MUTEX_LOCK(m_mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\figmadata.h:99:MUTEX_LOCK(m_mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\figmadata.h:104:MUTEX_LOCK(m_mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\figmadata.h:162:mutable QMutex m_mutex;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\figmaget.h:6:#include <QMutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\figmaget.h:111:std::atomic_bool m_populationOngoing = false;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\figmaqml.h:211:std::atomic_bool m_doCancel = false;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\figmaqml.h:212:std::atomic_bool m_ok = true;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\fontcache.h:4:#include <QMutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\fontcache.h:6:#include <QMutexLocker>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\fontcache.h:11:QMutexLocker lock(&m_mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\fontcache.h:20:QMutexLocker lock(&m_mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\fontcache.h:29:QMutexLocker lock(&m_mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\fontcache.h:38:QMutexLocker lock(&m_mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\include\fontcache.h:43:mutable QMutex m_mutex;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\mcu_figma\CMakeLists.txt:36:target_compile_features(${PROJECT_NAME} PRIVATE cxx_std_17)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\downloads.cpp:19:}, Qt::QueuedConnection);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\figmaget.cpp:19:#include <QThread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\figmaget.cpp:67:QObject::connect(&m_callTimer, &QTimer::timeout, this, &FigmaGet::doCall, Qt::QueuedConnection);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\figmaget.cpp:82:QObject::connect(this, &FigmaGet::replyComplete, this, &FigmaGet::replyCompleted, Qt::QueuedConnection);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\figmaget.cpp:84:QObject::connect(m_accessManager, &QNetworkAccessManager::finished, this, &FigmaGet::doFinished, Qt::UniqueConnection);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\figmaget.cpp:92:QObject::connect(this, &FigmaGet::imageRetrieved, this, &FigmaGet::onRetrievedImage, Qt::QueuedConnection);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\figmaget.cpp:93:QObject::connect(this, &FigmaGet::nodeRetrieved, this, &FigmaGet::onRetrievedNode, Qt::QueuedConnection);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\figmaget.cpp:447:const auto scaled = image.scaled(maxSize, Qt::KeepAspectRatio);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\figmaget.cpp:465:if(target->isEmpty(id.id) && m_connectionState == State::Loading) {  //there CAN be multiple requests within multithreaded, but we use only first
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\figmaget.cpp:791:QObject::connect(reply, &QNetworkReply::errorOccurred, this, &FigmaGet::onReplyError, Qt::QueuedConnection);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\figmaget.cpp:807:QObject::connect(reply, &QNetworkReply::readyRead, this, &FigmaGet::replyReader, Qt::QueuedConnection);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\figmaqml.cpp:1049:&FigmaQml::doCancel, Qt::UniqueConnection);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\figmaqml.cpp:1115:dlg->setAttribute(Qt::WA_DeleteOnClose);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\main.cpp:62:::print() << "Error: Invalid font map" << pair << "in" << str << Qt::endl;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\main.cpp:71:::print() << QString("Warning: %1 not found, using %2 instead").arg(m.captured(2), typeface) << Qt::endl;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\main.cpp:159:::print() << "Error:" << name << " not found" << Qt::endl;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\main.cpp:319:::print() << "." << Qt::flush;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\main.cpp:324:::print() << "\nInfo: " << infoString << Qt::endl;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\main.cpp:327:::print() << "\nWarning: " << warningString << Qt::endl;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\main.cpp:334:::print() << "\nParser Error: " << errorString << Qt::endl;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\main.cpp:337:}); //delay must be big enough so all threads notice app.exit side effect is to cease all eventloop.execs!
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\main.cpp:344:::print() << "\nConnection Error: " << errorString << Qt::endl;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\main.cpp:347:});  //delay must be big enough so all threads notice app.exit side effect is to cease all eventloop.execs!
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\main.cpp:361:::print() << "\nStored to " << saveName << Qt::endl;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\main.cpp:363:::print() << "\nStore to " << saveName << " failed" << Qt::endl;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\main.cpp:368:::print() << "\nSaved to " << output << Qt::endl;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\main.cpp:370:::print() << "\nSave to " << output << " failed" << Qt::endl;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\main.cpp:378:::print() << "Font: " << k << "->" << fonts[k].toString() << Qt::endl;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\main.cpp:522:::print() << "Error: Invalid page " << canvas << " of " << figmaQml->canvasCount() << Qt::endl;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\main.cpp:523:QTimer::singleShot(100, [&app](){app.exit(-2);}); //ensure a correct thread
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\main.cpp:528:::print() << "Error: Invalid view " << element << " of " << figmaQml->elementCount() << Qt::endl;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\FigmaQML\src\main.cpp:602:&onDataChange, &Execute::execute, Qt::QueuedConnection);

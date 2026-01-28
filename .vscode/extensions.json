@@ -1,0 +1,24 @@
+{
+    "recommendations": [
+        "ms-vscode.cpptools",
+        "ms-vscode.cpptools-extension-pack",
+        "ms-vscode.cmake-tools",
+        "twxs.cmake",
+        "llvm-vs-code-extensions.vscode-clangd",
+        "xaver.clang-format",
+        "notskm.clang-tidy",
+        "jeff-hykin.better-cpp-syntax",
+        "cschlosser.doxdocgen",
+        "ms-vscode.hexeditor",
+        "eamodio.gitlens",
+        "mhutchie.git-graph",
+        "usernamehw.errorlens",
+        "streetsidesoftware.code-spell-checker",
+        "streetsidesoftware.code-spell-checker-turkish",
+        "gruntfuggly.todo-tree",
+        "aaron-bond.better-comments",
+        "wayou.vscode-todo-highlight",
+        "ms-vscode.powershell"
+    ],
+    "unwantedRecommendations": []
+}

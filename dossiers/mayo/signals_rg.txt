@@ -1,0 +1,291 @@
+﻿C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\CMakeLists.txt:132:set(CMAKE_CXX_STANDARD 17)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\3rdparty\fast_float\fast_float.h:4117:* Credit : @mwalcott3
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\3rdparty\fast_float\fast_float.h:4252:// selected on the thread.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\3rdparty\fmt\chrono.h:144:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\3rdparty\fmt\chrono.h:157:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\3rdparty\fmt\chrono.h:517:* thread-safe on most platforms.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\3rdparty\fmt\chrono.h:566:* function is thread-safe on most platforms.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\3rdparty\fmt\format.h:519:__attribute__((no_sanitize("undefined")))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\3rdparty\fmt\format.h:2319:// Don't do -abs_value since it trips unsigned-integer-overflow sanitizer.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\3rdparty\fmt\os.h:390:/// A fast output stream for writing from a single thread. Writing from
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\3rdparty\fmt\os.h:391:/// multiple threads without external synchronization may result in a data race.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\3rdparty\fmt\ostream.h:143:*     fmt::print("Current thread id: {}\n",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\3rdparty\fmt\ostream.h:144:*                fmt::streamed(std::this_thread::get_id()));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\3rdparty\fmt\ranges.h:56:// macro, which helps clang-format handle the formatting.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\3rdparty\fmt\std.h:12:#  include <atomic>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\3rdparty\fmt\std.h:18:#  include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\3rdparty\fmt\std.h:195:struct formatter<std::thread::id, Char> : basic_ostream_formatter<Char> {};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\3rdparty\fmt\std.h:597:struct formatter<std::atomic<T>, Char,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\3rdparty\fmt\std.h:601:auto format(const std::atomic<T>& v, FormatContext& ctx) const
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\3rdparty\fmt\std.h:607:#ifdef __cpp_lib_atomic_flag_test
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\3rdparty\fmt\std.h:610:struct formatter<std::atomic_flag, Char> : formatter<bool, Char> {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\3rdparty\fmt\std.h:612:auto format(const std::atomic_flag& v, FormatContext& ctx) const
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\3rdparty\fmt\std.h:617:#endif  // __cpp_lib_atomic_flag_test
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\3rdparty\fmt\src\fmt.cc:32:#  include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\app_module.cpp:230:[[maybe_unused]] std::lock_guard<std::mutex> lock(m_mutexMessageLog);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\app_module.cpp:241:[[maybe_unused]] std::lock_guard<std::mutex> lock(m_mutexMessageLog);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\app_module.h:26:#include <mutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\app_module.h:134:std::mutex m_mutexMessageLog;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\button_flat.cpp:147:m_icon.paint(&painter, iconRect, Qt::AlignCenter, iconMode);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\button_flat.cpp:166:if (event->button() == Qt::LeftButton) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\commands_display.cpp:256:action->setShortcut(Qt::CTRL | Qt::Key_Plus);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\commands_display.cpp:273:action->setShortcut(Qt::CTRL | Qt::Key_Minus);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\commands_display.cpp:290:action->setShortcut(Qt::CTRL | Qt::Key_Left);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\commands_display.cpp:308:action->setShortcut(Qt::CTRL | Qt::Key_Right);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\commands_file.cpp:270:action->setShortcut(Qt::CTRL | Qt::Key_N);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\commands_file.cpp:287:action->setShortcut(Qt::CTRL | Qt::Key_O);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\commands_file.cpp:479:action->setShortcut(Qt::CTRL | Qt::Key_W);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\commands_file.cpp:523:action->setShortcut((Qt::CTRL | Qt::SHIFT) | Qt::Key_W);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\commands_window.cpp:23:action->setShortcut(Qt::Key_F11);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\commands_window.cpp:33:if (m_previousWindowState.testFlag(Qt::WindowMaximized))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\commands_window.cpp:49:action->setShortcut(Qt::ALT | Qt::Key_0);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\commands_window.cpp:99:action->setShortcut(Qt::CTRL | Qt::Key_0);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\commands_window.cpp:164:action->setShortcut(Qt::ALT | Qt::Key_Left);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\commands_window.cpp:190:action->setShortcut(Qt::ALT | Qt::Key_Right);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\commands_window.h:21:Qt::WindowStates m_previousWindowState = Qt::WindowNoState;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\command_system_information.cpp:44:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\command_system_information.cpp:131:ostr.setIntegerBase(16); // Same as Qt::hex
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\command_system_information.cpp:142:ostr.setIntegerBase(16); // Same as Qt::hex
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\command_system_information.cpp:261:ostr << indent << "std::thread::hardware_concurrency: " << std::thread::hardware_concurrency() << '\n'
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\command_system_information_occopengl.cpp:42:infos["HasRayTracingAdaptiveSamplingAtomic"] = occContext.HasRayTracingAdaptiveSamplingAtomic();;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\dialog_inspect_xde.cpp:72:TreeWidgetItem_TdfLabelRole = Qt::UserRole + 1
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\dialog_inspect_xde.cpp:175:itemProperty->setForeground(1, isPropertyOn ? Qt::green : QColor(Qt::red).lighter());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\dialog_inspect_xde.cpp:356:if (role != Qt::ToolTipRole)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\dialog_options.cpp:65:constexpr int ItemSettingNodeId_Role = Qt::UserRole + 1;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\dialog_options.cpp:233:const Qt::MatchFlags matchFlags = Qt::MatchRecursive | Qt::MatchExactly;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\dialog_options.cpp:254:indexFirst, ItemSettingNodeId_Role, variantNodeId, 1, Qt::MatchExactly
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\dialog_options.cpp:310:labelDescription->setTextFormat(Qt::MarkdownText);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\dialog_options.cpp:313:labelDescription->setTextFormat(Qt::RichText);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\dialog_options.cpp:315:labelDescription->setAlignment(Qt::AlignLeft);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\dialog_options.cpp:317://panelLayout->itemAt(1)->setAlignment(Qt::AlignTop | Qt::AlignLeft);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\dialog_save_image_view.cpp:114:auto label = new QLabel(this, Qt::Dialog);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\dialog_save_image_view.cpp:122:label->setAttribute(Qt::WA_DeleteOnClose, true);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\dialog_task_manager.cpp:114:this->setWindowFlags(Qt::Dialog | Qt::CustomizeWindowHint | Qt::WindowTitleHint);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\dialog_task_manager.cpp:115:this->setWindowModality(Qt::WindowModal);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\grid_helper.cpp:69:Qt::ItemFlags ProxyModel::flags(const QModelIndex& index) const
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\grid_helper.cpp:72:return sourceIndex ? this->sourceModel()->flags(*sourceIndex) : Qt::ItemFlags{};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\grid_helper.cpp:147:this->setGridStyle(Qt::NoPen);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\grid_helper.h:22:Qt::ItemFlags flags(const QModelIndex& index) const override;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\gui_document_list_model.cpp:37:case Qt::ToolTipRole:
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\gui_document_list_model.cpp:39:case Qt::DisplayRole:
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\gui_document_list_model.cpp:40:case Qt::EditRole:
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\gui_document_list_model.cpp:83:emit this->dataChanged(itemIndex, itemIndex, { Qt::DisplayRole, Qt::EditRole });
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\item_view_buttons.cpp:227:if (mouseEvent && mouseEvent->button() == Qt::LeftButton && d->m_buttonUnderMouse) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\item_view_buttons.cpp:316:info.matchRole = Qt::UserRole + 1;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\item_view_buttons.cpp:365:* \sa Qt::ItemDataRole
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\item_view_buttons.cpp:399:* \sa Qt::ItemDataRole
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\list_helper.cpp:31:pmDst.fill(Qt::transparent);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\list_helper.cpp:67:case Qt::DisplayRole:
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\list_helper.cpp:201:const QString elidedName = fm.elidedText(item->name, Qt::ElideRight, w - 20);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\list_helper.cpp:247:if (mev->button() != Qt::LeftButton)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\list_helper.h:43:RoleItemPtr = Qt::UserRole + 1,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\list_helper.h:50:QVariant data(const QModelIndex& index, int role = Qt::DisplayRole) const override;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\main.cpp:25:#include "../qtbackend/qt_signal_thread_helper.h"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\main.cpp:333:setGlobalSignalThreadHelper(std::make_unique<QtSignalThreadHelper>());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\main.cpp:476:QCoreApplication::setAttribute(Qt::AA_UseDesktopOpenGL);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\mainwindow.cpp:94:constexpr Qt::FindChildOption findMode = Qt::FindDirectChildrenOnly;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\mainwindow.cpp:320:dlgMsgLayout->addWidget(label, 0, Qt::AlignHCenter | Qt::AlignTop);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\mainwindow.cpp:324:textLabel->setTextInteractionFlags(Qt::TextSelectableByMouse | Qt::TextSelectableByKeyboard);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\mainwindow.cpp:328:textLabel->setAlignment(Qt::AlignTop);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\property_editor_factory.cpp:126:auto estate = QtCoreUtils::toCheckState(Qt::CheckState(state));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\property_editor_factory.cpp:165:this->setItemData(itemIndex, itemDescr, Qt::ToolTipRole);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\property_item_delegate.cpp:207:const Qt::Alignment itemAlignement =
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\property_item_delegate.cpp:209:| Qt::AlignVCenter;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\property_item_delegate.cpp:334:if (index.data(Qt::SizeHintRole).isNull()) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\qstring_utils.cpp:129:if (locale.textDirection() == Qt::LeftToRight)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\qtgui_utils.cpp:239:QPixmap toQPixmap(const QByteArray& bytes, Qt::ImageConversionFlags flags)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\qtgui_utils.h:44:QPixmap toQPixmap(const QByteArray& bytes, Qt::ImageConversionFlags flags = Qt::AutoColor);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\qtwidgets_utils.cpp:66:QObject::connect(dialog, &QDialog::finished, dialog, &QObject::deleteLater, Qt::UniqueConnection);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\qtwidgets_utils.cpp:123:Qt::Alignment QtWidgetsUtils::textLeadingAlignment(
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\qtwidgets_utils.cpp:124:Qt::LayoutDirection dir, const QWidget* widget, const QLocale* locale
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\qtwidgets_utils.cpp:127:auto fnToTextHAlign = [](Qt::LayoutDirection dir) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\qtwidgets_utils.cpp:128:if (dir == Qt::LeftToRight)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\qtwidgets_utils.cpp:129:return Qt::AlignLeft;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\qtwidgets_utils.cpp:131:return Qt::AlignRight;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\qtwidgets_utils.cpp:134:if (dir != Qt::LayoutDirectionAuto)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\qtwidgets_utils.cpp:137:if (widget && widget->layoutDirection() != Qt::LayoutDirectionAuto)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\qtwidgets_utils.cpp:140:if (locale && locale->textDirection() != Qt::LayoutDirectionAuto)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\qtwidgets_utils.cpp:143:if (qGuiApp && qGuiApp->layoutDirection() != Qt::LayoutDirectionAuto)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\qtwidgets_utils.cpp:146:return Qt::AlignLeading;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\qtwidgets_utils.h:65:static Qt::Alignment textLeadingAlignment(
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\qtwidgets_utils.h:66:Qt::LayoutDirection dir, const QWidget* widget = nullptr, const QLocale* locale = nullptr
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\theme.cpp:98:widget->setAttribute(Qt::WA_Hover, true);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\theme.cpp:154:optsBtn.toolButtonStyle = Qt::ToolButtonIconOnly;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\theme.cpp:224:case Theme::Icon::VisibilityShowAll: return "visibility-show-all.svg";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\theme.cpp:266:return Qt::white;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\theme.cpp:387:p.setColor(QPalette::Text, Qt::white);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\theme.cpp:388:p.setColor(QPalette::ButtonText, Qt::white);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\theme.cpp:389:p.setColor(QPalette::WindowText, Qt::white);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\theme.cpp:391:p.setColor(QPalette::HighlightedText, Qt::white);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\theme.cpp:468:qApp->setEffectEnabled(Qt::UI_AnimateCombo, false);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\theme.h:61:VisibilityMenu, VisibilityShowAll, VisibilityShowSelection, VisibilityHideSelection, VisibilityShowSelectionOnly,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_clip_planes.cpp:261:return this->widget_Control->findChild<QDoubleSpinBox*>({}, Qt::FindDirectChildrenOnly);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_clip_planes.cpp:266:return this->widget_Control->findChild<QSlider*>({}, Qt::FindDirectChildrenOnly);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_clip_planes.cpp:271:return this->widget_Control->findChild<QToolButton*>({}, Qt::FindDirectChildrenOnly);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_grid.cpp:150:planeComboModel->item(3)->setFlags(Qt::NoItemFlags); // Custom plane
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_grid.cpp:182:m_ui->btn_Config->setArrowType(on ? Qt::DownArrow : Qt::RightArrow);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_grid.cpp:187:m_ui->btn_Graphics->setArrowType(on ? Qt::DownArrow : Qt::RightArrow);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_gui_document.cpp:213:Qt::QueuedConnection
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_gui_document.cpp:250:Qt::QueuedConnection
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_gui_document.cpp:296:Qt::transparent :
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_gui_document.cpp:324:menu->setWindowFlags(menu->windowFlags() | Qt::FramelessWindowHint | Qt::NoDropShadowWindowHint);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_gui_document.cpp:326:menu->setAttribute(Qt::WA_TranslucentBackground);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_gui_document.cpp:375:if (!QGuiApplication::queryKeyboardModifiers().testFlag(Qt::ControlModifier)) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_gui_document.cpp:397:auto actionShowAll = fnAddAction(Theme::Icon::VisibilityShowAll, tr("Show all"));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_gui_document.cpp:415:QObject::connect(actionShowAll, &QAction::triggered, this, [=]{
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_gui_document.cpp:463:actionShowAll->setEnabled(!allEntityVisible);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_home_files.cpp:78:.scaled(pixmapSize, pixmapSize, Qt::IgnoreAspectRatio, Qt::SmoothTransformation);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_main_control.cpp:392:return m_ui->widget_LeftHeader->findChild<QWidget*>("LeftHeaderPlaceHolder", Qt::FindDirectChildrenOnly);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_main_control.cpp:438:msgBox->setTextFormat(Qt::MarkdownText);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_main_control.cpp:440:msgBox->setTextFormat(Qt::AutoText);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_message_indicator.h:48:QColor m_textColor = Qt::black;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_message_indicator.h:49:QColor m_backgroundColor = Qt::white;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_model_tree.cpp:60:if (event->buttons().testFlag(Qt::RightButton)) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_model_tree.cpp:75:TreeItemTypeRole = Qt::UserRole + 1,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_model_tree.cpp:417:this, &WidgetModelTree::onTreeModelDataChanged, Qt::UniqueConnection
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_model_tree.cpp:431:Qt::UniqueConnection
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_model_tree.cpp:443:if (roles.contains(Qt::CheckStateRole) && topLeft == bottomRight) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_model_tree.cpp:445:const auto qtCheckState = Qt::CheckState(indexItem.data(Qt::CheckStateRole).toInt());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_model_tree_builder.cpp:48:treeItem->setFlags(treeItem->flags() | Qt::ItemIsUserCheckable);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_model_tree_builder.cpp:49:treeItem->setCheckState(0, Qt::Checked);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_model_tree_builder_xde.cpp:199:guiNode->setFlags(guiNode->flags() | Qt::ItemIsUserCheckable);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_model_tree_builder_xde.cpp:200:guiNode->setCheckState(0, Qt::Checked);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view.cpp:163:this->setAttribute(Qt::WA_NoSystemBackground);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view.cpp:164:this->setAttribute(Qt::WA_PaintOnScreen);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:90:pen.setCapStyle(Qt::FlatCap);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:91:pen.setJoinStyle(Qt::MiterJoin);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:152:this->setViewCursor(Qt::SizeAllCursor);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:154:this->setViewCursor(Qt::SizeVerCursor);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:156:this->setViewCursor(Qt::SizeBDiagCursor);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:163:this->setViewCursor(Qt::ArrowCursor);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:228:if (m_inputSequence.equal({ Qt::Key_Space }))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:231:if (m_inputSequence.equal({ Qt::Key_Shift }) && !this->hasCurrentDynamicAction())
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:244:if (m_inputSequence.lastInput() == Qt::Key_Space && this->currentDynamicAction() == DynamicAction::InstantZoom)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:247:if (m_inputSequence.lastInput() == Qt::Key_Shift && !this->hasCurrentDynamicAction())
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:277:auto fnOccMouseBtn = [](Qt::MouseButton btn) -> Aspect_VKeyMouse {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:279:case Qt::NoButton: return Aspect_VKeyMouse_NONE;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:280:case Qt::LeftButton: return Aspect_VKeyMouse_LeftButton;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:281:case Qt::RightButton: return Aspect_VKeyMouse_RightButton;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:282:case Qt::MiddleButton: return Aspect_VKeyMouse_MiddleButton;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:311:return this->inputs.equal({ Qt::LeftButton });
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:315:return this->inputs.equal({ Qt::RightButton });
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:319:return this->inputs.equal({ Qt::LeftButton, Qt::RightButton })
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:320:|| this->inputs.equal({ Qt::RightButton, Qt::LeftButton });
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:324:return this->inputs.equal({ Qt::Key_Control, Qt::LeftButton });
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:335:return this->inputs.equal({ Qt::MiddleButton, Qt::LeftButton })
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:336:|| this->inputs.equal({ Qt::MiddleButton, Qt::RightButton });
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:340:return this->inputs.equal({ Qt::MiddleButton }) && !this->matchZoom();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:344:return this->inputs.equal({ Qt::MiddleButton })
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:346:&& (m_beforeLastInput == Qt::LeftButton || m_beforeLastInput == Qt::RightButton)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:354:return this->inputs.equal({ Qt::Key_Control, Qt::MiddleButton });
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:393:return this->inputs.equal({ Qt::MiddleButton });
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:397:return this->inputs.equal({ Qt::Key_Control, Qt::MiddleButton });
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:401:return this->inputs.equal({ Qt::Key_Shift, Qt::MiddleButton });;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:405:return this->inputs.equal({ Qt::Key_Control, Qt::LeftButton });
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:414:return this->inputs.equal({ Qt::MiddleButton });
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:418:return this->inputs.equal({ Qt::MiddleButton, Qt::RightButton });
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:422:return this->inputs.equal({ Qt::MiddleButton, Qt::LeftButton });;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:426:return this->inputs.equal({ Qt::Key_Control, Qt::LeftButton });
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:435:return this->inputs.equal({ Qt::MiddleButton });
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:439:return this->inputs.equal({ Qt::Key_Shift, Qt::MiddleButton });
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:443:return this->inputs.equal({ Qt::Key_Control, Qt::MiddleButton });;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_occ_view_controller.cpp:447:return this->inputs.equal({ Qt::Key_Control, Qt::LeftButton });
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_properties_editor.cpp:111:treeItem->setFlags(treeItem->flags() | Qt::ItemIsEnabled);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_properties_editor.cpp:113:treeItem->setFlags(treeItem->flags() & ~Qt::ItemIsEnabled);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_properties_editor.cpp:122:treeItem->setFlags(treeItem->flags() | Qt::ItemIsSelectable);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_properties_editor.cpp:124:treeItem->setFlags(treeItem->flags() & ~Qt::ItemIsSelectable);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_properties_editor.cpp:175:itemProp->setData(1, Qt::DisplayRole, QVariant::fromValue<Property*>(property));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_properties_editor.cpp:176:itemProp->setFlags(Qt::ItemIsSelectable | Qt::ItemIsEnabled | Qt::ItemIsEditable);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_properties_editor.cpp:187:treeItem->setFlags(Qt::ItemIsEnabled);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\app\widget_properties_editor.cpp:204:const QVariant value = treeItem->data(1, Qt::DisplayRole);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\application.cpp:21:#include <atomic>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\application.cpp:51:std::atomic<Document::Identifier> m_seqDocumentIdentifier = {};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\caf_utils.cpp:19:// Note: thread_local implies "static"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\caf_utils.cpp:21:thread_local TCollection_AsciiString entry;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\io_system.cpp:27:#include <mutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\io_system.cpp:284:// Document's model tree within slots connected to signal(and living in other threads)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.cpp:11:std::unique_ptr<ISignalThreadHelper> globalHelper;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.cpp:13:void setGlobalSignalThreadHelper(std::unique_ptr<ISignalThreadHelper> helper)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.cpp:18:ISignalThreadHelper* getGlobalSignalThreadHelper()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:20:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:26:// Provides an interface to deal with signal/slot thread mismatch
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:28:// Typical example is to connect a signal to a slot in main(UI) thread but later on the signal is
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:29:// emitted from within a worker thread. In such case slots would be executed by the worker thread
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:31:// ISignalThreadHelper is used by Signal::connectSlot() to make sure the slots are executed in the
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:32:// thread where the initial connection was created.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:33:class ISignalThreadHelper {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:35:virtual ~ISignalThreadHelper() = default;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:37:// Get implementation-specific context object for the current thread
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:38:virtual std::any getCurrentThreadContext() = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:40:// Executes function 'fn' in target thread referred by 'context'
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:41:// If current thread is different from target thread then implementation has to ensure 'fn' is
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:42:// executed in target thread(eg by enqueuing 'fn' in some event loop)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:43:// 'context' is the implementation-specific thread context object identified in a previous call
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:44:// to getCurrentThreadContext()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:45:virtual void execInThread(const std::any& context, const std::function<void()>& fn) = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:48:// Getter/setter functions of the global ISignalThreadHelper object used by Signal::connectSlot()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:49:// ISignalThreadHelper is optional(by default getGlobalSignalThreadHelper() returns nullptr) in that
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:50:// case expect signal/slot thread mismatches(which might be fine with user client-code)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:51:ISignalThreadHelper* getGlobalSignalThreadHelper();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:52:void setGlobalSignalThreadHelper(std::unique_ptr<ISignalThreadHelper> helper);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:58:// uses ISignalThreadHelper to handle signal/slot thread mismatch
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:83:if (getGlobalSignalThreadHelper()) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:84:auto threadContext = getGlobalSignalThreadHelper()->getCurrentThreadContext();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:85:auto connectThreadId = std::this_thread::get_id();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:87:auto emitThreadId = std::this_thread::get_id();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:88:if (emitThreadId == connectThreadId)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\signal.h:91:getGlobalSignalThreadHelper()->execInThread(threadContext, [=]{ fnSlot(args...); });
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\string_conv.cpp:87:thread_local std::vector<wchar_t> utf16;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\string_conv.cpp:94:thread_local std::vector<char> utf8;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\string_conv.cpp:150:thread_local std::vector<char> utf8;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\task_manager.cpp:12:#include <atomic>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\task_manager.cpp:28:std::atomic<bool> isFinished = false;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\task_manager.cpp:48:std::atomic<TaskId> taskIdSeq = {};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\task_manager.h:40:// probably using a thread pool
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\task_manager.h:44:// Same as run() but execution of the task job is synchronous(it runs in the current thread
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\task_manager.h:59:// Blocks the current thread until task of identifier 'id' has finished
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\task_progress.h:10:#include <atomic>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\base\task_progress.h:63:std::atomic<int> m_value = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\cli\cli_export.cpp:22:#include <atomic>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\cli\cli_export.cpp:36:// Provides thread-safe status of a task
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\cli\cli_export.cpp:38:std::atomic<bool> finished = {};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\cli\cli_export.cpp:39:std::atomic<bool> success = {};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\cli\cli_export.cpp:47:std::atomic<int> exportTaskCount = {};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\cli\main.cpp:28:#include "../qtbackend/qt_signal_thread_helper.h"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\cli\main.cpp:384:setGlobalSignalThreadHelper(std::make_unique<QtSignalThreadHelper>());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\io_assimp\io_assimp.cpp:86:addFlagIfDefined(ASSIMP_CFLAGS_SINGLETHREADED, "single-threaded");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\io_occ\io_occ_caf.cpp:85:std::mutex& cafGlobalMutex()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\io_occ\io_occ_caf.cpp:87:static std::mutex mutex;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\io_occ\io_occ_caf.cpp:88:return mutex;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\io_occ\io_occ_caf.h:20:#include <mutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\io_occ\io_occ_caf.h:31:std::mutex& cafGlobalMutex();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\io_occ\io_occ_caf.h:34:[[maybe_unused]] std::lock_guard<std::mutex> name(Mayo::IO::Private::cafGlobalMutex());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\qtbackend\qt_signal_thread_helper.cpp:7:#include "qt_signal_thread_helper.h"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\qtbackend\qt_signal_thread_helper.cpp:13:std::any QtSignalThreadHelper::getCurrentThreadContext()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\qtbackend\qt_signal_thread_helper.cpp:15:// Note: thread_local implies "static"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\qtbackend\qt_signal_thread_helper.cpp:17:thread_local QObject obj;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\qtbackend\qt_signal_thread_helper.cpp:21:void QtSignalThreadHelper::execInThread(const std::any& context, const std::function<void()>& fn)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\qtbackend\qt_signal_thread_helper.cpp:27:QMetaObject::invokeMethod(qobject, fn, Qt::ConnectionType::QueuedConnection);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\qtbackend\qt_signal_thread_helper.h:13:// Provides handling of signal/slot thread mismatch with the help of Qt
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\qtbackend\qt_signal_thread_helper.h:14:// There will be a single QObject created per thread, so it can be used to enqueue slot functions
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\qtbackend\qt_signal_thread_helper.h:15:class QtSignalThreadHelper : public ISignalThreadHelper {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\qtbackend\qt_signal_thread_helper.h:17:std::any getCurrentThreadContext() override;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\qtbackend\qt_signal_thread_helper.h:18:void execInThread(const std::any& context, const std::function<void()>& fn) override;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\qtcommon\qtcore_utils.cpp:21:Qt::CheckState toQtCheckState(Mayo::CheckState state)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\qtcommon\qtcore_utils.cpp:24:case CheckState::Off: return Qt::Unchecked;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\qtcommon\qtcore_utils.cpp:25:case CheckState::Partially: return Qt::PartiallyChecked;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\qtcommon\qtcore_utils.cpp:26:case CheckState::On: return Qt::Checked;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\qtcommon\qtcore_utils.cpp:29:return Qt::Unchecked;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\qtcommon\qtcore_utils.cpp:32:Mayo::CheckState toCheckState(Qt::CheckState state)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\qtcommon\qtcore_utils.cpp:35:case Qt::Unchecked: return CheckState::Off;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\qtcommon\qtcore_utils.cpp:36:case Qt::PartiallyChecked: return CheckState::Partially;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\qtcommon\qtcore_utils.cpp:37:case Qt::Checked: return CheckState::On;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\qtcommon\qtcore_utils.h:59:// Converts Mayo::CheckState -> Qt::CheckState
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\qtcommon\qtcore_utils.h:60:Qt::CheckState toQtCheckState(Mayo::CheckState state);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\qtcommon\qtcore_utils.h:62:// Converts Qt::CheckState -> Mayo::CheckState
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\src\qtcommon\qtcore_utils.h:63:Mayo::CheckState toCheckState(Qt::CheckState state);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\tests\test_app.cpp:221:recentFiles.push_back(createRecentFile(createColorPixmap(Qt::blue)));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\tests\test_app.cpp:222:recentFiles.push_back(createRecentFile(createColorPixmap(Qt::white)));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\tests\test_app.cpp:223:recentFiles.push_back(createRecentFile(createColorPixmap(Qt::red)));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\tests\test_app.cpp:261:stream << QPixmap();//createColorPixmap(Qt::blue);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\mayo\tests\test_base.cpp:612:// TODO Add CafUtils::labelTag() test for multi-threaded safety

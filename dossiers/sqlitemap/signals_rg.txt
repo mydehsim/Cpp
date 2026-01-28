@@ -1,0 +1,863 @@
+﻿C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\CMakeLists.txt:4:set(SQLITEMAP_VCPKG_JSON "${CMAKE_CURRENT_SOURCE_DIR}/vcpkg.json")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\CMakeLists.txt:5:message(STATUS "Read contents from ${SQLITEMAP_VCPKG_JSON}")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\CMakeLists.txt:6:file(READ ${SQLITEMAP_VCPKG_JSON} VCPKG_JSON_CONTENT)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\CMakeLists.txt:8:message(STATUS "Extract version from ${SQLITEMAP_VCPKG_JSON}")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\CMakeLists.txt:11:string(REGEX REPLACE "\"version-string\"[ \t]*:[ \t]*\"([^\"]+)\"" "\\1" SQLITEMAP_VERSION "${VERSION_MATCH}")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\CMakeLists.txt:12:message(STATUS "Extracted version from ${SQLITEMAP_VCPKG_JSON}: ${SQLITEMAP_VERSION}")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\CMakeLists.txt:14:message(FATAL_ERROR "Could not extract version from ${SQLITEMAP_VCPKG_JSON}")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\CMakeLists.txt:17:project(sqlitemap VERSION ${SQLITEMAP_VERSION} DESCRIPTION "sqlitemap is a lightweight wrapper around SQLite providing a map like interface" LANGUAGES CXX)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\CMakeLists.txt:18:set(CMAKE_CXX_STANDARD 17)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\CMakeLists.txt:24:find_package(unofficial-sqlite3 CONFIG REQUIRED)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\CMakeLists.txt:41:add_library(sqlitemap INTERFACE)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\CMakeLists.txt:43:target_link_libraries(sqlitemap INTERFACE
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\CMakeLists.txt:44:unofficial::sqlite3::sqlite3
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\CMakeLists.txt:47:target_include_directories(sqlitemap INTERFACE
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\LICENSE.txt:3:Copyright (c) 2024-present Benno Waldhauer
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:1:[project_name]: sqlitemap
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:3:# sqlitemap — Persistent Map Backed by SQLite
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:5:![sqlitemap](sqlitemap.png)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:7:[![CI Ubuntu](https://github.com/bw-hro/sqlitemap/actions/workflows/ubuntu.yml/badge.svg?branch=main)](https://github.com/bw-hro/sqlitemap/actions/workflows/ubuntu.yml)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:8:[![CI Windows](https://github.com/bw-hro/sqlitemap/actions/workflows/windows.yml/badge.svg?branch=main)](https://github.com/bw-hro/sqlitemap/actions/workflows/windows.yml)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:9:[![CI macOS](https://github.com/bw-hro/sqlitemap/actions/workflows/macos.yml/badge.svg?branch=main)](https://github.com/bw-hro/sqlitemap/actions/workflows/macos.yml)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:10:[![code coverage](https://bw-hro.github.io/sqlitemap/coverage-report/badge.svg)](https://bw-hro.github.io/sqlitemap/coverage-report)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:13:[![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](https://raw.githubusercontent.com/bw-hro/sqlitemap/main/LICENSE.txt)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:14:[![GitHub Releases](https://img.shields.io/github/release/bw-hro/sqlitemap.svg)](https://github.com/bw-hro/sqlitemap/releases)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:15:[![Vcpkg Version](https://img.shields.io/vcpkg/v/bw-sqlitemap)](https://vcpkg.io/en/package/bw-sqlitemap)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:16:[![Conan Version](https://img.shields.io/conan/v/sqlitemap)](https://conan.io/center/recipes/sqlitemap)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:18:**sqlitemap** is a lightweight C++ wrapper around SQLite that provides a simple, map-like interface.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:19:It’s designed to make working with key-value storage easy and convenient — similar to how [sqlitedict](https://github.com/piskvorky/sqlitedict) works in the Python world.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:24:- Persistent key-value storage using SQLite
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:28:- Minimal dependencies (just requires [SQLite](https://sqlite.org))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:33:- Just add the [sqlitemap.hpp](https://github.com/bw-hro/sqlitemap/releases/latest/download/sqlitemap.hpp) header to your project include files:
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:34:- Make sure that [SQLite](https://sqlite.org) is available
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:37:#include <bw/sqlitemap/sqlitemap.hpp>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:42:Example of a minimal CMake setup using **FetchContent** to obtain **sqlitemap**
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:46:project(sqlitemap-consumer)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:47:set(CMAKE_CXX_STANDARD 17)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:49:# Declare and fetch sqlitemap library
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:52:sqlitemap
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:53:GIT_REPOSITORY https://github.com/bw-hro/sqlitemap.git
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:55:SOURCE_SUBDIR "include" # sqlitemap is single header only
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:57:FetchContent_MakeAvailable(sqlitemap)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:59:# First install SQLite3 on your system
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:60:# e.g. 'sudo apt install libsqlite3-dev'
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:61:find_package(SQLite3 REQUIRED)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:63:add_executable(sqlitemap-consumer main.cpp)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:64:target_include_directories(sqlitemap-consumer PRIVATE "${sqlitemap_SOURCE_DIR}/include")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:65:target_link_libraries(sqlitemap-consumer PRIVATE SQLite::SQLite3)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:67:Example of a minimal CMake setup using **CPM.cmake** to obtain **sqlitemap**
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:71:project(sqlitemap-consumer)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:72:set(CMAKE_CXX_STANDARD 17)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:79:# add sqlitemap and SQLite dependencies
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:80:CPMAddPackage(URI "gh:bw-hro/sqlitemap@1.2.0" DOWNLOAD_ONLY YES)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:81:CPMAddPackage("gh:sjinks/sqlite3-cmake@3.49.1")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:83:add_executable(sqlitemap-consumer main.cpp)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:84:target_include_directories(sqlitemap-consumer PRIVATE "${sqlitemap_SOURCE_DIR}/include")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:85:target_link_libraries(sqlitemap-consumer PRIVATE SQLite::SQLite3)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:90:You can also use the *vcpkg* port `bw-sqlitemap` which handles all dependencies for you
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:93:vcpkg install bw-sqlitemap
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:103:"bw-sqlitemap"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:109:You can also use the *conan* recipe `sqlitemap` which handles all dependencies for you.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:114:sqlitemap/[>=1.2.0]
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:125:project(sqlitemap-consumer)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:127:find_package(sqlitemap REQUIRED)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:130:target_link_libraries(${PROJECT_NAME} PRIVATE sqlitemap::sqlitemap)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:138:#include <bw/sqlitemap/sqlitemap.hpp>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:142:bw::sqlitemap::sqlitemap db("example.sqlite");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:157://     bw::sqlitemap::sqlitemap db(bw::sqlitemap::config()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:158://        .file("example.sqlite")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:180:#include <bw/sqlitemap/sqlitemap.hpp>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:184:bw::sqlitemap::sqlitemap db("example.sqlite");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:203:db.get("a");      // returns value or throws sqlitemap_error if not found
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:214:The **sqlitemap** object manages the lifecycle of the SQLite database connection. When the object is created, it automatically connects to the database. When the object goes out of scope and is destroyed, it ensures that the database connection is properly closed.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:218:bw::sqlitemap::sqlitemap db("example.sqlite");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:229:**sqlitemap** provides transaction management to ensure data consistency and performance. By default, **sqlitemap** does not auto-commit changes for performance reasons, allowing you to group multiple operations into a single transaction. When autocommit is used, the beginning of a multiple command spanning transaction must be stated explicitly.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:241:#include <bw/sqlitemap/sqlitemap.hpp>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:245:bw::sqlitemap::sqlitemap db("example.sqlite"); // no autocommit active
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:281:#include <bw/sqlitemap/sqlitemap.hpp>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:285:bw::sqlitemap::sqlitemap db(bw::sqlitemap::config()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:286:.file("example.sqlite")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:307:#include <bw/sqlitemap/sqlitemap.hpp>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:311:bw::sqlitemap::sqlitemap db(bw::sqlitemap::config()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:312:.file("example.sqlite")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:318:bw::sqlitemap::sqlitemap cities(bw::sqlitemap::config()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:319:.file("example.sqlite")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:327:bw::sqlitemap::sqlitemap countries(bw::sqlitemap::config()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:328:.file("example.sqlite")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:336:auto tables = bw::sqlitemap::get_tablenames("example.sqlite");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:343:**sqlitemap** supports several operation modes that define how the database and its tables are handled. These modes can be configured using the `operation_mode` enum.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:353:#include <bw/sqlitemap/sqlitemap.hpp>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:357:using namespace bw::sqlitemap;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:360:sqlitemap db_readonly(config()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:361:.file("example.sqlite")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:365:In addition to the application-level `operation_mode`, the behavior of underlying SQLite database can be configured using [PRAGMA statements](https://www.sqlite.org/pragma.html). **sqlitemap** provides a convenient API to set these pragmas, which are executed when the connection to the database is established.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:367:An example of configuring **sqlitemap** to optimize for high-concurrency workloads.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:370:#include <bw/sqlitemap/sqlitemap.hpp>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:374:using namespace bw::sqlitemap;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:376:sqlitemap sm(config()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:377:.filename("example.sqlite")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:378:.pragma("journal_mode", "WAL") // DELETE | TRUNCATE | PERSIST | MEMORY | WAL | OFF
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:390:**sqlitemap** supports custom encoding and decoding mechanisms for both keys and values to handle complex data types. By default, **sqlitemap** works with simple key-value pairs of `std::string`. However, you can define custom codecs to serialize and deserialize more complex types, such as structs or user-defined objects.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:394:#include <bw/sqlitemap/sqlitemap.hpp>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:409:sqlitemap db(config(kc, vc));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:419:- [sqlitemap_cereal.cpp](examples/sqlitemap_cereal.cpp) demonstrates how to use **sqlitemap** with custom data types stored as blob using [cereal](https://github.com/USCiLab/cereal).
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:420:- [sqlitemap_json.cpp](examples/sqlitemap_json.cpp) demonstrates how to use **sqlitemap** with custom data types stored as json string using [nlohmann::json](https://github.com/nlohmann/json).
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:421:- [sqlitemap_tiles.cpp](examples/sqlitemap_tiles.cpp) demonstrates how to use **sqlitemap** with custom data types stored as blobs.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:422:- [sqlitemap_zlib.cpp](examples/sqlitemap_zlib.cpp) demonstrates how to use **sqlitemap** to store compressed values using [zlib](https://github.com/madler/zlib).
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:423:- Please make sure to also inspect [sqlitemap_codecs_tests.cpp](test/catch2/unit_tests/sqlitemap_codecs_tests.cpp) were further details regarding encoding/decoding using codecs are covered.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:425:#### Using `sqlitemap_t` for convenience with sqlitemap type construction
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:427:To reduce boilerplate when creating `sqlitemap` instances, the helper alias **`sqlitemap_t`** automatically selects the appropriate codec configuration based on the template arguments you provide.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:430:#include <bw/sqlitemap/sqlitemap.hpp>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:432:using namespace bw::sqlitemap;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:435:sqlitemap_t<> db; // same as just sqlitemap
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:438:sqlitemap_t<int> db;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:439:sqlitemap_t<value_codec_t<my_class, std::string>> db;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:442:sqlitemap_t<key_codec_t<my_class, std::string>> db;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:445:sqlitemap_t<int, double> db;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:448:sqlitemap_t<key_codec_t<int>, value_codec_t<my_class, std::string> db;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:451:Example showing how `sqlitemap_t`, `key_codec_t` and `value_codec_t` support convenient application-specific type aliases and improve readability:
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:454:using namespace bw::sqlitemap;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:467:using tiles_db = sqlitemap_t<location_codec, bitmap_codec>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:473:.filename("tiles.sqlite")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:496:- **sqlitemap** is extensively covered by [unit tests](test), which also serve as documentation and usage examples.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\readme.md:497:- Additionally, [sqlitemap_client](examples/sqlitemap_client.cpp) is a command-line wrapper around **sqlitemap** that demonstrates and covers its most important features and how to embed it into your own project. An executable can be found in the release section.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\vcpkg.json:2:"name": "sqlitemap",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\vcpkg.json:9:"sqlite3",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\macos.yml:36:chmod +x ./build/examples/sqlitemap
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\macos.yml:37:chmod +x ./build/examples/sqlitemap_cereal
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\macos.yml:38:chmod +x ./build/examples/sqlitemap_json
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\macos.yml:39:chmod +x ./build/examples/sqlitemap_tiles
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\macos.yml:40:chmod +x ./build/examples/sqlitemap_zlib
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\macos.yml:41:chmod +x ./build/examples/lines2sqlitemap
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\macos.yml:49:./build/examples/sqlitemap
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\macos.yml:50:./build/examples/sqlitemap_cereal
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\macos.yml:51:./build/examples/sqlitemap_json
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\macos.yml:52:./build/examples/sqlitemap_tiles
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\macos.yml:53:./build/examples/sqlitemap_zlib
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\macos.yml:54:./build/examples/lines2sqlitemap
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\ubuntu.yml:30:chmod +x ./build/examples/sqlitemap
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\ubuntu.yml:31:chmod +x ./build/examples/sqlitemap_cereal
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\ubuntu.yml:32:chmod +x ./build/examples/sqlitemap_json
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\ubuntu.yml:33:chmod +x ./build/examples/sqlitemap_tiles
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\ubuntu.yml:34:chmod +x ./build/examples/sqlitemap_zlib
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\ubuntu.yml:35:chmod +x ./build/examples/lines2sqlitemap
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\ubuntu.yml:43:./build/examples/sqlitemap
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\ubuntu.yml:44:./build/examples/sqlitemap_cereal
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\ubuntu.yml:45:./build/examples/sqlitemap_json
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\ubuntu.yml:46:./build/examples/sqlitemap_tiles
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\ubuntu.yml:47:./build/examples/sqlitemap_zlib
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\ubuntu.yml:48:./build/examples/lines2sqlitemap
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\windows.yml:38:.\build\examples\Release\sqlitemap.exe
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\windows.yml:39:.\build\examples\Release\sqlitemap_cereal.exe
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\windows.yml:40:.\build\examples\Release\sqlitemap_json.exe
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\windows.yml:41:.\build\examples\Release\sqlitemap_tiles.exe
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\windows.yml:42:.\build\examples\Release\sqlitemap_zlib.exe
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\.github\workflows\windows.yml:43:.\build\examples\Release\lines2sqlitemap.exe
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\CMakeLists.txt:8:unofficial::sqlite3::sqlite3
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\CMakeLists.txt:21:set_property(TARGET "${target}" PROPERTY MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\CMakeLists.txt:28:create_example_binary(sqlitemap sqlitemap_client.cpp)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\CMakeLists.txt:29:create_example_binary(lines2sqlitemap lines_to_sqlitemap.cpp)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\CMakeLists.txt:30:create_example_binary(sqlitemap_cereal sqlitemap_cereal.cpp)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\CMakeLists.txt:31:create_example_binary(sqlitemap_json sqlitemap_json.cpp)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\CMakeLists.txt:32:create_example_binary(sqlitemap_tiles sqlitemap_tiles.cpp)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\CMakeLists.txt:33:create_example_binary(sqlitemap_zlib sqlitemap_zlib.cpp)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\lines_to_sqlitemap.cpp:1:// lines2sqlitemap
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\lines_to_sqlitemap.cpp:2:// SPDX-FileCopyrightText: 2024-present Benno Waldhauer
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\lines_to_sqlitemap.cpp:5:#include <atomic>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\lines_to_sqlitemap.cpp:12:#include <bw/sqlitemap/sqlitemap.hpp>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\lines_to_sqlitemap.cpp:14:namespace sm = bw::sqlitemap;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\lines_to_sqlitemap.cpp:16:const char* app_title = "lines2sqlitemap";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\lines_to_sqlitemap.cpp:22:using DB = sm::sqlitemap_t<key_type, value_type>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\lines_to_sqlitemap.cpp:86:std::atomic<key_type> line_count;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\lines_to_sqlitemap.cpp:103:std::string file = "./log.sqlite";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_cereal.cpp:1:// sqlitemap_cereal
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_cereal.cpp:2:// SPDX-FileCopyrightText: 2024-present Benno Waldhauer
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_cereal.cpp:5:#include <bw/sqlitemap/sqlitemap.hpp>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_cereal.cpp:23:bw::sqlitemap::blob person_to_blob(const person& p)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_cereal.cpp:37:person person_from_blob(const bw::sqlitemap::blob& bytes)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_cereal.cpp:49:std::cout << "sqlitemap_cereal - Example of storing struct instances in a sqlitemap as blob\n";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_cereal.cpp:51:// create sqlitemap using custom codec for person values
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_cereal.cpp:52:auto vc = bw::sqlitemap::value_codec(person_to_blob, person_from_blob);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_cereal.cpp:53:bw::sqlitemap::sqlitemap db(bw::sqlitemap::config(vc).filename("persons.db").table("persons"));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:1:// sqlitemap - client
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:2:// SPDX-FileCopyrightText: 2024-present Benno Waldhauer
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:10:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:13:#include <bw/sqlitemap/sqlitemap.hpp>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:16:using namespace bw::sqlitemap;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:18:const char* app_title = "sqlitemap";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:24:: std::runtime_error("SQLITEMAP_CLIENT_TERMINATION_REQUIRED")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:31:std::cout << app_title << " - Simple key-value store based on SQLite" << std::endl;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:70:<< "  sqlitemap -f <file> -t <table> -[rwcnax]*\n"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:71:<< "  sqlitemap <file> <table> -[rwcnax]*\n"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:73:<< "  e.g. sqlitemap ./test.db logs -ca\n"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:78:<< "  -f <file>       SQLite filename\n"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:86:<< "  -v              Verbose, enabled sqlitemap logging\n"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:104:std::string mode_to_string(bw::sqlitemap::operation_mode mode)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:108:case bw::sqlitemap::operation_mode::r:
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:110:case bw::sqlitemap::operation_mode::w:
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:112:case bw::sqlitemap::operation_mode::c:
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:114:case bw::sqlitemap::operation_mode::n:
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:121:std::string mode_to_detailed_string(bw::sqlitemap::operation_mode mode)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:127:case bw::sqlitemap::operation_mode::r:
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:134:class sqlitemap_client
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:137:std::unique_ptr<sqlitemap<>> sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:235:sqlitemap_client(const std::string& file, const std::string& table, operation_mode mode,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:237:: sm(std::make_unique<sqlitemap<>>(file, table, mode, auto_commit, log_level))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:295:sm = std::make_unique<sqlitemap<>>(file, table, om, ac, ll);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:463:catch (const sqlitemap_error& e)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:479:catch (const sqlitemap_error& e)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:526:std::thread file_watcher(
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:540:std::this_thread::sleep_for(std::chrono::seconds(1));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_client.cpp:754:sqlitemap_client client(filename, table, mode, auto_commit, log_level);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_json.cpp:1:// sqlitemap_json
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_json.cpp:2:// SPDX-FileCopyrightText: 2024-present Benno Waldhauer
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_json.cpp:5:#include <bw/sqlitemap/sqlitemap.hpp>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_json.cpp:8:using namespace bw::sqlitemap;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_json.cpp:38:std::cout << "sqlitemap_json - Example of storing struct instances in a sqlitemap as JSON\n";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_json.cpp:40:// create sqlitemap using custom codec for person values
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_json.cpp:42:sqlitemap db(config(vc).filename("data.sqlite").table("persons"));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_tiles.cpp:1:// sqlitemap_tiles
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_tiles.cpp:2:// SPDX-FileCopyrightText: 2024-present Benno Waldhauer
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_tiles.cpp:6:#include <bw/sqlitemap/sqlitemap.hpp>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_tiles.cpp:8:namespace sm = bw::sqlitemap;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_tiles.cpp:57:using db = sm::sqlitemap_t<key_codec, value_codec>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_tiles.cpp:111:std::cout << "sqlitemap_tiles - Demo of using blob data for storing keys and values\n\n";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_zlib.cpp:1:// sqlitemap_zlib
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_zlib.cpp:2:// SPDX-FileCopyrightText: 2024-present Benno Waldhauer
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_zlib.cpp:5:#include <bw/sqlitemap/sqlitemap.hpp>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_zlib.cpp:29:bw::sqlitemap::blob compress_doc(const std::string& input)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_zlib.cpp:35:bw::sqlitemap::blob compressed(sizeof(uint32_t) + compressed_size);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_zlib.cpp:51:std::string decompress_doc(const bw::sqlitemap::blob& compressed)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_zlib.cpp:77:std::cout << "sqlitemap_zlib - Example of storing zlib compressed documents in a sqlitemap\n";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_zlib.cpp:79:auto vc = bw::sqlitemap::value_codec(compress_doc, decompress_doc);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\examples\sqlitemap_zlib.cpp:80:bw::sqlitemap::sqlitemap db(bw::sqlitemap::config(vc).filename("documents.db"));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1:// sqlitemap — Persistent Map Backed by SQLite
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:3:// https://github.com/bw-hro/sqlitemap
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:5:// SPDX-FileCopyrightText: 2024-present Benno Waldhauer
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:18:#include <mutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:23:#include <sqlite3.h>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:25:namespace bw::sqlitemap
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:40:class sqlitemap_error : public std::runtime_error
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:43:sqlitemap_error(const std::string& msg)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:44:: std::runtime_error("sqlitemap_error - " + msg) {};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:116:std::lock_guard<std::mutex> lg(log_mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:128:static inline std::mutex log_mutex;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:156:-> decltype(bw::sqlitemap::codecs::to_string(std::declval<U>()), std::true_type());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:171:return bw::sqlitemap::codecs::to_string(value);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:192:sqlite3* db = nullptr)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:204:auto sqlite_err = db ? sqlite3_errmsg(db) : "";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:205:throw sqlitemap_error(msg + (db ? " - sqlite3_errmsg: " : "") + sqlite_err);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:209:inline void require_return_code(int rc, int rc_expected, sqlite3* db = nullptr)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:214:inline void check_ok(int rc, const std::string& message, sqlite3* db = nullptr)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:216:require_return_code(rc, SQLITE_OK, message, db);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:219:inline void check_ok(int rc, sqlite3* db = nullptr)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:224:inline void check_done(int rc, const std::string& message, sqlite3* db = nullptr)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:226:require_return_code(rc, SQLITE_DONE, message, db);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:229:inline void check_done(int rc, sqlite3* db = nullptr)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:234:template <typename T> constexpr bool has_native_sqlite_support()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:240:template <typename T> T column_value(sqlite3_stmt* stmt, int index)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:244:const char* text = reinterpret_cast<const char*>(sqlite3_column_text(stmt, index));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:254:return static_cast<T>(sqlite3_column_int(stmt, index));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:258:return static_cast<T>(sqlite3_column_int64(stmt, index));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:263:return static_cast<T>(sqlite3_column_double(stmt, index));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:267:const void* data = sqlite3_column_blob(stmt, index);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:272:int num_bytes = sqlite3_column_bytes(stmt, index);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:284:static_assert(has_native_sqlite_support<T>(), "Unsupported type for sqlite_column_value.");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:288:template <typename T> int bind_param(sqlite3_stmt* stmt, int index, const T& value)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:292:return sqlite3_bind_text(stmt, index, value.c_str(), -1, SQLITE_TRANSIENT);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:298:return sqlite3_bind_int(stmt, index, static_cast<int>(value));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:302:return sqlite3_bind_int64(stmt, index, static_cast<sqlite3_int64>(value));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:307:return sqlite3_bind_double(stmt, index, static_cast<double>(value));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:311:return sqlite3_bind_blob(stmt, index, value.data(), value.size(), SQLITE_TRANSIENT);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:315:return sqlite3_bind_null(stmt, index);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:320:static_assert(has_native_sqlite_support<T>(),
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:321:"Unsupported type for sqlite3_bind. Supported types are std::string, "
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:323:return SQLITE_ERROR; // should never be reached
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:328:int bind_param_checked(sqlite3_stmt* stmt, int index, const T& value,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:329:const std::string& message = "", sqlite3* db = nullptr)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:336:inline int prepare_checked(sqlite3* db, const std::string& sql, sqlite3_stmt** stmt)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:338:int rc = sqlite3_prepare_v2(db, sql.c_str(), -1, stmt, nullptr);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:343:inline int exec_checked(sqlite3* db, const std::string& sql,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:347:int rc = sqlite3_exec(db, sql.c_str(), callback, first_arg_to_callback, nullptr);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:381:// Generates a unique name for the temporary sqlite database.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:394:std::string prefix = "sqlitemap";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:405:enum class sqlite_storage_class
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:413:template <typename T> constexpr sqlite_storage_class sqlite_storage_class_from_type()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:417:return sqlite_storage_class::INTEGER;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:421:return sqlite_storage_class::REAL;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:425:return sqlite_storage_class::TEXT;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:429:return sqlite_storage_class::TEXT;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:433:return sqlite_storage_class::BLOB;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:437:inline std::string to_string(sqlite_storage_class sc)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:441:case sqlite_storage_class::INTEGER:
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:443:case sqlite_storage_class::REAL:
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:445:case sqlite_storage_class::TEXT:
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:447:case sqlite_storage_class::BLOB:
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:642:details::has_native_sqlite_support<T>(),
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:643:"Type has no native sqlite support which is required when using identity function");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:660:details::has_native_sqlite_support<T>(),
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:661:"Type has no native sqlite support which is required when using identity function");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:778:configuration& log_level(bw::sqlitemap::log_level log_level) &
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:783:configuration&& log_level(bw::sqlitemap::log_level log_level) &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:789:bw::sqlitemap::log_level log_level() const
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:867:bw::sqlitemap::log_level _log_level = default_log_level;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:922:* SQL queries executed on a SQLite database. It decodes keys and values using
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:926:* The class internally manages the SQLite statement lifecycle and caches results
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:934:* all evaluated rows for efficient repeated access. It is not thread-safe.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:945:lazy_result(sqlite3* db, const std::string& query, const configuration<CODEC_PAIR>* config)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1019:int rc = sqlite3_step(_stmt);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1020:if (rc == SQLITE_ROW)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1049:throw sqlitemap_error("Unsopported column option");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1052:else if (rc == SQLITE_DONE)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1059:auto msg = "Error during SQLite iteration: " + std::string(sqlite3_errmsg(_db));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1061:throw sqlitemap_error(msg);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1086:sqlite3_finalize(_stmt);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1090:sqlite3* _db;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1093:sqlite3_stmt* _stmt;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1100:* @class sqlitemap_iterator
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1104:* the results of an SQL query executed on a SQLite database. It supports
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1119:template <typename CODEC_PAIR, typename KV, column_option COL_OPT> class sqlitemap_iterator
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1132:sqlitemap_iterator(sqlite3* db, const std::string& query,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1140:sqlitemap_iterator(value_type&& row, const configuration<CODEC_PAIR>* config)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1147:sqlitemap_iterator()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1152:sqlitemap_iterator& operator++()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1162:sqlitemap_iterator operator++(int)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1164:sqlitemap_iterator temp = *this;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1169:sqlitemap_iterator operator+(difference_type n) const
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1171:sqlitemap_iterator temp = *this;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1177:bool operator==(const sqlitemap_iterator& other) const
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1187:bool operator!=(const sqlitemap_iterator& other) const
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1244:* @class const_sqlitemap_iterator
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1248:* which is the const version of sqlitemap_iterator.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1254:* const_sqlitemap_iterator is the const version of sqlitemap_iterator and follows the same
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1257:template <typename CODEC_PAIR, typename KV, column_option COL_OPT> class const_sqlitemap_iterator
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1260:using base_iterator = sqlitemap_iterator<CODEC_PAIR, KV, COL_OPT>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1267:const_sqlitemap_iterator(sqlite3* db, const std::string& query,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1273:const_sqlitemap_iterator(value_type&& row, const configuration<CODEC_PAIR>* config)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1278:const_sqlitemap_iterator() = default;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1288:const_sqlitemap_iterator& operator++()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1294:const_sqlitemap_iterator operator+(difference_type n)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1301:bool operator==(const const_sqlitemap_iterator& other) const
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1306:bool operator!=(const const_sqlitemap_iterator& other) const
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1318:throw sqlitemap_error("File " + filename + " does not exist");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1320:sqlite3* db;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1321:int rc = sqlite3_open(filename.c_str(), &db);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1324:sqlite3_stmt* stmt = nullptr;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1325:auto sql = R"(SELECT name FROM sqlite_master WHERE type="table")";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1332:int rc = sqlite3_step(stmt);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1333:while (rc == SQLITE_ROW)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1338:rc = sqlite3_step(stmt);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1345:sqlite3_finalize(stmt);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1349:sqlite3_finalize(stmt);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1353:template <typename K, typename V> struct sqlitemap_node_type
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1356:sqlitemap_node_type()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1360:sqlitemap_node_type(K key, V&& value)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1385:* @class sqlitemap
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1386:* @brief High-level C++ interface for SQLite-based key-value maps with codec support.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1389:* key-value data in a SQLite database. It supports custom codecs for encoding/decoding keys
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1405:* @note To simplify construction of `sqlitemap` instances with different combinations of
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1406:* codecs or native types, the helper alias `sqlitemap_t` is provided. It allows users
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1407:* to create `sqlitemap` types without specifying the full codec pair explicitly,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1415:template <typename CODEC_PAIR = std::decay_t<decltype(config().codecs())>> class sqlitemap
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1421:using node_type = sqlitemap_node_type<key_type, mapped_type>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1426:using iterator = sqlitemap_iterator<CODEC_PAIR, value_type, column_option::key_value>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1428:const_sqlitemap_iterator<CODEC_PAIR, value_type, column_option::key_value>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1430:using key_iterator = sqlitemap_iterator<CODEC_PAIR, key_type, column_option::key>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1431:using const_key_iterator = const_sqlitemap_iterator<CODEC_PAIR, key_type, column_option::key>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1433:using value_iterator = sqlitemap_iterator<CODEC_PAIR, mapped_type, column_option::value>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1435:const_sqlitemap_iterator<CODEC_PAIR, mapped_type, column_option::value>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1437:struct sqlitemap_insert_return_type
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1443:using insert_return_type = sqlitemap_insert_return_type;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1448:value_ref(sqlitemap<CODEC_PAIR>* map, const K& key, V value)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1475:sqlitemap<CODEC_PAIR>* _map;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1486:sqlitemap(std::string filename = default_filename, std::string table = default_table,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1489:: sqlitemap(bw::sqlitemap::config() // use default configuration
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1498:sqlitemap(configuration<CODEC_PAIR> config)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1521:throw sqlitemap_error(ex.what());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1529:throw sqlitemap_error("The directory does not exist: " + dir.string());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1531:log().debug("sqlitemap - file: '" + _config.filename() + "' table: '" + _config.table() +
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1532:"' sqlite3_libversion: " + sqlite3_libversion());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1537:~sqlitemap()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1548:log().error(std::string("Descruction of sqlitemap failed. Error: ") + ex.what());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1552:sqlitemap(sqlitemap&& other) noexcept
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1559:log().debug("sqlitemap moved successfully");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1562:sqlitemap& operator=(sqlitemap&& other) noexcept
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1571:log().debug("sqlitemap move assigned successfully");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1577:sqlitemap(const sqlitemap&) = delete;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1578:sqlitemap& operator=(const sqlitemap&) = delete;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1584:int rc = SQLITE_ERROR;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1588:rc = sqlite3_open_v2(file.c_str(), &db, SQLITE_OPEN_READONLY, nullptr);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1593:rc = sqlite3_open(file.c_str(), &db);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1601:sqlite3_close(db);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1623:throw sqlitemap_error(error_message);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1634:auto key_type = codecs::to_string(sqlite_storage_class_from_type<db_key_type>());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1635:auto value_type = codecs::to_string(sqlite_storage_class_from_type<db_mapped_type>());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1650:sqlite3_close(db);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1655:// Get the underlying SQLite connection object, this is used for advanced users
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1657:sqlite3* get_connection() const
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1665:throw sqlitemap_error("Refusing to write to read-only sqlitemap");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1667:sqlite3_stmt* stmt = nullptr;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1679:// sqlite auto commits changes when _no_ transactions was started by user
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1683:details::check_done(sqlite3_step(stmt), db);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1684:sqlite3_finalize(stmt);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1689:sqlite3_finalize(stmt);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1694:// get value associated with key. Throws a sqliteman_error when key does not exist
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1704:throw sqlitemap_error("Key '" + details::as_string_or(key) + "' not found in database");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1711:sqlite3_stmt* stmt = nullptr;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1720:int rc = sqlite3_step(stmt);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1721:if (rc == SQLITE_DONE)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1723:sqlite3_finalize(stmt);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1726:details::require_return_code(rc, SQLITE_ROW, "Failed to execute statement", db);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1729:sqlite3_finalize(stmt);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1737:sqlite3_finalize(stmt);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1764:throw sqlitemap_error("Refusing to delete from read-only sqlitemap");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1766:sqlite3_stmt* stmt = nullptr;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1775:// sqlite auto commits changes when _no_ transactions was started by user
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1779:details::check_done(sqlite3_step(stmt), db);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1780:sqlite3_finalize(stmt);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1785:sqlite3_finalize(stmt);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1792:// `select count (*)` is super slow in sqlite but ok for now?
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1816:throw sqlitemap_error("Refusing to insert into read-only sqlitemap");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1834:throw sqlitemap_error("Refusing to insert into read-only sqlitemap");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1851:throw sqlitemap_error("Refusing to insert into read-only sqlitemap");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1864:throw sqlitemap_error("Refusing to write to read-only sqlitemap");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1878:throw sqlitemap_error("Refusing to write to read-only sqlitemap");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1891:throw sqlitemap_error("Refusing to write to read-only sqlitemap");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1896:// As sqlitemap has unordered keys, the hint will be ignored so that this methods behavior is
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1901:throw sqlitemap_error("Refusing to write to read-only sqlitemap");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1910:throw sqlitemap_error("Refusing to write to read-only sqlitemap");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1924:throw sqlitemap_error("Refusing to write to read-only sqlitemap");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1938:throw sqlitemap_error("Refusing to write to read-only sqlitemap");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1952:throw sqlitemap_error("Refusing to write to read-only sqlitemap");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1982:sqlite3_stmt* stmt = nullptr;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1991:int rc = sqlite3_step(stmt);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1992:details::require_return_code(rc, SQLITE_ROW, "Failed to execute statement", db);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:1995:sqlite3_finalize(stmt);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2002:sqlite3_finalize(stmt);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2015:throw sqlitemap_error("Refusing to clear read-only sqlitemap");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2028:throw sqlitemap_error("Refusing to erase from read-only sqlitemap");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2041:throw sqlitemap_error("Refusing to erase from read-only sqlitemap");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2056:throw sqlitemap_error("Refusing to extract from read-only sqlitemap");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2071:throw sqlitemap_error("Refusing to extract from read-only sqlitemap");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2096:int rc = sqlite3_exec(db, "BEGIN TRANSACTION", nullptr, nullptr, nullptr);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2102:int rc = sqlite3_exec(db, "COMMIT", nullptr, nullptr, nullptr);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2108:int rc = sqlite3_exec(db, "ROLLBACK", nullptr, nullptr, nullptr);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2117:sqlite3_close(db);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2138:throw sqlitemap_error("Refusing to terminate read-only sqlitemap");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2166:return "sqlitemap(" + _config.filename() + ")";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2360:sqlite3* db;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2366:// Helper alias templates for sqlitemap with different number of template arguments
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2368:struct sqlitemap_alias_no_arg
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2371:using type = sqlitemap<codec_pair>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2374:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2376:template <typename CODEC_ARG, typename Enable = void> struct sqlitemap_alias_1_arg;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2379:template <typename CODEC_ARG> struct sqlitemap_alias_1_arg<CODEC_ARG, std::enable_if_t<
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2382:using type = sqlitemap<std::decay_t<CODEC_ARG>>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2386:template <typename CODEC_ARG> struct sqlitemap_alias_1_arg<CODEC_ARG, std::enable_if_t<
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2390:using type = sqlitemap<codecs::codec_pair<std::decay_t<CODEC_ARG>, value_codec_t>>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2394:template <typename CODEC_ARG> struct sqlitemap_alias_1_arg<CODEC_ARG, std::enable_if_t<
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2398:using type = sqlitemap<codecs::codec_pair<key_codec_t, std::decay_t<CODEC_ARG>>>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2402:template <typename CODEC_ARG> struct sqlitemap_alias_1_arg<CODEC_ARG, std::enable_if_t<
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2410:using value_codec_out_t = std::conditional_t<details::has_native_sqlite_support<CODEC_ARG>(),CODEC_ARG, std::string>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2412:using type = sqlitemap<codecs::codec_pair<key_codec_t, value_codec_t>>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2419:struct sqlitemap_alias_2_arg;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2422:struct sqlitemap_alias_2_arg<KEY_CODEC, VALUE_CODEC, std::enable_if_t<
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2433:"sqlitemap_alias_2_arg: KEY_CODEC must be a key codec");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2435:"sqlitemap_alias_2_arg: VALUE_CODEC must be a value codec");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2437:using type = sqlitemap<codecs::codec_pair<decayed_key_t, decayed_value_t>>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2441:struct sqlitemap_alias_2_arg<KEY_CODEC, VALUE_CODEC, std::enable_if_t<
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2443:details::has_native_sqlite_support<std::decay_t<KEY_CODEC>>() &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2450:using type = sqlitemap<codecs::codec_pair<key_codec_t, decayed_value_t>>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2454:struct sqlitemap_alias_2_arg<KEY_CODEC, VALUE_CODEC, std::enable_if_t<
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2457:details::has_native_sqlite_support<std::decay_t<VALUE_CODEC>>()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2463:using type = sqlitemap<codecs::codec_pair<decayed_key_t, value_codec_t>>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2467:struct sqlitemap_alias_2_arg<KEY_TYPE, VALUE_TYPE, std::enable_if_t<
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2469:details::has_native_sqlite_support<std::decay_t<KEY_TYPE>>() &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2470:details::has_native_sqlite_support<std::decay_t<VALUE_TYPE>>()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2477:using type = sqlitemap<codecs::codec_pair<key_codec_t, value_codec_t>>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2480:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2482:template <typename... Ts> struct sqlitemap_t_helper;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2484:template <> struct sqlitemap_t_helper<>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2486:using type = typename sqlitemap_alias_no_arg::type;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2489:template <typename T> struct sqlitemap_t_helper<T>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2491:using type = typename sqlitemap_alias_1_arg<T>::type;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2494:template <typename K, typename V> struct sqlitemap_t_helper<K, V>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2496:using type = typename sqlitemap_alias_2_arg<K, V>::type;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2500:* @brief Helper alias for constructing `sqlitemap` types with flexible template arguments.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2502:* `sqlitemap_t` is a variadic template alias that selects the appropriate `sqlitemap`
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2505:* construct `sqlitemap` types from:
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2515:* sqlitemap_t<>                 // uses default configured codecs
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2516:* sqlitemap_t<int>              // key: int (native), default value codec
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2517:* sqlitemap_t<key_codec<int>>() // custom key codec
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2518:* sqlitemap_t<int, std::string> // both native types, identity codecs generated
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2524:* sqlitemap<codecs::codec_pair<codecs::key_codec<...>, codecs::value_codec<...>>>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2536:*    - If it is a native type → identity codec if supported by SQLite, otherwise fallback
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2545:* @tparam Ts Template parameters controlling how the final `sqlitemap` type is derived:
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2551:*       SQLite support (e.g., integral types, floating-point types, std::string, blob,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2554:* @see sqlitemap, key_codec, value_codec, codec_pair
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2556:template <typename... Ts> using sqlitemap_t = typename sqlitemap_t_helper<Ts...>::type;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\include\bw\sqlitemap\sqlitemap.hpp:2676:} // namespace bw::sqlitemap
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\CMakeLists.txt:4:"catch2/unit_tests/sqlitemap_algorithms_tests.cpp"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\CMakeLists.txt:5:"catch2/unit_tests/sqlitemap_codecs_tests.cpp"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\CMakeLists.txt:6:"catch2/unit_tests/sqlitemap_core_tests.cpp"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\CMakeLists.txt:7:"catch2/unit_tests/sqlitemap_helper_tests.cpp"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\CMakeLists.txt:11:MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\CMakeLists.txt:17:target_link_libraries(tests PRIVATE unofficial::sqlite3::sqlite3)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\CMakeLists.txt:21:target_compile_options(tests PRIVATE --coverage -fprofile-update=atomic)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\CMakeLists.txt:22:target_link_options(tests PRIVATE --coverage -fprofile-update=atomic)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\conversion_functor.hpp:1:// sqlitemap
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\conversion_functor.hpp:2:// SPDX-FileCopyrightText: 2024-present Benno Waldhauer
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\custom.hpp:1:// sqlitemap
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\custom.hpp:2:// SPDX-FileCopyrightText: 2024-present Benno Waldhauer
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\custom.hpp:91:namespace bw::sqlitemap::codecs
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\custom.hpp:99:} // namespace bw::sqlitemap::codecs
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_algorithms_tests.cpp:1:// sqlitemap
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_algorithms_tests.cpp:2:// SPDX-FileCopyrightText: 2024-present Benno Waldhauer
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_algorithms_tests.cpp:5:#include <bw/sqlitemap/sqlitemap.hpp>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_algorithms_tests.cpp:11:using namespace bw::sqlitemap;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_algorithms_tests.cpp:18:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_algorithms_tests.cpp:42:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_algorithms_tests.cpp:57:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_algorithms_tests.cpp:72:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_algorithms_tests.cpp:92:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_algorithms_tests.cpp:118:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_algorithms_tests.cpp:136:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_algorithms_tests.cpp:152:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_algorithms_tests.cpp:170:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_algorithms_tests.cpp:181:sqlitemap unique;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_algorithms_tests.cpp:193:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_algorithms_tests.cpp:203:sqlitemap sm_with_long;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_algorithms_tests.cpp:214:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_algorithms_tests.cpp:231:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_algorithms_tests.cpp:240:sqlitemap sm_with_empty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_algorithms_tests.cpp:251:sqlitemap sm1;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_algorithms_tests.cpp:255:sqlitemap sm2;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_algorithms_tests.cpp:261:sqlitemap sm3;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_algorithms_tests.cpp:269:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_algorithms_tests.cpp:282:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_algorithms_tests.cpp:295:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:1:// sqlitemap
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:2:// SPDX-FileCopyrightText: 2024-present Benno Waldhauer
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:11:#include <bw/sqlitemap/sqlitemap.hpp>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:13:using namespace bw::sqlitemap;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:39:TEST_CASE("sqlitemap maps c++ types to sqlite storage classes", "[codecs]")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:41:using sc = codecs::sqlite_storage_class;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:48:REQUIRE(codecs::sqlite_storage_class_from_type<int>() == sc::INTEGER);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:49:REQUIRE(codecs::sqlite_storage_class_from_type<long>() == sc::INTEGER);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:50:REQUIRE(codecs::sqlite_storage_class_from_type<float>() == sc::REAL);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:51:REQUIRE(codecs::sqlite_storage_class_from_type<double>() == sc::REAL);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:52:REQUIRE(codecs::sqlite_storage_class_from_type<std::string>() == sc::TEXT);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:53:REQUIRE(codecs::sqlite_storage_class_from_type<const char*>() == sc::TEXT);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:54:REQUIRE(codecs::sqlite_storage_class_from_type<std::vector<std::byte>>() == sc::BLOB);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:57:TEST_CASE("sqlitemap uses string to string conversion as default codecs for key and value",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:60:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:101:TEST_CASE("sqlitemap can be configured to use custom codecs", "[codecs]")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:108:sqlitemap sm_kv(config(kc, vc));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:128:sqlitemap sm_k(config(kc));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:148:sqlitemap sm_v(config(vc));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:179:sqlitemap sm(config(kc, vc));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:196:sqlitemap sm(config(kc, vc));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:223:auto sm = sqlitemap(config(kc, vc));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:229:REQUIRE_THROWS_AS(sm.get(42), sqlitemap_error);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:241:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:269:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:273:sqlitemap sm(config(kc, vc));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:279:REQUIRE_THROWS_AS(sm.get(42), sqlitemap_error);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:311:TEMPLATE_TEST_CASE("sqlitemap detects storage type", "[codecs]", //
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:318:sqlitemap sm_kv(config(kc, vc));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:323:sqlitemap sm_v(config(vc));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:330:TEST_CASE("what happens when sqlitemap is opened with wrong storage type?", "[codecs]")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:333:std::string file = (temp_dir.path() / "db.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:336:sqlitemap sm(config<int, double>().filename(file).auto_commit(true));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:342:sqlitemap sm(config<int, std::string>().filename(file).auto_commit(true));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:349:sqlitemap sm(config<int, double>().filename(file).auto_commit(true));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:374:sqlitemap sm(config(vc));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:383:TEST_CASE("sqlitemap_t can be used as a member variable referencing a sqlitemap specialization",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:402:sqlitemap_t<Post>& db()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:430:sqlitemap_t<Post> db_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:444:TEST_CASE("sqlitemap_t codec alias helpers simplify referencing specialized sqlitemap types.",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:451:std::string file = (temp_dir.path() / "db.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:453:using SM_DEFAULT = sqlitemap_t<>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:461:using SM_KC_0ARG = sqlitemap_t<key_codec_t<>>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:469:using SM_KC_1ARG = sqlitemap_t<key_codec_t<int>>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:479:using SM_KC_2ARG = sqlitemap_t<key_codec_t<int, std::string>>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:489:using SM_VC_0ARG = sqlitemap_t<value_codec_t<>>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:497:using SM_VC_1ARG = sqlitemap_t<value_codec_t<int>>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:507:using SM_VC_2ARG = sqlitemap_t<value_codec_t<int, std::string>>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:517:using SM_VC_BY_VALUE = sqlitemap_t<bw::testhelper::custom>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:530:using SM_VC_BY_VALUE_INT = sqlitemap_t<int>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:540:using SM_KC_VC = sqlitemap_t<key_codec_t<int, std::string>, value_codec_t<int, std::string>>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:551:using SM_KC_NAT_VC = sqlitemap_t<int, value_codec_t<int, std::string>>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:562:using SM_KC_VC_NAT = sqlitemap_t<key_codec_t<int, std::string>, bool>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:573:using SM_KC_NAT_VC_NAT = sqlitemap_t<int, bool>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_codecs_tests.cpp:583:auto tables = bw::sqlitemap::get_tablenames(file);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1:// sqlitemap
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:2:// SPDX-FileCopyrightText: 2024-present Benno Waldhauer
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:5:#include <bw/sqlitemap/sqlitemap.hpp>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:7:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:13:using namespace bw::sqlitemap;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:17:TEST_CASE("sqlitemap assignment")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:20:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:24:sqlitemap smc(config<int, double>());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:27:auto sm_ptr = std::make_unique<sqlitemap<>>();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:30:auto smc_ptr = std::make_unique<sqlitemap_t<int, double>>(config<int, double>());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:35:using DB = sqlitemap<>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:50:auto file = temp_dir.path() / "db.sqlite";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:53:REQUIRE((sqlitemap(file.string(), "cache", operation_mode::r).get("app-1") == "123"));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:56:TEST_CASE("sqlitemap move constructor and assignment")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:59:auto file = (temp_dir.path() / "db.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:61:sqlitemap sm1(config().filename(file).log_level(log_level::trace));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:67:sqlitemap sm2(std::move(sm1));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:74:sqlitemap sm3;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:83:sqlitemap sm4(config().filename(file).log_level(log_level::trace));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:100:TEST_CASE("sqlitemap can be stored in a std::vector")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:103:auto file1 = (temp_dir.path() / "db1.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:104:auto file2 = (temp_dir.path() / "db2.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:106:std::vector<sqlitemap<>> db_vector;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:108:db_vector.push_back(sqlitemap(config().filename(file2).log_level(log_level::debug)));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:130:TEST_CASE("sqlitemap can be stored in a std::map")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:133:auto file1 = (temp_dir.path() / "db1.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:134:auto file2 = (temp_dir.path() / "db2.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:136:std::map<std::string, sqlitemap<>> db_map;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:138:db_map["first"] = sqlitemap<>(config().filename(file1).log_level(log_level::debug));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:139:db_map["second"] = sqlitemap<>(config().filename(file2).log_level(log_level::debug));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:152:TEST_CASE("sqlitemap tries to avoid copies of configuration and codecs")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:156:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:213:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:218:sqlitemap sm(test_config{&test_config_counts});
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:236:sqlitemap sm(config(key_codec(key_codec_encode_functor{&kc_encode_counts},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:294:sqlitemap sm(config(kc, vc)); // only copy of codecs, configuration is passed as rvalue
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:351:sqlitemap sm(cfg); // second copy of codecs, as the whole configuration is copied
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:403:using DB = sqlitemap_t<kc_t, vc_t>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:458:TEST_CASE("sqlitemap configuration offers a fluent interface")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:462:.filename("test_db.sqlite")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:468:.pragma("journal_mode", "WAL")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:472:REQUIRE(cfg.filename() == "test_db.sqlite");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:477:REQUIRE(cfg.pragmas() == std::vector<std::string>{"PRAGMA journal_mode = WAL",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:483:cfg2.filename("test_db2.sqlite");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:492:REQUIRE(cfg2.filename() == "test_db2.sqlite");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:501:TEST_CASE("sqlitemap can be represented as string")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:503:sqlitemap sm(config().filename(":memory:"));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:504:REQUIRE(sm.to_string() == "sqlitemap(:memory:)");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:507:REQUIRE(sm.to_string() == "sqlitemap(:memory:)");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:512:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:523:sqlitemap sm(config().filename(":memory:"));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:531:auto file = "./not-existing-dir/db.sqlite";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:535:REQUIRE_THROWS_MATCHES(sqlitemap(config().filename(file)), sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:536:MessageMatches(StartsWith("sqlitemap_error") &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:542:auto file1 = "db.sqlite";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:544:REQUIRE_NOTHROW(sqlitemap(config().filename(file1)));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:546:auto file2 = "./db.sqlite";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:548:REQUIRE_NOTHROW(sqlitemap(config().filename(file2)));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:558:auto file = (temp_dir.path() / "db.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:562:sqlitemap sm_1(config().filename(file).mode(operation_mode::n));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:574:sqlitemap sm_2(config().filename(file).mode(operation_mode::n));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:586:TEST_CASE("Size of sqlitemap can be queryied")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:588:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:617:TEST_CASE("Create sqlitemap")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:620:static auto given_file = temp_dir.path() / "db.sqlite";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:632:sqlitemap sm(config().filename(file).mode(mode));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:640:TEST_CASE("Terminate sqlitemap")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:645:static auto given_file = temp_dir.path() / "db.sqlite";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:662:sqlitemap create(config().filename(file).mode(operation_mode::n));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:670:sqlitemap sm(config().filename(file).mode(mode));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:682:TEST_CASE("Read-only mode 'r' does not allow sqlitemap db creation/termination")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:687:static auto file = (temp_dir.path() / "db.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:692:REQUIRE_THROWS_MATCHES(sqlitemap(config().filename("").mode(operation_mode::r)),
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:693:sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:694:MessageMatches(StartsWith("sqlitemap_error") &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:697:REQUIRE_THROWS_MATCHES(sqlitemap(config().filename(":memory:").mode(operation_mode::r)),
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:698:sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:699:MessageMatches(StartsWith("sqlitemap_error") &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:702:REQUIRE_THROWS_MATCHES(sqlitemap(config().filename(file).mode(operation_mode::r)),
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:703:sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:704:MessageMatches(StartsWith("sqlitemap_error") &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:711:sqlitemap sm(config().filename(file).table("table_a").mode(operation_mode::c));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:720:sqlitemap(config().filename(file).table("table_x").mode(operation_mode::r)),
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:721:sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:722:MessageMatches(StartsWith("sqlitemap_error") &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:728:sqlitemap sm(config().filename(file).table("table_a").mode(operation_mode::r));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:735:sm.terminate(), sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:736:MessageMatches(StartsWith("sqlitemap_error") &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:737:ContainsSubstring("Refusing to terminate read-only sqlitemap")));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:740:TEST_CASE("Read-only mode 'r' does not allow to change sqlitemap")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:745:static auto file = (temp_dir.path() / "db.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:748:sqlitemap sm(config().filename(file).table("table_a").mode(operation_mode::c));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:756:sqlitemap sm(config().filename(file).table("table_a").mode(operation_mode::r));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:763:sm.set("k2", "v2"), sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:764:MessageMatches(StartsWith("sqlitemap_error") &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:765:ContainsSubstring("Refusing to write to read-only sqlitemap")));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:769:sm.insert(std::pair{"k2", "v2"}), sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:770:MessageMatches(StartsWith("sqlitemap_error") &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:771:ContainsSubstring("Refusing to insert into read-only sqlitemap")));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:774:sm.insert({{"k2", "v2"}, {"k3", "v3"}}), sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:775:MessageMatches(StartsWith("sqlitemap_error") &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:776:ContainsSubstring("Refusing to insert into read-only sqlitemap")));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:780:sm.insert(key_value_pairs.begin(), key_value_pairs.end()), sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:781:MessageMatches(StartsWith("sqlitemap_error") &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:782:ContainsSubstring("Refusing to insert into read-only sqlitemap")));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:785:sm.insert_or_assign("k2", "v2"), sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:786:MessageMatches(StartsWith("sqlitemap_error") &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:787:ContainsSubstring("Refusing to write to read-only sqlitemap")));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:791:sm.insert_or_assign(k2, "v2"), sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:792:MessageMatches(StartsWith("sqlitemap_error") &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:793:ContainsSubstring("Refusing to write to read-only sqlitemap")));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:797:sm.emplace("k2", "v2"), sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:798:MessageMatches(StartsWith("sqlitemap_error") &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:799:ContainsSubstring("Refusing to write to read-only sqlitemap")));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:802:sm.emplace_hint(sm.cbegin(), "k2", "v2"), sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:803:MessageMatches(StartsWith("sqlitemap_error") &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:804:ContainsSubstring("Refusing to write to read-only sqlitemap")));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:807:sm.try_emplace("k2", "v2"), sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:808:MessageMatches(StartsWith("sqlitemap_error") &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:809:ContainsSubstring("Refusing to write to read-only sqlitemap")));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:812:sm.try_emplace(k2, "v2"), sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:813:MessageMatches(StartsWith("sqlitemap_error") &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:814:ContainsSubstring("Refusing to write to read-only sqlitemap")));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:817:sm.try_emplace(sm.cbegin(), "k2", "v2"), sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:818:MessageMatches(StartsWith("sqlitemap_error") &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:819:ContainsSubstring("Refusing to write to read-only sqlitemap")));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:822:sm.try_emplace(sm.cend(), k2, "v2"), sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:823:MessageMatches(StartsWith("sqlitemap_error") &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:824:ContainsSubstring("Refusing to write to read-only sqlitemap")));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:828:sm.extract("k1"), sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:829:MessageMatches(StartsWith("sqlitemap_error") &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:830:ContainsSubstring("Refusing to extract from read-only sqlitemap")));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:833:sm.extract(sm.cbegin()), sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:834:MessageMatches(StartsWith("sqlitemap_error") &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:835:ContainsSubstring("Refusing to extract from read-only sqlitemap")));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:839:sm.erase("k1"), sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:840:MessageMatches(StartsWith("sqlitemap_error") &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:841:ContainsSubstring("Refusing to erase from read-only sqlitemap")));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:844:sm.erase_if([](auto entry) { return true; }), sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:845:MessageMatches(StartsWith("sqlitemap_error") &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:846:ContainsSubstring("Refusing to erase from read-only sqlitemap")));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:850:sm.del("k1"), sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:851:MessageMatches(StartsWith("sqlitemap_error") &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:852:ContainsSubstring("Refusing to delete from read-only sqlitemap")));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:856:sm.clear(), sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:857:MessageMatches(StartsWith("sqlitemap_error") &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:858:ContainsSubstring("Refusing to clear read-only sqlitemap")));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:864:auto file = (temp_dir.path() / "db.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:867:sqlitemap sm(config().filename(file).mode(operation_mode::c));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:874:sqlitemap sm(config().filename(file).mode(operation_mode::r));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:879:sqlitemap sm(config().filename(file).mode(operation_mode::w));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:888:auto file = (temp_dir.path() / "db.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:890:sqlitemap sm(config().filename(file));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:903:auto file = (temp_dir.path() / "db.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:905:sqlitemap sm(config().filename(file));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:922:auto file = (temp_dir.path() / "db.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:924:sqlitemap sm(config().filename(file));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:972:auto file = (temp_dir.path() / "db.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:974:sqlitemap sm(config().filename(file));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1009:auto file = (temp_dir.path() / "db.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1011:sqlitemap sm(config().filename(file));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1046:auto file = (temp_dir.path() / "db.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1048:sqlitemap sm(config().filename(file));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1082:auto file = (temp_dir.path() / "db.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1084:sqlitemap sm(config().filename(file).auto_commit(true));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1121:auto file = (temp_dir.path() / "db.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1123:sqlitemap sm(config().filename(file).auto_commit(true));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1165:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1188:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1205:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1222:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1225:REQUIRE_THROWS_AS(sm.get("k1"), sqlitemap_error);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1231:REQUIRE_THROWS_AS(sm.at("k1"), sqlitemap_error);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1246:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1267:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1307:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1326:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1343:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1367:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1392:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1454:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1487:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1493:sqlitemap other_sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1522:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1556:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1579:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1599:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1624:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1638:sqlitemap sm;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1652:sqlitemap sm(config(key_codec<int>()));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1667:sqlitemap sm(config(key_codec<int>()));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1682:sqlitemap sm(config(key_codec<int>()));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1697:sqlitemap sm(config(key_codec<int>()));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1712:sqlitemap sm(config(value_codec<int>()));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1727:sqlitemap sm(config(value_codec<int>()));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1742:sqlitemap sm(config(value_codec<int>()));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1757:sqlitemap sm(config(value_codec<int>()));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1773:auto file = (temp_dir.path() / "db.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1775:sqlitemap sm_ac(config().filename(file).auto_commit(true));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1776:sqlitemap client(config().filename(file));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1782:sqlitemap sm_no_ac(config().filename(file).auto_commit(false));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1795:auto file = (temp_dir.path() / "db.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1797:sqlitemap sm(config().filename(file).auto_commit(false));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1823:auto file = (temp_dir.path() / "db.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1825:sqlitemap sm(config().filename(file).auto_commit(true));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1856:auto file = (temp_dir.path() / "db.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1859:sqlitemap<codecs_pair_t> sm(config(kc, vc).filename(file).auto_commit(false));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1860:sqlitemap<codecs_pair_t> client(config(kc, vc).filename(file).auto_commit(false));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1883:auto file = (temp_dir.path() / "db.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1886:sqlitemap sm(config().filename(file).auto_commit(false));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1887:sqlitemap client(config().filename(file).auto_commit(false));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1903:sqlitemap another_client(config().filename(file).auto_commit(false));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1908:TEST_CASE("sqlitemap can be used to cache big chunks of data")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1911:auto file = td.path() / "db.sqlite";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1928:sqlitemap sm(config().filename(file.string()).auto_commit(true));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1934:sqlitemap sm(config().filename(file.string()));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1949:sqlitemap sm(file.string());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1956:sqlitemap sm(file.string());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1964:TEST_CASE("Insert entries from multiple threads")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1968:int num_threads = GENERATE(1, 2, 4);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1970:int num_entries_per_thread = num_entries / num_threads;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1972:BENCHMARK("threads: " + std::to_string(num_threads) + " entries:" + std::to_string(num_entries))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1974:sqlitemap<> sm(config().auto_commit(false));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1976:std::vector<std::thread> threads;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1977:for (int t = 1; t <= num_threads; t++)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1979:threads.push_back(std::thread(
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1980:[&sm, t, num_entries_per_thread]
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1982:for (int i = 0; i < num_entries_per_thread; i++)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:1991:for (auto& t : threads)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:2008:sqlitemap sm(config().auto_commit(auto_commit));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:2022:TEST_CASE("PRAGMA statements can be used to set SQLite options")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:2024:auto get_db_option = [](sqlite3* db, const std::string& pragma_statement) -> std::string
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:2040:auto file_default = (temp_dir.path() / "db_default.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:2041:sqlitemap sm_default(config().filename(file_default));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:2054:auto file_custom = (temp_dir.path() / "db_custom.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:2055:sqlitemap sm_custom(
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:2058:.pragma("journal_mode", "WAL") // DELETE | TRUNCATE | PERSIST | MEMORY | WAL | OFF
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_core_tests.cpp:2063:REQUIRE(get_db_option(sm_custom.get_connection(), "PRAGMA journal_mode") == "wal");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:1:// sqlitemap
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:2:// SPDX-FileCopyrightText: 2024-present Benno Waldhauer
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:9:#include <bw/sqlitemap/sqlitemap.hpp>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:11:using namespace bw::sqlitemap;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:20:REQUIRE_NOTHROW(details::check_ok(SQLITE_OK));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:22:REQUIRE_THROWS_MATCHES(details::check_ok(SQLITE_ERROR), sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:23:MessageMatches(StartsWith("sqlitemap_error") &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:28:details::check_ok(SQLITE_ERROR, "It just failed."), sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:29:MessageMatches(StartsWith("sqlitemap_error") && ContainsSubstring("It just failed")));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:31:// TODO check with real sqlite connection and passed in db
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:38:REQUIRE_NOTHROW(details::check_done(SQLITE_DONE));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:40:REQUIRE_THROWS_MATCHES(details::check_done(SQLITE_ERROR), sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:41:MessageMatches(StartsWith("sqlitemap_error") &&
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:46:details::check_done(SQLITE_ERROR, "It just failed."), sqlitemap_error,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:47:MessageMatches(StartsWith("sqlitemap_error") && ContainsSubstring("It just failed")));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:49:// TODO check with real sqlite connection and passed in db
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:52:TEST_CASE("sqlitemap helps with sql statement creation by providing table name")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:55:sqlitemap sm_unnamed;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:60:auto file = (temp_dir.path() / "db.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:62:sqlitemap sm_named(file, "projects");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:65:sqlitemap sm_named_advanced(file, R"(Näme '42')");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:68:sqlitemap sm_named_sic(file, ":table");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:72:TEST_CASE("sqlitemap can query table names from file")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:74:REQUIRE_THROWS_AS(bw::sqlitemap::get_tablenames("some-not-existing.sqlite"), sqlitemap_error);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:77:auto file = (temp_dir.path() / "db.sqlite").string();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:79:sqlitemap sm_unnamed(file);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:80:sqlitemap sm_named(file, "projects");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:81:sqlitemap sm_named_advanced(file, "Näme '42'");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:82:sqlitemap sm_named_sic(file, ":table");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:84:auto tables = bw::sqlitemap::get_tablenames(file);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:99:TEST_CASE("sqlitemap can be configured to use custom logger")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\sqlitemap\test\catch2\unit_tests\sqlitemap_helper_tests.cpp:113:sqlitemap sm(config().log_level(log_level::debug).log_impl(test_logger));

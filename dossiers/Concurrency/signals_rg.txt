@@ -1,0 +1,37 @@
+﻿C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\CMakeLists.txt:4:DESCRIPTION "Sharded, thread-safe implementations of STL containers."
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\CMakeLists.txt:7:set(CMAKE_CXX_STANDARD 17)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\CMakeLists.txt:22:-Wall -Wextra -Wpedantic -Werror
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\CMakeLists.txt:40:target_compile_features(${CMAKE_PROJECT_NAME} INTERFACE cxx_std_17)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\CMakeLists.txt:85:find_package(Threads REQUIRED)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\CMakeLists.txt:88:target_link_libraries(${CMAKE_PROJECT_NAME}_map_benchmark PRIVATE Threads::Threads)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\README.md:5:This project provides thread-safe wrappers around C++ standard library containers. Most standard library functionality is preserved, though
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\README.md:26:allows thread-safe access via an internal [`std::shared_mutex`](https://en.cppreference.com/w/cpp/thread/shared_mutex).
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\README.md:30:threads may obtain write access at once, provided the respective keys they are accessing are stored in different
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\examples\map_benchmark\Benchmark.cpp:6:return "operation,map_type,key_type,val_type,shard_count,total_operations,thread_count,avg_operations_per_ms,total_elapsed_ms\n";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\examples\map_benchmark\Benchmark.cpp:11:s << operation << "," << map_type << "," << key_type << "," << val_type << "," << shard_count << "," << total_operations << "," << thread_count << "," << avg_operations_per_ms << ","
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\examples\map_benchmark\Benchmark.h:5:#include <atomic>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\examples\map_benchmark\Benchmark.h:9:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\examples\map_benchmark\Benchmark.h:95:std::atomic_uint64_t itr = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\examples\map_benchmark\Benchmark.h:97:std::vector<std::thread> threads;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\examples\map_benchmark\Benchmark.h:98:auto thread_func = [&itr, &iterations](Functor &&f) -> void {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\examples\map_benchmark\Benchmark.h:105:for (uint32_t i = 0; i < std::thread::hardware_concurrency(); ++i) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\examples\map_benchmark\Benchmark.h:106:threads.emplace_back(thread_func, f);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\examples\map_benchmark\Benchmark.h:109:for (auto &t: threads) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\examples\map_benchmark\Benchmark.h:124:uint32_t thread_count{std::thread::hardware_concurrency()};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\examples\map_benchmark\main.cpp:30:static thread_local std::atomic_bool initialized = false;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\examples\map_benchmark\main.cpp:31:static thread_local std::vector<typename map_type::value_type> v;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\include\concurrency\ShardedUnorderedMap.hpp:9:// This class provides a sharded, thread-safe, unordered map with most of the same
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\include\concurrency\ShardedUnorderedMap.hpp:11:// to preserve thread-safety. No direct access to begin() or end() iterators is provided.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\include\concurrency\ShardedUnorderedMap.hpp:230:// shard as a single non-thread-safe unordered_map.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\include\concurrency\UnorderedMap.hpp:4:#include <shared_mutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\include\concurrency\UnorderedMap.hpp:9:// This class provides a thread-safe unordered map with most of the same functionality as
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\include\concurrency\UnorderedMap.hpp:11:// thread-safety. No direct access to begin() or end() iterators is provided. Iterators
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\include\concurrency\UnorderedMap.hpp:24:using mutex_type           = std::shared_mutex;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\include\concurrency\UnorderedMap.hpp:25:using read_lock            = std::shared_lock<mutex_type>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\include\concurrency\UnorderedMap.hpp:26:using write_lock           = std::unique_lock<mutex_type>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\include\concurrency\UnorderedMap.hpp:250:// Returns a non-thread-safe copy of the underlying map.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\include\concurrency\UnorderedMap.hpp:308:read_lock lock_for_reading() const { return read_lock(m_mutex); }
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\include\concurrency\UnorderedMap.hpp:312:write_lock lock_for_writing() const { return write_lock(m_mutex); }
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\include\concurrency\UnorderedMap.hpp:314:mutable mutex_type m_mutex{};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\tests\UnorderedConcurrentMapTests.cpp:736:REGISTER_TYPED_TEST_SUITE_P(CommonConcurrentUnorderedMapTests, // Comments so clang-format keeps
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\Concurrency\tests\UnorderedConcurrentMapTests.cpp:767:using Types = ::testing::Types<                                                              // Comments so clang-format keeps

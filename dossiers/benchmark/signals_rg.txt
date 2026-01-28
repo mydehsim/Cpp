@@ -1,0 +1,1242 @@
+﻿C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\CMakeLists.txt:144:set(CMAKE_CXX_STANDARD ${BENCHMARK_CXX_STANDARD})
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\CMakeLists.txt:145:set(CMAKE_CXX_STANDARD_REQUIRED YES)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\CMakeLists.txt:194:add_cxx_compiler_flag(-Wall)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\CMakeLists.txt:239:add_cxx_compiler_flag(-Wthread-safety)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\CMakeLists.txt:240:if (HAVE_CXX_FLAG_WTHREAD_SAFETY)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\CMakeLists.txt:241:cxx_feature_check(THREAD_SAFETY_ATTRIBUTES "-DINCLUDE_DIRECTORIES=${PROJECT_SOURCE_DIR}/include")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\CMakeLists.txt:302:# configuration checks such as 'find_package(Threads)'
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\CMakeLists.txt:333:# Ensure we have pthreads
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\CMakeLists.txt:334:set(THREADS_PREFER_PTHREAD_FLAG ON)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\CMakeLists.txt:335:find_package(Threads REQUIRED)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\CMakeLists.txt:336:cxx_feature_check(PTHREAD_AFFINITY)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\README.md:139:To enable sanitizer checks (eg., `asan` and `tsan`), add:
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\README.md:141:-DCMAKE_C_FLAGS="-g -O2 -fno-omit-frame-pointer -fsanitize=address -fsanitize=thread -fno-sanitize-recover=all"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\README.md:142:-DCMAKE_CXX_FLAGS="-g -O2 -fno-omit-frame-pointer -fsanitize=address -fsanitize=thread -fno-sanitize-recover=all "
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\README.md:194:-Lbenchmark/build/src -lbenchmark -lpthread -o mybenchmark
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\clang-format-lint.yml:1:name: clang-format-lint
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\clang-format-lint.yml:14:name: check-clang-format
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\clang-format-lint.yml:19:- uses: DoozyX/clang-format-lint-action@bcb4eb2cb0d707ee4f3e5cc3b456eb075f12cf73 # v0.20
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\clang-tidy-lint.yml:1:name: clang-tidy
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\clang-tidy-lint.yml:15:name: run-clang-tidy
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\clang-tidy-lint.yml:22:- name: install clang-tidy
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\clang-tidy-lint.yml:23:run: sudo apt update && sudo apt -y install clang-tidy
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\clang-tidy-lint.yml:44:run: run-clang-tidy -config-file=$GITHUB_WORKSPACE/.clang-tidy
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\sanitizer.yml:1:name: sanitizer
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\sanitizer.yml:9:UBSAN_OPTIONS: "print_stacktrace=1"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\sanitizer.yml:13:name: ${{ matrix.sanitizer }}.${{ matrix.build_type }}
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\sanitizer.yml:19:sanitizer: ['asan', 'ubsan', 'tsan', 'msan']
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\sanitizer.yml:25:if: matrix.sanitizer == 'msan'
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\sanitizer.yml:27:echo "EXTRA_FLAGS=-g -O2 -fno-omit-frame-pointer -fsanitize=memory -fsanitize-memory-track-origins" >> $GITHUB_ENV
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\sanitizer.yml:28:echo "LIBCXX_SANITIZER=MemoryWithOrigins" >> $GITHUB_ENV
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\sanitizer.yml:30:- name: configure ubsan env
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\sanitizer.yml:31:if: matrix.sanitizer == 'ubsan'
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\sanitizer.yml:33:echo "EXTRA_FLAGS=-g -O2 -fno-omit-frame-pointer -fsanitize=undefined -fno-sanitize-recover=all" >> $GITHUB_ENV
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\sanitizer.yml:34:echo "LIBCXX_SANITIZER=Undefined" >> $GITHUB_ENV
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\sanitizer.yml:36:- name: configure asan env
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\sanitizer.yml:37:if: matrix.sanitizer == 'asan'
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\sanitizer.yml:39:echo "EXTRA_FLAGS=-g -O2 -fno-omit-frame-pointer -fsanitize=address -fno-sanitize-recover=all" >> $GITHUB_ENV
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\sanitizer.yml:40:echo "LIBCXX_SANITIZER=Address" >> $GITHUB_ENV
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\sanitizer.yml:42:- name: configure tsan env
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\sanitizer.yml:43:if: matrix.sanitizer == 'tsan'
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\sanitizer.yml:45:echo "EXTRA_FLAGS=-g -O2 -fno-omit-frame-pointer -fsanitize=thread -fno-sanitize-recover=all" >> $GITHUB_ENV
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\sanitizer.yml:46:echo "LIBCXX_SANITIZER=Thread" >> $GITHUB_ENV
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\sanitizer.yml:48:- name: fine-tune asan options
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\sanitizer.yml:49:# in asan we get an error from std::regex. ignore it.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\sanitizer.yml:50:if: matrix.sanitizer == 'asan'
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\sanitizer.yml:52:echo "ASAN_OPTIONS=alloc_dealloc_mismatch=0" >> $GITHUB_ENV
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\sanitizer.yml:65:- name: build libc++ (non-asan)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\.github\workflows\sanitizer.yml:66:if: matrix.sanitizer != 'asan'
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\bindings\python\google_benchmark\benchmark.cc:118:.value("kAvgThreads", Counter::Flags::kAvgThreads)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\bindings\python\google_benchmark\benchmark.cc:119:.value("kAvgThreadsRate", Counter::Flags::kAvgThreadsRate)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\bindings\python\google_benchmark\benchmark.cc:176:.def_prop_ro("thread_index", &State::thread_index)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\bindings\python\google_benchmark\benchmark.cc:177:.def_prop_ro("threads", &State::threads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\cmake\AddCXXCompilerFlag.cmake:11:# add_cxx_compiler_flag(-Wall)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\cmake\AddCXXCompilerFlag.cmake:23:string(TOUPPER "HAVE_CXX_FLAG_${FLAG}" SANITIZED_FLAG)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\cmake\AddCXXCompilerFlag.cmake:24:string(REPLACE "+" "X" SANITIZED_FLAG ${SANITIZED_FLAG})
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\cmake\AddCXXCompilerFlag.cmake:25:string(REGEX REPLACE "[^A-Za-z_0-9]" "_" SANITIZED_FLAG ${SANITIZED_FLAG})
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\cmake\AddCXXCompilerFlag.cmake:26:string(REGEX REPLACE "_+" "_" SANITIZED_FLAG ${SANITIZED_FLAG})
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\cmake\AddCXXCompilerFlag.cmake:27:set(${OUTPUT} "${SANITIZED_FLAG}" PARENT_SCOPE)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\cmake\benchmark.pc.in:11:Libs.private: -lpthread @BENCHMARK_PRIVATE_LINK_LIBRARIES@
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\cmake\Config.cmake.in:5:find_dependency (Threads)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\cmake\pthread_affinity.cpp:1:#include <pthread.h>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\cmake\pthread_affinity.cpp:9:pthread_t self = pthread_self();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\cmake\pthread_affinity.cpp:11:ret = pthread_getaffinity_np(self, sizeof(set), &set);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\cmake\pthread_affinity.cpp:13:ret = pthread_setaffinity_np(self, sizeof(set), &set);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\cmake\thread_safety_attributes.cpp:1:#define HAVE_THREAD_SAFETY_ATTRIBUTES
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\cmake\thread_safety_attributes.cpp:2:#include "../src/mutex.h"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\AssemblyTests.md:148:that modify code generation, including `--coverage` or `-fsanitize=`.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\platform_specific_build_instructions.md:5:When the library is built using GCC it is necessary to link with the pthread
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\platform_specific_build_instructions.md:6:library due to how GCC implements `std::thread`. Failing to link to pthread will
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\platform_specific_build_instructions.md:9:can link to pthread by adding `-pthread` to your linker command. Note, you can
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\platform_specific_build_instructions.md:10:also use `-lpthread`, but there are potential issues with ordering of command
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\platform_specific_build_instructions.md:13:On QNX, the pthread library is part of libc and usually included automatically
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\platform_specific_build_instructions.md:15:[`pthread_create()`](https://www.qnx.com/developers/docs/7.1/index.html#com.qnx.doc.neutrino.lib_ref/topic/p/pthread_create.html)).
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\platform_specific_build_instructions.md:16:There's no separate pthread library to link.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\reducing_variance.md:84:1. On multi-core machines not all CPUs/CPU cores/CPU threads run the same
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\reducing_variance.md:92:4. Intel Hyperthreading or AMD SMT causing the same issue as above.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\reducing_variance.md:124:5. Disabling Hyperthreading/SMT.  This can be done in the Bios or using the
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\tools.md:204:provided for a multi-threaded process.**
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\tools.md:208:benchmark/threads:1/process_time/real_time_pvalue     0.0000     0.0000    U Test, Repetitions: 27 vs 27
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\tools.md:209:benchmark/threads:1/process_time/real_time_mean      -0.1442    -0.1442          90            77            90            77
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\tools.md:210:benchmark/threads:1/process_time/real_time_median    -0.1444    -0.1444          90            77            90            77
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\tools.md:211:benchmark/threads:1/process_time/real_time_stddev    +0.3974    +0.3933           0             0             0             0
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\tools.md:212:benchmark/threads:1/process_time/real_time_cv        +0.6329    +0.6280           0             0             0             0
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\tools.md:218:**benchmark/threads:1/process_time/real_time_pvalue**: This shows the _p-value_ for
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\tools.md:220:thread. A value of 0.0000 suggests a statistically significant difference in
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\tools.md:224:**benchmark/threads:1/process_time/real_time_mean**: This shows the relative
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\tools.md:229:**benchmark/threads:1/process_time/real_time_median**: Similarly, this shows the
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\tools.md:233:**benchmark/threads:1/process_time/real_time_stddev**: This is the relative
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\tools.md:239:**benchmark/threads:1/process_time/real_time_cv**: CV stands for Coefficient of
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:37:[Multithreaded Benchmarks](#multithreaded-benchmarks)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:252:the minimum time, or the wallclock time is 5x minimum time. The minimum time is
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:284:benchmark is multi-threaded (will run in k threads), they will be invoked
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:285:exactly once before each run with k threads.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:287:If the benchmark uses different size groups of threads, the above will be true
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:301:BENCHMARK(BM_func)->Arg(1)->Arg(3)->Threads(16)->Threads(32)->Setup(DoSetup)->Teardown(DoTeardown);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:307:- BM_func_Arg_1_Threads_16, BM_func_Arg_1_Threads_32
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:308:- BM_func_Arg_3_Threads_16, BM_func_Arg_3_Threads_32
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:645:BENCHMARK_REGISTER_F(MyFixture, BarTest)->Threads(2);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:676:BENCHMARK_REGISTER_F(MyFixture, DoubleTest)->Threads(2);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:698:BENCHMARK_TEMPLATE_INSTANTIATE_F(MyFixture, Test, int)->Threads(2);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:700:BENCHMARK_TEMPLATE_INSTANTIATE_F(MyFixture, Test, double)->Threads(4);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:725:BENCHMARK_TEMPLATE_INSTANTIATE_F(SizedFixture, Test, std::integral_constant<5>)->Threads(2);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:753:; a bit flag which allows you to show counters as rates, and/or as per-thread
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:754:iteration, and/or as per-thread averages, and/or iteration invariants,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:773:// Set the counter as a thread-average quantity. It will
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:774:// be presented divided by the number of threads.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:775:state.counters["FooAvg"] = Counter(numFoos, benchmark::Counter::kAvgThreads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:778:state.counters["FooAvgRate"] = Counter(numFoos,benchmark::Counter::kAvgThreadsRate);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:796:In multithreaded benchmarks, each counter is set on the calling thread only.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:797:When the benchmark finishes, the counters from each thread will be summed.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:798:Counters that are configured with `kIsRate`, will report the average rate across all threads, while `kAvgThreadsRate` counters will report the average rate per thread.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:812:BM_UserCounter/threads:8      2248 ns      10277 ns      68808 Bar=16 Bat=40 Baz=24 Foo=8
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:813:BM_UserCounter/threads:1      9797 ns       9788 ns      71523 Bar=2 Bat=5 Baz=3 Foo=1024m
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:814:BM_UserCounter/threads:2      4924 ns       9842 ns      71036 Bar=4 Bat=10 Baz=6 Foo=2
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:815:BM_UserCounter/threads:4      2589 ns      10284 ns      68012 Bar=8 Bat=20 Baz=12 Foo=4
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:816:BM_UserCounter/threads:8      2212 ns      10287 ns      68040 Bar=16 Bat=40 Baz=24 Foo=8
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:817:BM_UserCounter/threads:16     1782 ns      10278 ns      68144 Bar=32 Bat=80 Baz=48 Foo=16
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:818:BM_UserCounter/threads:32     1291 ns      10296 ns      68256 Bar=64 Bat=160 Baz=96 Foo=32
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:819:BM_UserCounter/threads:4      2615 ns      10307 ns      68040 Bar=8 Bat=20 Baz=12 Foo=4
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:840:BM_UserCounter/threads:8      2198 ns       9953 ns      70688     16    40    24     8
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:841:BM_UserCounter/threads:1      9504 ns       9504 ns      73787      2     5     3     1
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:842:BM_UserCounter/threads:2      4775 ns       9550 ns      72606      4    10     6     2
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:843:BM_UserCounter/threads:4      2508 ns       9951 ns      70332      8    20    12     4
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:844:BM_UserCounter/threads:8      2055 ns       9933 ns      70344     16    40    24     8
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:845:BM_UserCounter/threads:16     1610 ns       9946 ns      70720     32    80    48    16
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:846:BM_UserCounter/threads:32     1192 ns       9948 ns      70496     64   160    96    32
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:847:BM_UserCounter/threads:4      2506 ns       9949 ns      70332      8    20    12     4
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:861:BM_CalculatePi/threads:8      2255 ns       9943 ns      70936
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:868:<a name="multithreaded-benchmarks"/>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:870:## Multithreaded Benchmarks
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:872:In a multithreaded test (benchmark invoked by multiple threads simultaneously),
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:873:it is guaranteed that none of the threads will start until all have reached
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:874:the start of the benchmark loop, and all will have finished before any thread
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:876:API) As such, any global setup or teardown can be wrapped in a check against the thread
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:880:static void BM_MultiThreaded(benchmark::State& state) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:881:if (state.thread_index() == 0) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:887:if (state.thread_index() == 0) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:891:BENCHMARK(BM_MultiThreaded)->Threads(2);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:894:To run the benchmark across a range of thread counts, instead of `Threads`, use
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:895:`ThreadRange`. This takes two parameters (`min_threads` and `max_threads`) and
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:899:BENCHMARK(BM_MultiThreaded)->ThreadRange(1, 8);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:902:will run `BM_MultiThreaded` with thread counts 1, 2, 4, and 8.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:904:If the benchmarked code itself uses threads and you want to compare it to
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:905:single-threaded code, you may want to use real-time ("wallclock") measurements
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:914:### Manual Multithreaded Benchmarks
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:916:Google/benchmark uses `std::thread` as multithreading environment per default.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:917:If you want to use another multithreading environment (e.g. OpenMP), you can provide
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:918:a factory function to your benchmark using the `ThreadRunner` function.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:919:The factory function takes the number of threads as argument and creates a custom class
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:920:derived from `benchmark::ThreadRunnerBase`.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:922:`void RunThreads(const std::function<void(int)>& fn)`.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:923:`RunThreads` is called by the main thread and spawns the requested number of threads.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:924:Each spawned thread must call `fn(thread_index)`, where `thread_index` is its own
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:925:thread index. Before `RunThreads` returns, all spawned threads must be joined.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:927:class OpenMPThreadRunner : public benchmark::ThreadRunnerBase
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:929:OpenMPThreadRunner(int num_threads)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:930:: num_threads_(num_threads)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:933:void RunThreads(const std::function<void(int)>& fn) final
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:935:#pragma omp parallel num_threads(num_threads_)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:936:fn(omp_get_thread_num());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:940:int num_threads_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:943:BENCHMARK(BM_MultiThreaded)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:944:->ThreadRunner([](int num_threads) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:945:return std::make_unique<OpenMPThreadRunner>(num_threads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:947:->Threads(1)->Threads(2)->Threads(4);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:949:The above example creates a parallel OpenMP region before it enters `BM_MultiThreaded`.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:951:thread runner. The measurement does not include the time for creating and joining the
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:952:threads.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:958:By default, the CPU timer only measures the time spent by the main thread.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:959:If the benchmark itself uses threads internally, this measurement may not
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:961:CPU usage of the process, by all the threads.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:977:// Measure the time spent by the main thread, use it to decide for how long to
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:980:// handoff to worker thread[s]) to the whole single-thread time.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:983:// Measure the user-visible time, the wall clock (literally, the time that
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:984:// has passed on the clock on the wall), use it to decide for how long to
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:986:// time spent by the main thread in single-threaded case, in general decreasing
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:987:// with the number of internal threads doing the work.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:992:// time spent by the main thread in single-threaded case.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:996:// wall clock to decide for how long to run the benchmark loop.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\docs\user_guide.md:1052:std::this_thread::sleep_for(sleep_duration);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:138:In a multithreaded test, it is guaranteed that none of the threads will start
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:140:thread exits the loop body. As such, any global setup or teardown you want to
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:141:do can be wrapped in a check against the thread index:
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:143:static void BM_MultiThreaded(benchmark::State& state) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:144:if (state.thread_index() == 0) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:150:if (state.thread_index() == 0) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:154:BENCHMARK(BM_MultiThreaded)->Threads(4);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:170:#include <atomic>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:226:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:260:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:520:std::atomic_signal_fence(std::memory_order_acq_rel);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:651:// Mark the counter as a thread-average quantity. It will be
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:652:// presented divided by the number of threads.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:653:kAvgThreads = 1 << 1,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:654:// Mark the counter as a thread-average rate. See above.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:655:kAvgThreadsRate = kIsRate | kAvgThreads,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:733:class ThreadTimer;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:734:class ThreadManager;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:800://   'SkipWithError(...)' has not been called by the current thread.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:804:// For threaded benchmarks the PauseTiming() function only pauses the timing
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:805:// for the current thread.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:807:// NOTE: The "real time" measurement is per-thread. If different threads
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:816://   'SkipWithError(...)' has not been called by the current thread.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:827://            called previously by the current thread.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:834:// If the 'KeepRunning()' loop is used the current thread will automatically
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:837:// For threaded benchmarks only the current thread stops executing and future
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:838:// calls to `KeepRunning()` will block until all threads have completed
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:839:// the `KeepRunning()` loop. If multiple threads report being skipped only the
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:849://            called previously by the current thread.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:855:// If the 'KeepRunning()' loop is used the current thread will automatically
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:858:// For threaded benchmarks only the current thread stops executing and future
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:859:// calls to `KeepRunning()` will block until all threads have completed
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:860:// the `KeepRunning()` loop. If multiple threads report an error only the
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:880:// For threaded benchmarks the final value will be set to the largest
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:961:// Number of threads concurrently executing the benchmark.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:963:int threads() const { return threads_; }
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:965:// Index of the executing thread. Values from [0, threads).
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:967:int thread_index() const { return thread_index_; }
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1012:const std::vector<int64_t>& ranges, int thread_i, int n_threads,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1013:internal::ThreadTimer* timer, internal::ThreadManager* manager,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1024:const int thread_index_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1025:const int threads_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1027:internal::ThreadTimer* const timer_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1028:internal::ThreadManager* const manager_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1122:// Base class for user-defined multi-threading
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1123:struct ThreadRunnerBase {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1124:virtual ~ThreadRunnerBase() {}
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1125:virtual void RunThreads(const std::function<void(int)>& fn) = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1128:// Define alias of ThreadRunner factory function type
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1129:using threadrunner_factory =
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1130:std::function<std::unique_ptr<ThreadRunnerBase>(int)>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1208:// If the benchmark is multi-threaded (will run in k threads concurrently),
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1210:// each run with k threads. Time allowing (e.g. for a short benchmark), there
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1214:// If the benchmark uses different size groups of threads (e.g. via
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1215:// ThreadRange), the above will be true for each size group.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1218:// of threads, thread-index, benchmark arguments, etc.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1226:// Threads, etc.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1267:// By default, the CPU time is measured only for the main thread, which may
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1268:// be unrepresentative if the benchmark uses threads internally. If called,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1269:// the total CPU time spent by all the threads will be measured instead.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1270:// By default, only the main thread CPU time will be measured.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1273:// If a particular benchmark should use the Wall clock instead of the CPU time
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1274:// (be it either the CPU time of the main thread only (default), or the
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1276:// (wall) time will be used to control how many iterations are run, and in the
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1304:// in multiple threads.  This may be useful when measuring the scaling
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1307:// Run one instance of this benchmark concurrently in t threads.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1308:Benchmark* Threads(int t);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1310:// Pick a set of values T from [min_threads,max_threads].
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1311:// min_threads and max_threads are always included in T.  Run this
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1313:// particular value t consists of t threads running the benchmark
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1315://    BENCHMARK(Foo)->ThreadRange(1,16);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1317://    Foo in 1 thread
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1318://    Foo in 2 threads
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1319://    Foo in 4 threads
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1320://    Foo in 8 threads
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1321://    Foo in 16 threads
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1322:Benchmark* ThreadRange(int min_threads, int max_threads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1324:// For each value n in the range, run this benchmark once using n threads.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1325:// min_threads and max_threads are always included in the range.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1326:// stride specifies the increment. E.g. DenseThreadRange(1, 8, 3) starts
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1327:// a benchmark with 1, 4, 7 and 8 threads.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1328:Benchmark* DenseThreadRange(int min_threads, int max_threads, int stride = 1);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1330:// Equivalent to ThreadRange(NumCPUs(), NumCPUs())
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1331:Benchmark* ThreadPerCpu();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1333:// Sets a user-defined threadrunner (see ThreadRunnerBase)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1334:Benchmark* ThreadRunner(threadrunner_factory&& factory);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1372:std::vector<int> thread_counts_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1377:threadrunner_factory threadrunner_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1384:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1388:"Use ::benchmark::threadrunner_factory instead")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1389:::benchmark::threadrunner_factory threadrunner_factory;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1390:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1487:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1498:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1812:std::string threads;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1844:threads(1),
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\include\benchmark\benchmark.h:1870:int64_t threads;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark.cc:34:#include <atomic>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark.cc:35:#include <condition_variable>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark.cc:45:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark.cc:54:#include "mutex.h"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark.cc:59:#include "thread_manager.h"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark.cc:60:#include "thread_timer.h"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark.cc:82:// on the total cpu time used by all threads that make up the test.  For
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark.cc:84:// benchmark execution, regardless of number of threads.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark.cc:181:const std::vector<int64_t>& ranges, int thread_i, int n_threads,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark.cc:182:internal::ThreadTimer* timer, internal::ThreadManager* manager,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark.cc:194:thread_index_(thread_i),
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark.cc:195:threads_(n_threads),
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark.cc:201:BM_CHECK_LT(thread_index_, threads_)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark.cc:202:<< "thread_index must be less than threads";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark.cc:283:MutexLock l(manager_->GetBenchmarkMutex());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark.cc:298:MutexLock l(manager_->GetBenchmarkMutex());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark.cc:315:MutexLock l(manager_->GetBenchmarkMutex());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark.cc:433:// Count the number of benchmarks with threads to warn the user in case
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark.cc:435:int benchmarks_with_threads = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark.cc:443:benchmarks_with_threads += static_cast<int>(benchmark.threads() > 1);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark.cc:454:// The use of performance counters with threads would be unintuitive for
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark.cc:456:if ((benchmarks_with_threads > 0) && (perfcounters.num_counters() > 0)) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark.cc:458:<< "***WARNING*** There are " << benchmarks_with_threads
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark.cc:459:<< " benchmarks with threads and " << perfcounters.num_counters()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark.cc:462:"threads.\n";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_api_internal.cc:14:int thread_count)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_api_internal.cc:31:threads_(thread_count),
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_api_internal.cc:87:if (!benchmark_.thread_counts_.empty()) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_api_internal.cc:88:name_.threads = StrFormat("threads:%d", threads_);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_api_internal.cc:93:IterationCount iters, int thread_id, internal::ThreadTimer* timer,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_api_internal.cc:94:internal::ThreadManager* manager,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_api_internal.cc:97:State st(name_.function_name, iters, args_, thread_id, threads_, timer,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_api_internal.cc:105:State st(name_.function_name, /*iters*/ 1, args_, /*thread_id*/ 0, threads_,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_api_internal.cc:113:State st(name_.function_name, /*iters*/ 1, args_, /*thread_id*/ 0, threads_,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_api_internal.h:22:const std::vector<int64_t>& args, int thread_count);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_api_internal.h:41:int threads() const { return threads_; }
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_api_internal.h:44:const auto& GetUserThreadRunnerFactory() const {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_api_internal.h:45:return benchmark_.threadrunner_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_api_internal.h:48:State Run(IterationCount iters, int thread_id, internal::ThreadTimer* timer,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_api_internal.h:49:internal::ThreadManager* manager,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_api_internal.h:72:int threads_;  // Number of concurrent threads to us
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_name.cc:57:repetitions, time_type, threads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:26:#include <atomic>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:28:#include <condition_variable>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:37:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:46:#include "mutex.h"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:93:Mutex mutex_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:103:MutexLock l(mutex_);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:110:MutexLock l(mutex_);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:133:// Special list of thread counts to use when none are specified
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:134:const std::vector<int> one_thread = {1};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:138:MutexLock l(mutex_);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:151:const std::vector<int>* thread_counts =
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:152:(family->thread_counts_.empty()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:153:? &one_thread
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:154:: &static_cast<const std::vector<int>&>(family->thread_counts_));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:155:const size_t family_size = family->args_.size() * thread_counts->size();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:170:for (int num_threads : *thread_counts) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:173:num_threads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:462:Benchmark* Benchmark::Threads(int t) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:464:thread_counts_.push_back(t);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:468:Benchmark* Benchmark::ThreadRange(int min_threads, int max_threads) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:469:BM_CHECK_GT(min_threads, 0);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:470:BM_CHECK_GE(max_threads, min_threads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:472:internal::AddRange(&thread_counts_, min_threads, max_threads, 2);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:476:Benchmark* Benchmark::DenseThreadRange(int min_threads, int max_threads,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:478:BM_CHECK_GT(min_threads, 0);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:479:BM_CHECK_GE(max_threads, min_threads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:482:for (auto i = min_threads; i < max_threads; i += stride) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:483:thread_counts_.push_back(i);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:485:thread_counts_.push_back(max_threads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:489:Benchmark* Benchmark::ThreadPerCpu() {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:490:thread_counts_.push_back(CPUInfo::Get().num_cpus);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:494:Benchmark* Benchmark::ThreadRunner(threadrunner_factory&& factory) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_register.cc:495:threadrunner_ = std::move(factory);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:30:#include <atomic>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:33:#include <condition_variable>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:42:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:51:#include "mutex.h"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:56:#include "thread_manager.h"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:57:#include "thread_timer.h"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:83:const internal::ThreadManager::Result& results,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:96:// This is the total iterations across all threads.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:99:report.threads = b.threads();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:126:// The CPU time is the total time taken by all thread. If we used that as
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:127:// the denominator, we'd be calculating the rate per thread here. This is
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:128:// why we have to divide the total cpu_time by the number of threads for
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:130:const double thread_seconds = seconds / b.threads();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:131:internal::Finish(&report.counters, results.iterations, thread_seconds,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:132:b.threads());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:137:// Execute one thread of benchmark b for the specified number of iterations.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:138:// Adds the stats collected for the thread into manager->results.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:139:void RunInThread(const BenchmarkInstance* b, IterationCount iters,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:140:int thread_id, ThreadManager* manager,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:143:internal::ThreadTimer timer(
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:145:? internal::ThreadTimer::CreateProcessCpuTime()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:146:: internal::ThreadTimer::Create());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:148:State st = b->Run(iters, thread_id, &timer, manager,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:156:MutexLock l(manager->GetBenchmarkMutex());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:157:internal::ThreadManager::Result& results = manager->results;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:165:manager->NotifyThreadComplete();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:194:class ThreadRunnerDefault : public ThreadRunnerBase {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:196:explicit ThreadRunnerDefault(int num_threads)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:197:: pool(static_cast<size_t>(num_threads - 1)) {}
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:199:void RunThreads(const std::function<void(int)>& fn) override final {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:200:// Run all but one thread in separate threads
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:202:pool[ti] = std::thread(fn, static_cast<int>(ti + 1));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:204:// And run one thread here directly.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:205:// (If we were asked to run just one thread, we don't create new threads.)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:206:// Yes, we need to do this here *after* we start the separate threads.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:209:// The main thread has finished. Now let's wait for the other threads.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:210:for (std::thread& thread : pool) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:211:thread.join();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:216:std::vector<std::thread> pool;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:219:std::unique_ptr<ThreadRunnerBase> GetThreadRunner(
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:220:const benchmark::threadrunner_factory& userThreadRunnerFactory,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:221:int num_threads) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:222:return userThreadRunnerFactory
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:223:? userThreadRunnerFactory(num_threads)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:224:: std::make_unique<ThreadRunnerDefault>(num_threads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:303:thread_runner(
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:304:GetThreadRunner(b.GetUserThreadRunnerFactory(), b.threads())),
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:332:std::unique_ptr<internal::ThreadManager> manager;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:333:manager.reset(new internal::ThreadManager(b.threads()));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:335:thread_runner->RunThreads([&](int thread_idx) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:336:RunInThread(&b, iters, thread_idx, manager.get(),
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:343:MutexLock l(manager->GetBenchmarkMutex());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:355:i.iters = i.results.iterations / b.threads();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:461:std::unique_ptr<internal::ThreadManager> manager;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:462:manager.reset(new internal::ThreadManager(1));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:464:RunInThread(&b, memory_iterations, 0, manager.get(),
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:476:std::unique_ptr<internal::ThreadManager> manager;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:477:manager.reset(new internal::ThreadManager(1));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.cc:479:RunInThread(&b, profile_iterations, 0, manager.get(),
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.h:19:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.h:24:#include "thread_manager.h"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.h:93:std::unique_ptr<ThreadRunnerBase> thread_runner;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\benchmark_runner.h:102:internal::ThreadManager::Result results;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\check.h:95:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\check.h:110://clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\CMakeLists.txt:47:# pthread affinity, if available
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\CMakeLists.txt:48:if(HAVE_PTHREAD_AFFINITY)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\CMakeLists.txt:49:target_compile_definitions(benchmark PRIVATE -DBENCHMARK_HAS_PTHREAD_AFFINITY)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\CMakeLists.txt:52:# Link threads.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\CMakeLists.txt:53:target_link_libraries(benchmark PRIVATE Threads::Threads)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\complexity.cc:221:big_o.threads = reports[0].threads;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\complexity.cc:250:rms.threads = reports[0].threads;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\counter.cc:23:double num_threads) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\counter.cc:28:if ((c.flags & Counter::kAvgThreads) != 0) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\counter.cc:29:v /= num_threads;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\counter.cc:47:double num_threads) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\counter.cc:49:c.second.value = Finish(c.second, iterations, cpu_time, num_threads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\counter.h:25:double num_threads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\cycleclock.h:64:// This should return the number of cycles since power-on.  Thread-safe.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\internal_macros.h:7:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\internal_macros.h:119:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\json_reporter.cc:126:std::string walltime_value = LocalDateTimeString();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\json_reporter.cc:127:out << indent << FormatKV("date", walltime_value) << ",\n";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\json_reporter.cc:269:out << indent << FormatKV("threads", run.threads) << ",\n";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\log.h:71:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\log.h:75:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:1:#ifndef BENCHMARK_MUTEX_H_
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:2:#define BENCHMARK_MUTEX_H_
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:4:#include <condition_variable>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:5:#include <mutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:9:// Enable thread safety attributes only with clang.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:11:#if defined(HAVE_THREAD_SAFETY_ATTRIBUTES)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:12:#define THREAD_ANNOTATION_ATTRIBUTE_(x) __attribute__((x))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:14:#define THREAD_ANNOTATION_ATTRIBUTE_(x)  // no-op
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:17:#define CAPABILITY(x) THREAD_ANNOTATION_ATTRIBUTE_(capability(x))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:19:#define SCOPED_CAPABILITY THREAD_ANNOTATION_ATTRIBUTE_(scoped_lockable)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:21:#define GUARDED_BY(x) THREAD_ANNOTATION_ATTRIBUTE_(guarded_by(x))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:23:#define PT_GUARDED_BY(x) THREAD_ANNOTATION_ATTRIBUTE_(pt_guarded_by(x))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:26:THREAD_ANNOTATION_ATTRIBUTE_(acquired_before(__VA_ARGS__))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:29:THREAD_ANNOTATION_ATTRIBUTE_(acquired_after(__VA_ARGS__))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:32:THREAD_ANNOTATION_ATTRIBUTE_(requires_capability(__VA_ARGS__))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:35:THREAD_ANNOTATION_ATTRIBUTE_(requires_shared_capability(__VA_ARGS__))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:38:THREAD_ANNOTATION_ATTRIBUTE_(acquire_capability(__VA_ARGS__))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:41:THREAD_ANNOTATION_ATTRIBUTE_(acquire_shared_capability(__VA_ARGS__))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:44:THREAD_ANNOTATION_ATTRIBUTE_(release_capability(__VA_ARGS__))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:47:THREAD_ANNOTATION_ATTRIBUTE_(release_shared_capability(__VA_ARGS__))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:50:THREAD_ANNOTATION_ATTRIBUTE_(try_acquire_capability(__VA_ARGS__))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:53:THREAD_ANNOTATION_ATTRIBUTE_(try_acquire_shared_capability(__VA_ARGS__))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:55:#define EXCLUDES(...) THREAD_ANNOTATION_ATTRIBUTE_(locks_excluded(__VA_ARGS__))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:57:#define ASSERT_CAPABILITY(x) THREAD_ANNOTATION_ATTRIBUTE_(assert_capability(x))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:60:THREAD_ANNOTATION_ATTRIBUTE_(assert_shared_capability(x))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:62:#define RETURN_CAPABILITY(x) THREAD_ANNOTATION_ATTRIBUTE_(lock_returned(x))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:64:#define NO_THREAD_SAFETY_ANALYSIS \
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:65:THREAD_ANNOTATION_ATTRIBUTE_(no_thread_safety_analysis)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:69:typedef std::condition_variable Condition;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:71:// NOTE: Wrappers for std::mutex and std::unique_lock are provided so that
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:72:// we can annotate them with thread safety attributes and use the
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:73:// -Wthread-safety warning with clang. The standard library types cannot be
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:75:class CAPABILITY("mutex") Mutex {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:77:Mutex() {}
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:81:std::mutex& native_handle() { return mut_; }
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:84:std::mutex mut_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:87:class SCOPED_CAPABILITY MutexLock {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:88:typedef std::unique_lock<std::mutex> MutexLockImp;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:91:MutexLock(Mutex& m) ACQUIRE(m) : ml_(m.native_handle()) {}
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:92:~MutexLock() RELEASE() {}
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:93:MutexLockImp& native_handle() { return ml_; }
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:96:MutexLockImp ml_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:101:Barrier(int num_threads) : running_threads_(num_threads) {}
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:103:// Called by each thread
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:105:bool last_thread = false;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:107:MutexLock ml(lock_);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:108:last_thread = createBarrier(ml);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:110:if (last_thread) phase_condition_.notify_all();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:111:return last_thread;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:114:void removeThread() EXCLUDES(lock_) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:115:MutexLock ml(lock_);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:116:--running_threads_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:121:Mutex lock_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:123:int running_threads_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:127:int entered_ = 0;  // Number of threads that have entered this barrier
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:129:// Enter the barrier and wait until all other threads have also
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:130:// entered the barrier.  Returns iff this is the last thread to
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:132:bool createBarrier(MutexLock& ml) REQUIRES(lock_) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:133:BM_CHECK_LT(entered_, running_threads_);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:135:if (entered_ < running_threads_) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:136:// Wait for all threads to enter
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:140:entered_ == running_threads_;  // A thread has aborted in error
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:144:// else (running_threads_ == entered_) and we are the last thread.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:146:// Last thread has reached the barrier
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\mutex.h:155:#endif  // BENCHMARK_MUTEX_H_
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\perf_counters.h:27:#include "mutex.h"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\re.h:22:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\re.h:53:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\statistics.cc:188:data.threads = reports[0].threads;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:53:#if defined(BENCHMARK_HAS_PTHREAD_AFFINITY)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:54:#include <pthread.h>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:523:qurt_sysenv_max_hthreads_t hardware_threads;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:524:if (qurt_sysenv_get_max_hw_threads(&hardware_threads) != QURT_EOK) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:525:hardware_threads.max_hthreads = 1;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:527:return static_cast<int>(hardware_threads.max_hthreads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:567:class ThreadAffinityGuard final {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:569:ThreadAffinityGuard() : reset_affinity(SetAffinity()) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:571:std::cerr << "***WARNING*** Failed to set thread affinity. Estimated CPU "
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:576:~ThreadAffinityGuard() {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:581:#if defined(BENCHMARK_HAS_PTHREAD_AFFINITY)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:582:int ret = pthread_setaffinity_np(self, sizeof(previous_affinity),
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:588:DWORD_PTR ret = SetThreadAffinityMask(self, previous_affinity);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:592:#endif  // def BENCHMARK_HAS_PTHREAD_AFFINITY
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:593:PrintErrorAndDie("Failed to reset thread affinity");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:596:ThreadAffinityGuard(ThreadAffinityGuard&&) = delete;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:597:ThreadAffinityGuard(const ThreadAffinityGuard&) = delete;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:598:ThreadAffinityGuard& operator=(ThreadAffinityGuard&&) = delete;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:599:ThreadAffinityGuard& operator=(const ThreadAffinityGuard&) = delete;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:603:#if defined(BENCHMARK_HAS_PTHREAD_AFFINITY)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:605:self = pthread_self();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:606:ret = pthread_getaffinity_np(self, sizeof(previous_affinity),
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:631:ret = pthread_setaffinity_np(self, sizeof(affinity), &affinity);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:634:self = GetCurrentThread();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:636:previous_affinity = SetThreadAffinityMask(self, mask);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:640:#endif  // def BENCHMARK_HAS_PTHREAD_AFFINITY
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:643:#if defined(BENCHMARK_HAS_PTHREAD_AFFINITY)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:644:pthread_t self{};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:649:#endif  // def BENCHMARK_HAS_PTHREAD_AFFINITY
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:715:// which would cause infinite looping in WallTime_Init.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:828:// cycle timer. We just pin the current thread to a cpu in the previous
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:830:ThreadAffinityGuard affinity_guard;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\sysinfo.cc:857:// Reset the affinity of current thread when the lifetime of affinity_guard
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\thread_manager.h:1:#ifndef BENCHMARK_THREAD_MANAGER_H
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\thread_manager.h:2:#define BENCHMARK_THREAD_MANAGER_H
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\thread_manager.h:4:#include <atomic>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\thread_manager.h:7:#include "mutex.h"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\thread_manager.h:12:class ThreadManager {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\thread_manager.h:14:explicit ThreadManager(int num_threads) : start_stop_barrier_(num_threads) {}
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\thread_manager.h:16:Mutex& GetBenchmarkMutex() const RETURN_CAPABILITY(benchmark_mutex_) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\thread_manager.h:17:return benchmark_mutex_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\thread_manager.h:22:void NotifyThreadComplete() { start_stop_barrier_.removeThread(); }
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\thread_manager.h:35:GUARDED_BY(GetBenchmarkMutex()) Result results;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\thread_manager.h:38:mutable Mutex benchmark_mutex_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\thread_manager.h:45:#endif  // BENCHMARK_THREAD_MANAGER_H
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\thread_timer.h:1:#ifndef BENCHMARK_THREAD_TIMER_H
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\thread_timer.h:2:#define BENCHMARK_THREAD_TIMER_H
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\thread_timer.h:10:class ThreadTimer {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\thread_timer.h:11:explicit ThreadTimer(bool measure_process_cpu_time_)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\thread_timer.h:15:static ThreadTimer Create() {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\thread_timer.h:16:return ThreadTimer(/*measure_process_cpu_time_=*/false);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\thread_timer.h:18:static ThreadTimer CreateProcessCpuTime() {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\thread_timer.h:19:return ThreadTimer(/*measure_process_cpu_time_=*/true);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\thread_timer.h:22:// Called by each thread
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\thread_timer.h:29:// Called by each thread
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\thread_timer.h:40:// Called by each thread
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\thread_timer.h:66:return ThreadCPUUsage();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\thread_timer.h:69:// should the thread, or the process, time be measured?
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\thread_timer.h:86:#endif  // BENCHMARK_THREAD_TIMER_H
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\timers.cc:39:#include <mach/thread_act.h>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\timers.cc:58:#include <mutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\timers.cc:96:double MakeTime(thread_basic_info_data_t const& info) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\timers.cc:103:#if defined(CLOCK_PROCESS_CPUTIME_ID) || defined(CLOCK_THREAD_CPUTIME_ID)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\timers.cc:158:double ThreadCPUUsage() {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\timers.cc:160:HANDLE this_thread = GetCurrentThread();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\timers.cc:165:GetThreadTimes(this_thread, &creation_time, &exit_time, &kernel_time,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\timers.cc:179:mach_msg_type_number_t count = THREAD_BASIC_INFO_COUNT;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\timers.cc:180:thread_basic_info_data_t info;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\timers.cc:181:mach_port_t thread = pthread_mach_thread_np(pthread_self());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\timers.cc:182:if (thread_info(thread, THREAD_BASIC_INFO,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\timers.cc:183:reinterpret_cast<thread_info_t>(&info),
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\timers.cc:187:DiagnoseAndExit("ThreadCPUUsage() failed when evaluating thread_info");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\timers.cc:189:// Emscripten doesn't support traditional threads
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\timers.cc:192:// RTEMS doesn't support CLOCK_THREAD_CPUTIME_ID. See
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\timers.cc:196:// z/OS doesn't support CLOCK_THREAD_CPUTIME_ID.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\timers.cc:202:#elif defined(CLOCK_THREAD_CPUTIME_ID)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\timers.cc:204:if (clock_gettime(CLOCK_THREAD_CPUTIME_ID, &ts) == 0) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\timers.cc:207:DiagnoseAndExit("clock_gettime(CLOCK_THREAD_CPUTIME_ID, ...) failed");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\timers.cc:209:#error Per-thread timing is not available on your system.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\timers.cc:269:// Potential race condition if another thread calls localtime or gmtime.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\timers.h:15:// Return the CPU usage of the current thread
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\src\timers.h:16:double ThreadCPUUsage();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\basic_test.cc:15:BENCHMARK(BM_empty)->ThreadPerCpu();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\basic_test.cc:25:BASIC_BENCHMARK_TEST(BM_spin_empty)->ThreadPerCpu();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\basic_test.cc:38:BASIC_BENCHMARK_TEST(BM_spin_pause_before)->ThreadPerCpu();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\basic_test.cc:53:BASIC_BENCHMARK_TEST(BM_spin_pause_during)->ThreadPerCpu();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\basic_test.cc:62:BENCHMARK(BM_pause_during)->ThreadPerCpu();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\basic_test.cc:64:BENCHMARK(BM_pause_during)->UseRealTime()->ThreadPerCpu();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\basic_test.cc:77:BASIC_BENCHMARK_TEST(BM_spin_pause_after)->ThreadPerCpu();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\basic_test.cc:93:BASIC_BENCHMARK_TEST(BM_spin_pause_before_and_after)->ThreadPerCpu();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\basic_test.cc:100:BENCHMARK(BM_empty_stop_start)->ThreadPerCpu();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_name_gtest.cc:67:TEST(BenchmarkNameTest, Threads) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_name_gtest.cc:71:name.threads = "threads:256";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_name_gtest.cc:72:EXPECT_EQ(name.str(), "function_name/min_time:3.4s/threads:256");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_name_gtest.cc:78:name.threads = "threads:22";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_name_gtest.cc:79:EXPECT_EQ(name.str(), "first:3/second:4/threads:22");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_random_interleaving_gtest.cc:48:static void SetupHook(int /* num_threads */) { queue->push("Setup"); }
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_random_interleaving_gtest.cc:50:static void TeardownHook(int /* num_threads */) { queue->push("Teardown"); }
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_setup_teardown_test.cc:1:#include <atomic>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_setup_teardown_test.cc:10:// for each benchmark run (single-threaded).
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_setup_teardown_test.cc:12:namespace singlethreaded {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_setup_teardown_test.cc:15:}  // namespace singlethreaded
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_setup_teardown_test.cc:18:++singlethreaded::setup_call;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_setup_teardown_test.cc:20:// Setup/Teardown should never be called with any thread_idx != 0.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_setup_teardown_test.cc:21:assert(state.thread_index() == 0);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_setup_teardown_test.cc:25:++singlethreaded::teardown_call;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_setup_teardown_test.cc:26:assert(state.thread_index() == 0);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_setup_teardown_test.cc:42:// Test that Setup() and Teardown() are called once for each group of threads.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_setup_teardown_test.cc:45:static std::atomic<int> setup_call(0);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_setup_teardown_test.cc:46:static std::atomic<int> teardown_call(0);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_setup_teardown_test.cc:47:static std::atomic<int> func_call(0);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_setup_teardown_test.cc:52:assert(state.thread_index() == 0);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_setup_teardown_test.cc:57:assert(state.thread_index() == 0);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_setup_teardown_test.cc:70:->Threads(5)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_setup_teardown_test.cc:71:->Threads(10)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_setup_teardown_test.cc:72:->Threads(15);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_setup_teardown_test.cc:141:assert(singlethreaded::setup_call == 4);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_setup_teardown_test.cc:142:assert(singlethreaded::teardown_call == 4);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_setup_teardown_test.cc:144:// 3 group of threads calling this function (3,5,10).
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:12:#include <mutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:17:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:53:std::mutex test_vector_mu;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:88:BENCHMARK(BM_CalculatePi)->Threads(8);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:89:BENCHMARK(BM_CalculatePi)->ThreadRange(1, 32);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:90:BENCHMARK(BM_CalculatePi)->ThreadPerCpu();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:144:if (state.thread_index() == 0) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:145:// No need to lock test_vector_mu here as this is running single-threaded.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:150:std::lock_guard<std::mutex> l(test_vector_mu);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:158:if (state.thread_index() == 0) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:162:BENCHMARK(BM_SetupTeardown)->ThreadPerCpu();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:176:int thread_size = static_cast<int>(size) / state.threads();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:177:int from = thread_size * state.thread_index();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:178:int to = from + thread_size;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:180:if (state.thread_index() == 0) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:187:// do not overlap between threads.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:192:if (state.thread_index() == 0) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:196:BENCHMARK(BM_ParallelMemset)->Arg(10 << 20)->ThreadRange(1, 4);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:207:std::this_thread::sleep_for(
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:262:void BM_DenseThreadRanges(benchmark::State& st) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:265:assert(st.threads() == 1 || st.threads() == 2 || st.threads() == 3);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:268:assert(st.threads() == 1 || st.threads() == 3 || st.threads() == 4);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:271:assert(st.threads() == 5 || st.threads() == 8 || st.threads() == 11 ||
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:272:st.threads() == 14);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:280:BENCHMARK(BM_DenseThreadRanges)->Arg(1)->DenseThreadRange(1, 3);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:281:BENCHMARK(BM_DenseThreadRanges)->Arg(2)->DenseThreadRange(1, 4, 2);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\benchmark_test.cc:282:BENCHMARK(BM_DenseThreadRanges)->Arg(3)->DenseThreadRange(5, 14, 3);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\CMakeLists.txt:3:set(THREADS_PREFER_PTHREAD_FLAG ON)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\CMakeLists.txt:5:find_package(Threads REQUIRED)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\CMakeLists.txt:39:# NOTE: These flags must be added after find_package(Threads REQUIRED) otherwise
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\CMakeLists.txt:50:target_link_libraries(${name} benchmark::benchmark ${CMAKE_THREAD_LIBS_INIT})
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\CMakeLists.txt:64:${BENCHMARK_CXX_LIBRARIES} ${CMAKE_THREAD_LIBS_INIT})
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\CMakeLists.txt:189:compile_output_test(user_counters_threads_test)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\CMakeLists.txt:190:benchmark_add_test(NAME user_counters_threads_test COMMAND user_counters_threads_test --benchmark_min_time=0.01s)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\CMakeLists.txt:195:compile_output_test(internal_threading_test)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\CMakeLists.txt:196:benchmark_add_test(NAME internal_threading_test COMMAND internal_threading_test --benchmark_min_time=0.01s)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\CMakeLists.txt:198:compile_output_test(manual_threading_test)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\CMakeLists.txt:199:benchmark_add_test(NAME manual_threading_test COMMAND manual_threading_test --benchmark_min_time=0.01s)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\CMakeLists.txt:236:gmock_main ${CMAKE_THREAD_LIBS_INIT})
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\complexity_test.cc:38:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\complexity_test.cc:52:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\fixture_test.cc:12:if (state.thread_index() == 0) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\fixture_test.cc:19:if (state.thread_index() == 0) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\fixture_test.cc:38:if (st.thread_index() == 0) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\fixture_test.cc:49:BENCHMARK_REGISTER_F(FIXTURE_BECHMARK_NAME, Bar)->Arg(42)->ThreadPerCpu();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:5:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:37:// BM_MainThread
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:39:void BM_MainThread(benchmark::State& state) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:48:BENCHMARK(BM_MainThread)->Iterations(1)->Threads(1);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:49:BENCHMARK(BM_MainThread)->Iterations(1)->Threads(1)->UseRealTime();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:50:BENCHMARK(BM_MainThread)->Iterations(1)->Threads(1)->UseManualTime();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:51:BENCHMARK(BM_MainThread)->Iterations(1)->Threads(1)->MeasureProcessCPUTime();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:52:BENCHMARK(BM_MainThread)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:54:->Threads(1)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:57:BENCHMARK(BM_MainThread)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:59:->Threads(1)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:63:BENCHMARK(BM_MainThread)->Iterations(1)->Threads(2);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:64:BENCHMARK(BM_MainThread)->Iterations(1)->Threads(2)->UseRealTime();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:65:BENCHMARK(BM_MainThread)->Iterations(1)->Threads(2)->UseManualTime();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:66:BENCHMARK(BM_MainThread)->Iterations(1)->Threads(2)->MeasureProcessCPUTime();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:67:BENCHMARK(BM_MainThread)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:69:->Threads(2)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:72:BENCHMARK(BM_MainThread)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:74:->Threads(2)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:79:// BM_WorkerThread
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:81:void BM_WorkerThread(benchmark::State& state) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:83:std::thread Worker(&MyBusySpinwait);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:91:BENCHMARK(BM_WorkerThread)->Iterations(1)->Threads(1);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:92:BENCHMARK(BM_WorkerThread)->Iterations(1)->Threads(1)->UseRealTime();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:93:BENCHMARK(BM_WorkerThread)->Iterations(1)->Threads(1)->UseManualTime();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:94:BENCHMARK(BM_WorkerThread)->Iterations(1)->Threads(1)->MeasureProcessCPUTime();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:95:BENCHMARK(BM_WorkerThread)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:97:->Threads(1)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:100:BENCHMARK(BM_WorkerThread)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:102:->Threads(1)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:106:BENCHMARK(BM_WorkerThread)->Iterations(1)->Threads(2);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:107:BENCHMARK(BM_WorkerThread)->Iterations(1)->Threads(2)->UseRealTime();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:108:BENCHMARK(BM_WorkerThread)->Iterations(1)->Threads(2)->UseManualTime();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:109:BENCHMARK(BM_WorkerThread)->Iterations(1)->Threads(2)->MeasureProcessCPUTime();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:110:BENCHMARK(BM_WorkerThread)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:112:->Threads(2)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:115:BENCHMARK(BM_WorkerThread)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:117:->Threads(2)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:122:// BM_MainThreadAndWorkerThread
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:124:void BM_MainThreadAndWorkerThread(benchmark::State& state) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:126:std::thread Worker(&MyBusySpinwait);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:135:BENCHMARK(BM_MainThreadAndWorkerThread)->Iterations(1)->Threads(1);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:136:BENCHMARK(BM_MainThreadAndWorkerThread)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:138:->Threads(1)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:140:BENCHMARK(BM_MainThreadAndWorkerThread)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:142:->Threads(1)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:144:BENCHMARK(BM_MainThreadAndWorkerThread)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:146:->Threads(1)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:148:BENCHMARK(BM_MainThreadAndWorkerThread)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:150:->Threads(1)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:153:BENCHMARK(BM_MainThreadAndWorkerThread)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:155:->Threads(1)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:159:BENCHMARK(BM_MainThreadAndWorkerThread)->Iterations(1)->Threads(2);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:160:BENCHMARK(BM_MainThreadAndWorkerThread)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:162:->Threads(2)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:164:BENCHMARK(BM_MainThreadAndWorkerThread)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:166:->Threads(2)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:168:BENCHMARK(BM_MainThreadAndWorkerThread)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:170:->Threads(2)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:172:BENCHMARK(BM_MainThreadAndWorkerThread)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:174:->Threads(2)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:177:BENCHMARK(BM_MainThreadAndWorkerThread)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\internal_threading_test.cc:179:->Threads(2)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\locale_impermeability_test.cc:34:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:6:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:33:int numRunThreadsCalled_ = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:35:class ManualThreadRunner : public benchmark::ThreadRunnerBase {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:37:explicit ManualThreadRunner(int num_threads)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:38:: pool(static_cast<size_t>(num_threads - 1)) {}
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:40:void RunThreads(const std::function<void(int)>& fn) final {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:42:pool[ti] = std::thread(fn, static_cast<int>(ti + 1));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:47:for (std::thread& thread : pool) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:48:thread.join();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:51:++numRunThreadsCalled_;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:55:std::vector<std::thread> pool;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:63:// BM_ManualThreading
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:64:// Creation of threads is done before the start of the measurement,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:66:void BM_ManualThreading(benchmark::State& state) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:77:BENCHMARK(BM_ManualThreading)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:79:->ThreadRunner([](int num_threads) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:80:return std::make_unique<ManualThreadRunner>(num_threads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:82:->Threads(1);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:83:BENCHMARK(BM_ManualThreading)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:85:->ThreadRunner([](int num_threads) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:86:return std::make_unique<ManualThreadRunner>(num_threads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:88:->Threads(1)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:90:BENCHMARK(BM_ManualThreading)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:92:->ThreadRunner([](int num_threads) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:93:return std::make_unique<ManualThreadRunner>(num_threads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:95:->Threads(1)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:97:BENCHMARK(BM_ManualThreading)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:99:->ThreadRunner([](int num_threads) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:100:return std::make_unique<ManualThreadRunner>(num_threads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:102:->Threads(1)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:104:BENCHMARK(BM_ManualThreading)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:106:->ThreadRunner([](int num_threads) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:107:return std::make_unique<ManualThreadRunner>(num_threads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:109:->Threads(1)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:112:BENCHMARK(BM_ManualThreading)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:114:->ThreadRunner([](int num_threads) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:115:return std::make_unique<ManualThreadRunner>(num_threads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:117:->Threads(1)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:121:BENCHMARK(BM_ManualThreading)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:123:->ThreadRunner([](int num_threads) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:124:return std::make_unique<ManualThreadRunner>(num_threads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:126:->Threads(2);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:127:BENCHMARK(BM_ManualThreading)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:129:->ThreadRunner([](int num_threads) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:130:return std::make_unique<ManualThreadRunner>(num_threads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:132:->Threads(2)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:134:BENCHMARK(BM_ManualThreading)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:136:->ThreadRunner([](int num_threads) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:137:return std::make_unique<ManualThreadRunner>(num_threads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:139:->Threads(2)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:141:BENCHMARK(BM_ManualThreading)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:143:->ThreadRunner([](int num_threads) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:144:return std::make_unique<ManualThreadRunner>(num_threads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:146:->Threads(2)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:148:BENCHMARK(BM_ManualThreading)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:150:->ThreadRunner([](int num_threads) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:151:return std::make_unique<ManualThreadRunner>(num_threads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:153:->Threads(2)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:156:BENCHMARK(BM_ManualThreading)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:158:->ThreadRunner([](int num_threads) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:159:return std::make_unique<ManualThreadRunner>(num_threads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:161:->Threads(2)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\manual_threading_test.cc:174:assert(numRunThreadsCalled_ > 0);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\memory_manager_test.cc:33:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\options_test.cc:2:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\options_test.cc:20:std::this_thread::sleep_for(
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\options_test.cc:40:BENCHMARK(BM_basic)->ThreadRange(2, 4);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\options_test.cc:41:BENCHMARK(BM_basic)->ThreadPerCpu();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\output_test.h:102:int NumThreads() const;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\output_test.h:159:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\output_test.h:201:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\output_test_helper.cc:41:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\output_test_helper.cc:78:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\output_test_helper.cc:336:int Results::NumThreads() const {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\output_test_helper.cc:337:auto pos = name.find("/threads:");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\perf_counters_gtest.cc:2:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\perf_counters_gtest.cc:215:void measure(size_t threadcount, PerfCounterValues* before,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\perf_counters_gtest.cc:219:std::vector<std::thread> threads(threadcount);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\perf_counters_gtest.cc:222:// We need to first set up the counters, then start the threads, so the
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\perf_counters_gtest.cc:223:// threads would inherit the counters. But later, we need to first destroy
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\perf_counters_gtest.cc:224:// the thread pool (so all the work finishes), then measure the counters. So
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\perf_counters_gtest.cc:226:// threadpool.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\perf_counters_gtest.cc:229:for (auto& t : threads) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\perf_counters_gtest.cc:230:t = std::thread(work);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\perf_counters_gtest.cc:233:for (auto& t : threads) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\perf_counters_gtest.cc:239:TEST(PerfCountersTest, MultiThreaded) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\perf_counters_gtest.cc:248:// In this case the threads will run sequentially
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\perf_counters_gtest.cc:249:// Start two threads and measure the number of combined cycles and
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\perf_counters_gtest.cc:252:std::vector<double> Elapsed2Threads{
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\perf_counters_gtest.cc:256:// Start four threads and measure the number of combined cycles and
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\perf_counters_gtest.cc:259:std::vector<double> Elapsed4Threads{
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\perf_counters_gtest.cc:264:// of cpus) - it seems that in some circumstances the runtime of 4 threads
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\perf_counters_gtest.cc:266:// So instead of expecting 4 threads to be slower, let's just make sure they
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\perf_counters_gtest.cc:269:EXPECT_THAT(Elapsed4Threads[0] / Elapsed2Threads[0], AllOf(Gt(0.1), Lt(10)));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\perf_counters_gtest.cc:270:EXPECT_THAT(Elapsed4Threads[1] / Elapsed2Threads[1], AllOf(Gt(0.1), Lt(10)));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\profiler_manager_test.cc:35:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\register_benchmark_test.cc:32:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\register_benchmark_test.cc:41:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\repetitions_test.cc:34:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\repetitions_test.cc:48:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\repetitions_test.cc:61:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\repetitions_test.cc:76:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\repetitions_test.cc:91:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\repetitions_test.cc:131:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\repetitions_test.cc:144:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\repetitions_test.cc:157:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\repetitions_test.cc:169:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\repetitions_test.cc:183:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\repetitions_test.cc:197:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:82:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:114:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:147:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:175:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:204:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:227:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:250:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:272:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:298:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:322:{"\"threads\": 1,$", MR_Next}});
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:342:{"\"threads\": 1,$", MR_Next}});
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:364:{"\"threads\": 1,$", MR_Next}});
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:385:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:448:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:456:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:463:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:473:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:483:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:508:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:516:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:524:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:531:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:541:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:551:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:578:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:586:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:594:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:602:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:609:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:619:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:629:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:656:{"\"threads\": 1,$", MR_Next}});
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:679:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:689:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:699:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:730:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:740:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:750:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:785:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:796:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:807:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:830:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:836:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:864:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:875:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:886:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:896:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:908:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:920:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:932:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:961:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:968:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:999:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:1011:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:1023:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:1035:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:1049:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:1063:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:1077:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\reporter_output_test.cc:1114:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\skip_with_error_test.cc:101:if (state.range(0) == 1 && state.thread_index() <= (state.threads() / 2)) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\skip_with_error_test.cc:111:BENCHMARK(BM_error_during_running)->Arg(1)->Arg(2)->ThreadRange(1, 8);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\skip_with_error_test.cc:112:ADD_CASES("BM_error_during_running", {{"/1/threads:1", true, "error message"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\skip_with_error_test.cc:113:{"/1/threads:2", true, "error message"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\skip_with_error_test.cc:114:{"/1/threads:4", true, "error message"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\skip_with_error_test.cc:115:{"/1/threads:8", true, "error message"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\skip_with_error_test.cc:116:{"/2/threads:1", false, ""},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\skip_with_error_test.cc:117:{"/2/threads:2", false, ""},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\skip_with_error_test.cc:118:{"/2/threads:4", false, ""},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\skip_with_error_test.cc:119:{"/2/threads:8", false, ""}});
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\skip_with_error_test.cc:149:if (state.thread_index() <= (state.threads() / 2)) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\skip_with_error_test.cc:153:BENCHMARK(BM_error_after_running)->ThreadRange(1, 8);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\skip_with_error_test.cc:154:ADD_CASES("BM_error_after_running", {{"/threads:1", true, "error message"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\skip_with_error_test.cc:155:{"/threads:2", true, "error message"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\skip_with_error_test.cc:156:{"/threads:4", true, "error message"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\skip_with_error_test.cc:157:{"/threads:8", true, "error message"}});
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\skip_with_error_test.cc:162:if (state.range(0) == 1 && state.thread_index() <= (state.threads() / 2)) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\skip_with_error_test.cc:173:BENCHMARK(BM_error_while_paused)->Arg(1)->Arg(2)->ThreadRange(1, 8);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\skip_with_error_test.cc:174:ADD_CASES("BM_error_while_paused", {{"/1/threads:1", true, "error message"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\skip_with_error_test.cc:175:{"/1/threads:2", true, "error message"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\skip_with_error_test.cc:176:{"/1/threads:4", true, "error message"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\skip_with_error_test.cc:177:{"/1/threads:8", true, "error message"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\skip_with_error_test.cc:178:{"/2/threads:1", false, ""},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\skip_with_error_test.cc:179:{"/2/threads:2", false, ""},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\skip_with_error_test.cc:180:{"/2/threads:4", false, ""},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\skip_with_error_test.cc:181:{"/2/threads:8", false, ""}});
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\state_assembly_test.cc:8:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\state_assembly_test.cc:14:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:14:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:18:{"^BM_Counters_Tabular/repeats:2/threads:1 %console_report [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:19:{"^BM_Counters_Tabular/repeats:2/threads:1 %console_report [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:20:{"^BM_Counters_Tabular/repeats:2/threads:1_mean %console_report [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:21:{"^BM_Counters_Tabular/repeats:2/threads:1_median %console_report [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:22:{"^BM_Counters_Tabular/repeats:2/threads:1_stddev %console_report [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:23:{"^BM_Counters_Tabular/repeats:2/threads:1_cv %console_percentage_report [ ]*%percentage[ ]*% [ ]*%percentage[ ]*% [ ]*%percentage[ ]*% [ ]*%percentage[ ]*% [ ]*%percentage[ ]*% [ ]*%percentage[ ]*%$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:24:{"^BM_Counters_Tabular/repeats:2/threads:2 %console_report [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:25:{"^BM_Counters_Tabular/repeats:2/threads:2 %console_report [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:26:{"^BM_Counters_Tabular/repeats:2/threads:2_mean %console_report [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:27:{"^BM_Counters_Tabular/repeats:2/threads:2_median %console_report [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:28:{"^BM_Counters_Tabular/repeats:2/threads:2_stddev %console_report [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:29:{"^BM_Counters_Tabular/repeats:2/threads:2_cv %console_percentage_report [ ]*%percentage[ ]*% [ ]*%percentage[ ]*% [ ]*%percentage[ ]*% [ ]*%percentage[ ]*% [ ]*%percentage[ ]*% [ ]*%percentage[ ]*%$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:30:{"^BM_CounterRates_Tabular/threads:%int %console_report [ ]*%hrfloat/s [ ]*%hrfloat/s [ ]*%hrfloat/s [ ]*%hrfloat/s [ ]*%hrfloat/s [ ]*%hrfloat/s$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:31:{"^BM_CounterRates_Tabular/threads:%int %console_report [ ]*%hrfloat/s [ ]*%hrfloat/s [ ]*%hrfloat/s [ ]*%hrfloat/s [ ]*%hrfloat/s [ ]*%hrfloat/s$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:32:{"^BM_CounterRates_Tabular/threads:%int %console_report [ ]*%hrfloat/s [ ]*%hrfloat/s [ ]*%hrfloat/s [ ]*%hrfloat/s [ ]*%hrfloat/s [ ]*%hrfloat/s$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:33:{"^BM_CounterRates_Tabular/threads:%int %console_report [ ]*%hrfloat/s [ ]*%hrfloat/s [ ]*%hrfloat/s [ ]*%hrfloat/s [ ]*%hrfloat/s [ ]*%hrfloat/s$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:34:{"^BM_CounterRates_Tabular/threads:%int %console_report [ ]*%hrfloat/s [ ]*%hrfloat/s [ ]*%hrfloat/s [ ]*%hrfloat/s [ ]*%hrfloat/s [ ]*%hrfloat/s$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:38:{"^BM_CounterSet0_Tabular/threads:%int %console_report [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:39:{"^BM_CounterSet0_Tabular/threads:%int %console_report [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:40:{"^BM_CounterSet0_Tabular/threads:%int %console_report [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:41:{"^BM_CounterSet0_Tabular/threads:%int %console_report [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:42:{"^BM_CounterSet0_Tabular/threads:%int %console_report [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:43:{"^BM_CounterSet1_Tabular/threads:%int %console_report [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:44:{"^BM_CounterSet1_Tabular/threads:%int %console_report [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:45:{"^BM_CounterSet1_Tabular/threads:%int %console_report [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:46:{"^BM_CounterSet1_Tabular/threads:%int %console_report [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:47:{"^BM_CounterSet1_Tabular/threads:%int %console_report [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:51:{"^BM_CounterSet2_Tabular/threads:%int %console_report [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:52:{"^BM_CounterSet2_Tabular/threads:%int %console_report [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:53:{"^BM_CounterSet2_Tabular/threads:%int %console_report [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:54:{"^BM_CounterSet2_Tabular/threads:%int %console_report [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:55:{"^BM_CounterSet2_Tabular/threads:%int %console_report [ ]*%hrfloat [ ]*%hrfloat [ ]*%hrfloat$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:56:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:74:{"Foo", {1, bm::Counter::kAvgThreads}},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:75:{"Bar", {2, bm::Counter::kAvgThreads}},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:76:{"Baz", {4, bm::Counter::kAvgThreads}},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:77:{"Bat", {8, bm::Counter::kAvgThreads}},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:78:{"Frob", {16, bm::Counter::kAvgThreads}},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:79:{"Lob", {32, bm::Counter::kAvgThreads}},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:82:BENCHMARK(BM_Counters_Tabular)->ThreadRange(1, 2)->Repetitions(2);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:84:{{"\"name\": \"BM_Counters_Tabular/repeats:2/threads:1\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:87:{"\"run_name\": \"BM_Counters_Tabular/repeats:2/threads:1\",$",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:92:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:105:{{"\"name\": \"BM_Counters_Tabular/repeats:2/threads:1\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:108:{"\"run_name\": \"BM_Counters_Tabular/repeats:2/threads:1\",$",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:113:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:126:{{"\"name\": \"BM_Counters_Tabular/repeats:2/threads:1_mean\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:129:{"\"run_name\": \"BM_Counters_Tabular/repeats:2/threads:1\",$",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:133:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:148:{{"\"name\": \"BM_Counters_Tabular/repeats:2/threads:1_median\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:151:{"\"run_name\": \"BM_Counters_Tabular/repeats:2/threads:1\",$",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:155:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:170:{{"\"name\": \"BM_Counters_Tabular/repeats:2/threads:1_stddev\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:173:{"\"run_name\": \"BM_Counters_Tabular/repeats:2/threads:1\",$",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:177:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:192:{{"\"name\": \"BM_Counters_Tabular/repeats:2/threads:1_cv\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:195:{"\"run_name\": \"BM_Counters_Tabular/repeats:2/threads:1\",$",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:199:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:215:{{"\"name\": \"BM_Counters_Tabular/repeats:2/threads:2\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:218:{"\"run_name\": \"BM_Counters_Tabular/repeats:2/threads:2\",$",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:223:{"\"threads\": 2,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:236:{{"\"name\": \"BM_Counters_Tabular/repeats:2/threads:2\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:239:{"\"run_name\": \"BM_Counters_Tabular/repeats:2/threads:2\",$",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:244:{"\"threads\": 2,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:257:{{"\"name\": \"BM_Counters_Tabular/repeats:2/threads:2_median\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:260:{"\"run_name\": \"BM_Counters_Tabular/repeats:2/threads:2\",$",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:264:{"\"threads\": 2,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:279:{{"\"name\": \"BM_Counters_Tabular/repeats:2/threads:2_stddev\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:282:{"\"run_name\": \"BM_Counters_Tabular/repeats:2/threads:2\",$",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:286:{"\"threads\": 2,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:301:{{"\"name\": \"BM_Counters_Tabular/repeats:2/threads:2_cv\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:304:{"\"run_name\": \"BM_Counters_Tabular/repeats:2/threads:2\",$",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:308:{"\"threads\": 2,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:323:{{"^\"BM_Counters_Tabular/repeats:2/threads:1\",%csv_report,"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:326:{{"^\"BM_Counters_Tabular/repeats:2/threads:1\",%csv_report,"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:329:{{"^\"BM_Counters_Tabular/repeats:2/threads:1_mean\",%csv_report,"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:332:{{"^\"BM_Counters_Tabular/repeats:2/threads:1_median\",%csv_report,"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:335:{{"^\"BM_Counters_Tabular/repeats:2/threads:1_stddev\",%csv_report,"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:338:{{"^\"BM_Counters_Tabular/repeats:2/threads:1_cv\",%csv_cv_report,"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:341:{{"^\"BM_Counters_Tabular/repeats:2/threads:2\",%csv_report,"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:344:{{"^\"BM_Counters_Tabular/repeats:2/threads:2\",%csv_report,"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:347:{{"^\"BM_Counters_Tabular/repeats:2/threads:2_mean\",%csv_report,"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:350:{{"^\"BM_Counters_Tabular/repeats:2/threads:2_median\",%csv_report,"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:353:{{"^\"BM_Counters_Tabular/repeats:2/threads:2_stddev\",%csv_report,"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:356:{{"^\"BM_Counters_Tabular/repeats:2/threads:2_cv\",%csv_cv_report,"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:368:CHECK_BENCHMARK_RESULTS("BM_Counters_Tabular/repeats:2/threads:1$",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:370:CHECK_BENCHMARK_RESULTS("BM_Counters_Tabular/repeats:2/threads:2$",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:386:{"Foo", {1, bm::Counter::kAvgThreadsRate}},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:387:{"Bar", {2, bm::Counter::kAvgThreadsRate}},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:388:{"Baz", {4, bm::Counter::kAvgThreadsRate}},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:389:{"Bat", {8, bm::Counter::kAvgThreadsRate}},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:390:{"Frob", {16, bm::Counter::kAvgThreadsRate}},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:391:{"Lob", {32, bm::Counter::kAvgThreadsRate}},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:394:BENCHMARK(BM_CounterRates_Tabular)->ThreadRange(1, 16);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:396:{{"\"name\": \"BM_CounterRates_Tabular/threads:%int\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:399:{"\"run_name\": \"BM_CounterRates_Tabular/threads:%int\",$",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:404:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:416:ADD_CASES(TC_CSVOut, {{"^\"BM_CounterRates_Tabular/threads:%int\",%csv_report,"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:421:double t = e.DurationCPUTime() / e.NumThreads();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:429:CHECK_BENCHMARK_RESULTS("BM_CounterRates_Tabular/threads:%int",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:442:{"Foo", {10, bm::Counter::kAvgThreads}},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:443:{"Bar", {20, bm::Counter::kAvgThreads}},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:444:{"Baz", {40, bm::Counter::kAvgThreads}},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:447:BENCHMARK(BM_CounterSet0_Tabular)->ThreadRange(1, 16);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:449:{{"\"name\": \"BM_CounterSet0_Tabular/threads:%int\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:452:{"\"run_name\": \"BM_CounterSet0_Tabular/threads:%int\",$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:456:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:465:ADD_CASES(TC_CSVOut, {{"^\"BM_CounterSet0_Tabular/threads:%int\",%csv_report,"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:482:{"Foo", {15, bm::Counter::kAvgThreads}},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:483:{"Bar", {25, bm::Counter::kAvgThreads}},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:484:{"Baz", {45, bm::Counter::kAvgThreads}},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:487:BENCHMARK(BM_CounterSet1_Tabular)->ThreadRange(1, 16);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:489:{{"\"name\": \"BM_CounterSet1_Tabular/threads:%int\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:492:{"\"run_name\": \"BM_CounterSet1_Tabular/threads:%int\",$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:496:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:505:ADD_CASES(TC_CSVOut, {{"^\"BM_CounterSet1_Tabular/threads:%int\",%csv_report,"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:514:CHECK_BENCHMARK_RESULTS("BM_CounterSet1_Tabular/threads:%int", &CheckSet1);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:526:{"Foo", {10, bm::Counter::kAvgThreads}},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:527:{"Bat", {30, bm::Counter::kAvgThreads}},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:528:{"Baz", {40, bm::Counter::kAvgThreads}},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:531:BENCHMARK(BM_CounterSet2_Tabular)->ThreadRange(1, 16);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:533:{{"\"name\": \"BM_CounterSet2_Tabular/threads:%int\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:536:{"\"run_name\": \"BM_CounterSet2_Tabular/threads:%int\",$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:540:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_tabular_test.cc:549:ADD_CASES(TC_CSVOut, {{"^\"BM_CounterSet2_Tabular/threads:%int\",%csv_report,"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:11:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:19:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:41:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:91:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:143:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:189:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:236:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:258:// ------------------------- Thread Counters Output ------------------------ //
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:262:void BM_Counters_Threads(benchmark::State& state) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:268:BENCHMARK(BM_Counters_Threads)->ThreadRange(1, 8);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:269:ADD_CASES(TC_ConsoleOut, {{"^BM_Counters_Threads/threads:%int %console_report "
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:272:{{"\"name\": \"BM_Counters_Threads/threads:%int\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:275:{"\"run_name\": \"BM_Counters_Threads/threads:%int\",$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:279:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:289:{{"^\"BM_Counters_Threads/threads:%int\",%csv_report,%float,%float$"}});
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:292:void CheckThreads(Results const& e) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:293:CHECK_COUNTER_VALUE(e, int, "foo", EQ, e.NumThreads());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:294:CHECK_COUNTER_VALUE(e, int, "bar", EQ, 2 * e.NumThreads());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:296:CHECK_BENCHMARK_RESULTS("BM_Counters_Threads/threads:%int", &CheckThreads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:300:// ---------------------- ThreadAvg Counters Output ------------------------ //
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:304:void BM_Counters_AvgThreads(benchmark::State& state) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:308:state.counters["foo"] = bm::Counter{1, bm::Counter::kAvgThreads};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:309:state.counters["bar"] = bm::Counter{2, bm::Counter::kAvgThreads};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:311:BENCHMARK(BM_Counters_AvgThreads)->ThreadRange(1, 8);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:312:ADD_CASES(TC_ConsoleOut, {{"^BM_Counters_AvgThreads/threads:%int "
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:315:{{"\"name\": \"BM_Counters_AvgThreads/threads:%int\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:318:{"\"run_name\": \"BM_Counters_AvgThreads/threads:%int\",$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:322:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:332:{{"^\"BM_Counters_AvgThreads/threads:%int\",%csv_report,%float,%float$"}});
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:335:void CheckAvgThreads(Results const& e) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:339:CHECK_BENCHMARK_RESULTS("BM_Counters_AvgThreads/threads:%int",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:340:&CheckAvgThreads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:344:// ---------------------- ThreadAvg Counters Output ------------------------ //
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:348:void BM_Counters_AvgThreadsRate(benchmark::State& state) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:356:state.counters["foo"] = bm::Counter{1, bm::Counter::kAvgThreadsRate};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:357:state.counters["bar"] = bm::Counter{2, bm::Counter::kAvgThreadsRate};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:359:BENCHMARK(BM_Counters_AvgThreadsRate)->ThreadRange(1, 8);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:360:ADD_CASES(TC_ConsoleOut, {{"^BM_Counters_AvgThreadsRate/threads:%int "
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:363:{{"\"name\": \"BM_Counters_AvgThreadsRate/threads:%int\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:366:{"\"run_name\": \"BM_Counters_AvgThreadsRate/threads:%int\",$",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:371:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:379:ADD_CASES(TC_CSVOut, {{"^\"BM_Counters_AvgThreadsRate/"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:380:"threads:%int\",%csv_report,%float,%float$"}});
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:383:void CheckAvgThreadsRate(Results const& e) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:385:double t = e.DurationCPUTime() / e.NumThreads();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:389:CHECK_BENCHMARK_RESULTS("BM_Counters_AvgThreadsRate/threads:%int",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:390:&CheckAvgThreadsRate);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:416:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:468:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:514:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_test.cc:563:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_thousands_test.cc:61:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_thousands_test.cc:80:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_thousands_test.cc:98:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_thousands_test.cc:118:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_thousands_test.cc:138:{"\"threads\": 1,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:11:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:19:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:32:BENCHMARK(BM_Counters_Simple)->ThreadRange(1, 8);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:33:ADD_CASES(TC_ConsoleOut, {{"^BM_Counters_Simple/threads:%int %console_report "
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:36:{{"\"name\": \"BM_Counters_Simple/threads:%int\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:39:{"\"run_name\": \"BM_Counters_Simple/threads:%int\",$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:43:{"\"threads\": %int,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:53:{{"^\"BM_Counters_Simple/threads:%int\",%csv_report,%float,%float$"}});
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:58:CHECK_COUNTER_VALUE(e, int, "foo", EQ, 1 * e.NumThreads());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:62:CHECK_BENCHMARK_RESULTS("BM_Counters_Simple/threads:%int", &CheckSimple);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:81:BENCHMARK(BM_Counters_WithBytesAndItemsPSec)->ThreadRange(1, 8);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:83:{{"^BM_Counters_WithBytesAndItemsPSec/threads:%int %console_report "
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:88:{{"\"name\": \"BM_Counters_WithBytesAndItemsPSec/threads:%int\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:91:{"\"run_name\": \"BM_Counters_WithBytesAndItemsPSec/threads:%int\",$",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:96:{"\"threads\": %int,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:105:ADD_CASES(TC_CSVOut, {{"^\"BM_Counters_WithBytesAndItemsPSec/threads:%int\","
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:111:double t = e.DurationCPUTime() / e.NumThreads();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:112:CHECK_COUNTER_VALUE(e, int, "foo", EQ, 1 * e.NumThreads());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:115:(364. * e.NumThreads()) / t, 0.001);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:117:(150. * e.NumThreads()) / t, 0.001);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:119:CHECK_BENCHMARK_RESULTS("BM_Counters_WithBytesAndItemsPSec/threads:%int",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:138:BENCHMARK(BM_Counters_Rate)->ThreadRange(1, 8);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:139:ADD_CASES(TC_ConsoleOut, {{"^BM_Counters_Rate/threads:%int %console_report "
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:142:{{"\"name\": \"BM_Counters_Rate/threads:%int\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:145:{"\"run_name\": \"BM_Counters_Rate/threads:%int\",$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:149:{"\"threads\": %int,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:158:{{"^\"BM_Counters_Rate/threads:%int\",%csv_report,%float,%float$"}});
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:163:double t = e.DurationCPUTime() / e.NumThreads();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:165:CHECK_FLOAT_COUNTER_VALUE(e, "foo", EQ, (1. * e.NumThreads()) / t, 0.001);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:166:CHECK_FLOAT_COUNTER_VALUE(e, "bar", EQ, (2. * e.NumThreads()) / t, 0.001);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:168:CHECK_BENCHMARK_RESULTS("BM_Counters_Rate/threads:%int", &CheckRate);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:187:BENCHMARK(BM_Invert)->ThreadRange(1, 8);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:190:{{"^BM_Invert/threads:%int %console_report bar=%hrfloatu foo=%hrfloatk$"}});
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:191:ADD_CASES(TC_JSONOut, {{"\"name\": \"BM_Invert/threads:%int\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:194:{"\"run_name\": \"BM_Invert/threads:%int\",$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:198:{"\"threads\": %int,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:207:{{"^\"BM_Invert/threads:%int\",%csv_report,%float,%float$"}});
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:211:CHECK_FLOAT_COUNTER_VALUE(e, "foo", EQ, 1. / (0.0001 * e.NumThreads()),
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:213:CHECK_FLOAT_COUNTER_VALUE(e, "bar", EQ, 1. / (10000 * e.NumThreads()),
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:216:CHECK_BENCHMARK_RESULTS("BM_Invert/threads:%int", &CheckInvert);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:237:BENCHMARK(BM_Counters_InvertedRate)->ThreadRange(1, 8);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:239:{{"^BM_Counters_InvertedRate/threads:%int %console_report "
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:242:{{"\"name\": \"BM_Counters_InvertedRate/threads:%int\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:245:{"\"run_name\": \"BM_Counters_InvertedRate/threads:%int\",$",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:250:{"\"threads\": %int,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:259:"threads:%int\",%csv_report,%float,%float$"}});
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:264:double t = e.DurationCPUTime() / e.NumThreads();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:266:CHECK_FLOAT_COUNTER_VALUE(e, "foo", EQ, t / (e.NumThreads()), 0.001);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:267:CHECK_FLOAT_COUNTER_VALUE(e, "bar", EQ, t / (8192.0 * e.NumThreads()), 0.001);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:269:CHECK_BENCHMARK_RESULTS("BM_Counters_InvertedRate/threads:%int",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:274:// ------------------------- Thread Counters Output ------------------------ //
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:278:void BM_Counters_Threads(benchmark::State& state) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:284:BENCHMARK(BM_Counters_Threads)->ThreadRange(1, 8);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:285:ADD_CASES(TC_ConsoleOut, {{"^BM_Counters_Threads/threads:%int %console_report "
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:288:{{"\"name\": \"BM_Counters_Threads/threads:%int\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:291:{"\"run_name\": \"BM_Counters_Threads/threads:%int\",$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:295:{"\"threads\": %int,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:305:{{"^\"BM_Counters_Threads/threads:%int\",%csv_report,%float,%float$"}});
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:308:void CheckThreads(Results const& e) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:309:CHECK_COUNTER_VALUE(e, int, "foo", EQ, e.NumThreads());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:310:CHECK_COUNTER_VALUE(e, int, "bar", EQ, 2 * e.NumThreads());
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:312:CHECK_BENCHMARK_RESULTS("BM_Counters_Threads/threads:%int", &CheckThreads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:316:// ---------------------- ThreadAvg Counters Output ------------------------ //
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:320:void BM_Counters_AvgThreads(benchmark::State& state) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:324:state.counters["foo"] = bm::Counter{1, bm::Counter::kAvgThreads};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:325:state.counters["bar"] = bm::Counter{2, bm::Counter::kAvgThreads};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:327:BENCHMARK(BM_Counters_AvgThreads)->ThreadRange(1, 8);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:328:ADD_CASES(TC_ConsoleOut, {{"^BM_Counters_AvgThreads/threads:%int "
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:331:{{"\"name\": \"BM_Counters_AvgThreads/threads:%int\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:334:{"\"run_name\": \"BM_Counters_AvgThreads/threads:%int\",$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:338:{"\"threads\": %int,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:348:{{"^\"BM_Counters_AvgThreads/threads:%int\",%csv_report,%float,%float$"}});
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:351:void CheckAvgThreads(Results const& e) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:355:CHECK_BENCHMARK_RESULTS("BM_Counters_AvgThreads/threads:%int",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:356:&CheckAvgThreads);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:360:// ---------------------- ThreadAvg Counters Output ------------------------ //
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:364:void BM_Counters_AvgThreadsRate(benchmark::State& state) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:372:state.counters["foo"] = bm::Counter{1, bm::Counter::kAvgThreadsRate};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:373:state.counters["bar"] = bm::Counter{2, bm::Counter::kAvgThreadsRate};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:375:BENCHMARK(BM_Counters_AvgThreadsRate)->ThreadRange(1, 8);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:376:ADD_CASES(TC_ConsoleOut, {{"^BM_Counters_AvgThreadsRate/threads:%int "
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:379:{{"\"name\": \"BM_Counters_AvgThreadsRate/threads:%int\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:382:{"\"run_name\": \"BM_Counters_AvgThreadsRate/threads:%int\",$",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:387:{"\"threads\": %int,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:395:ADD_CASES(TC_CSVOut, {{"^\"BM_Counters_AvgThreadsRate/"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:396:"threads:%int\",%csv_report,%float,%float$"}});
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:399:void CheckAvgThreadsRate(Results const& e) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:401:double t = e.DurationCPUTime() / e.NumThreads();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:405:CHECK_BENCHMARK_RESULTS("BM_Counters_AvgThreadsRate/threads:%int",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:406:&CheckAvgThreadsRate);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:421:BENCHMARK(BM_Counters_IterationInvariant)->ThreadRange(1, 8);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:423:{{"^BM_Counters_IterationInvariant/threads:%int %console_report "
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:426:{{"\"name\": \"BM_Counters_IterationInvariant/threads:%int\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:429:{"\"run_name\": \"BM_Counters_IterationInvariant/threads:%int\",$",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:434:{"\"threads\": %int,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:443:"threads:%int\",%csv_report,%float,%float$"}});
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:449:CHECK_FLOAT_COUNTER_VALUE(e, "foo", EQ, its * e.NumThreads(), 0.001);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:450:CHECK_FLOAT_COUNTER_VALUE(e, "bar", EQ, 2. * its * e.NumThreads(), 0.001);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:452:CHECK_BENCHMARK_RESULTS("BM_Counters_IterationInvariant/threads:%int",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:474:BENCHMARK(BM_Counters_kIsIterationInvariantRate)->ThreadRange(1, 8);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:476:{{"^BM_Counters_kIsIterationInvariantRate/threads:%int "
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:480:{{"\"name\": \"BM_Counters_kIsIterationInvariantRate/threads:%int\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:483:{"\"run_name\": \"BM_Counters_kIsIterationInvariantRate/threads:%int\",$",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:488:{"\"threads\": %int,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:498:{{"^\"BM_Counters_kIsIterationInvariantRate/threads:%int\",%csv_report,"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:505:double t = e.DurationCPUTime() / e.NumThreads();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:507:CHECK_FLOAT_COUNTER_VALUE(e, "foo", EQ, its * 1. * e.NumThreads() / t, 0.001);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:508:CHECK_FLOAT_COUNTER_VALUE(e, "bar", EQ, its * 2. * e.NumThreads() / t, 0.001);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:510:CHECK_BENCHMARK_RESULTS("BM_Counters_kIsIterationInvariantRate/threads:%int",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:526:BENCHMARK(BM_Counters_AvgIterations)->ThreadRange(1, 8);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:528:{{"^BM_Counters_AvgIterations/threads:%int %console_report "
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:531:{{"\"name\": \"BM_Counters_AvgIterations/threads:%int\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:534:{"\"run_name\": \"BM_Counters_AvgIterations/threads:%int\",$",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:539:{"\"threads\": %int,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:548:"threads:%int\",%csv_report,%float,%float$"}});
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:554:CHECK_FLOAT_COUNTER_VALUE(e, "foo", EQ, 1. * e.NumThreads() / its, 0.001);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:555:CHECK_FLOAT_COUNTER_VALUE(e, "bar", EQ, 2. * e.NumThreads() / its, 0.001);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:557:CHECK_BENCHMARK_RESULTS("BM_Counters_AvgIterations/threads:%int",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:578:BENCHMARK(BM_Counters_kAvgIterationsRate)->ThreadRange(1, 8);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:579:ADD_CASES(TC_ConsoleOut, {{"^BM_Counters_kAvgIterationsRate/threads:%int "
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:582:{{"\"name\": \"BM_Counters_kAvgIterationsRate/threads:%int\",$"},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:585:{"\"run_name\": \"BM_Counters_kAvgIterationsRate/threads:%int\",$",
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:590:{"\"threads\": %int,$", MR_Next},
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:599:{{"^\"BM_Counters_kAvgIterationsRate/threads:%int\",%csv_report,"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:606:double t = e.DurationCPUTime() / e.NumThreads();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:608:CHECK_FLOAT_COUNTER_VALUE(e, "foo", EQ, 1. * e.NumThreads() / its / t, 0.001);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:609:CHECK_FLOAT_COUNTER_VALUE(e, "bar", EQ, 2. * e.NumThreads() / its / t, 0.001);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\benchmark\test\user_counters_threads_test.cc:611:CHECK_BENCHMARK_RESULTS("BM_Counters_kAvgIterationsRate/threads:%int",

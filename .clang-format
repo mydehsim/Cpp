@@ -1,0 +1,134 @@
+# .clang-format - Windows-uyumlu, C++17 standart stil
+# ═══════════════════════════════════════════════════════════════════════════════
+# Konum: Workspace root (tüm repolar için geçerli)
+# Kullanım: clang-format -i dosya.cpp
+# ═══════════════════════════════════════════════════════════════════════════════
+---
+Language: Cpp
+BasedOnStyle: Google
+
+# C++17 özellikleri
+Standard: c++17
+
+# Satır genişliği
+ColumnLimit: 100
+
+# Girinti
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+IndentCaseLabels: true
+IndentPPDirectives: BeforeHash
+NamespaceIndentation: None
+IndentWrappedFunctionNames: false
+
+# Parantez stili
+BreakBeforeBraces: Attach
+AllowShortBlocksOnASingleLine: Empty
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortLambdasOnASingleLine: All
+
+# Pointer ve referans hizalama
+PointerAlignment: Left
+ReferenceAlignment: Left
+DerivePointerAlignment: false
+
+# Include sıralaması
+IncludeBlocks: Regroup
+SortIncludes: CaseSensitive
+IncludeCategories:
+  # Projenin kendi header'ları (çift tırnak)
+  - Regex:           '^".*"'
+    Priority:        1
+  # C uyumluluk header'ları
+  - Regex:           '^<c(assert|complex|ctype|errno|fenv|float|inttypes|limits|locale|math|setjmp|signal|stdarg|stddef|stdint|stdio|stdlib|string|time|uchar|wchar|wctype)>'
+    Priority:        4
+  # C++ STL
+  - Regex:           '^<(algorithm|any|array|atomic|barrier|bit|bitset|charconv|chrono|codecvt|compare|complex|concepts|condition_variable|coroutine|deque|exception|execution|filesystem|format|forward_list|fstream|functional|future|initializer_list|iomanip|ios|iosfwd|iostream|istream|iterator|latch|limits|list|locale|map|memory|memory_resource|mutex|new|numbers|numeric|optional|ostream|queue|random|ranges|ratio|regex|scoped_allocator|semaphore|set|shared_mutex|source_location|span|sstream|stack|stdexcept|stop_token|streambuf|string|string_view|strstream|syncstream|system_error|thread|tuple|type_traits|typeindex|typeinfo|unordered_map|unordered_set|utility|valarray|variant|vector|version)>'
+    Priority:        2
+  # Platform/sistem header'ları
+  - Regex:           '^<(Windows|windows|WinSock2|winnt|ntdef).*>'
+    Priority:        5
+  # Diğer
+  - Regex:           '^<.*>'
+    Priority:        3
+
+# Boşluklar
+SpaceAfterCStyleCast: false
+SpaceAfterLogicalNot: false
+SpaceAfterTemplateKeyword: true
+SpaceBeforeAssignmentOperators: true
+SpaceBeforeCpp11BracedList: false
+SpaceBeforeCtorInitializerColon: true
+SpaceBeforeInheritanceColon: true
+SpaceBeforeParens: ControlStatements
+SpaceBeforeRangeBasedForLoopColon: true
+SpaceInEmptyBlock: false
+SpaceInEmptyParentheses: false
+SpacesBeforeTrailingComments: 2
+SpacesInAngles: Never
+SpacesInCStyleCastParentheses: false
+SpacesInConditionalStatement: false
+SpacesInContainerLiterals: false
+SpacesInParentheses: false
+SpacesInSquareBrackets: false
+
+# Hizalama
+AlignAfterOpenBracket: Align
+AlignConsecutiveAssignments: false
+AlignConsecutiveBitFields: false
+AlignConsecutiveDeclarations: false
+AlignConsecutiveMacros: false
+AlignEscapedNewlines: Left
+AlignOperands: Align
+AlignTrailingComments: true
+
+# Paketleme
+BinPackArguments: false
+BinPackParameters: false
+AllowAllArgumentsOnNextLine: true
+AllowAllParametersOfDeclarationOnNextLine: true
+
+# Template ve türler
+AlwaysBreakTemplateDeclarations: Yes
+Cpp11BracedListStyle: true
+
+# Fonksiyon tanımları
+AlwaysBreakAfterReturnType: None
+AllowAllConstructorInitializersOnNextLine: true
+BreakConstructorInitializers: BeforeColon
+ConstructorInitializerIndentWidth: 4
+
+# Lambda
+LambdaBodyIndentation: Signature
+
+# Access modifiers
+AccessModifierOffset: -4
+
+# Satır sonları
+KeepEmptyLinesAtTheStartOfBlocks: false
+MaxEmptyLinesToKeep: 1
+
+# Yorumlar
+ReflowComments: true
+
+# Macro'lar
+MacroBlockBegin: ''
+MacroBlockEnd: ''
+
+# Pragma'lar
+SortUsingDeclarations: true
+
+# Penalty (ne kadar çirkin görünürse o kadar yüksek puan)
+PenaltyBreakAssignment: 2
+PenaltyBreakBeforeFirstCallParameter: 1
+PenaltyBreakComment: 300
+PenaltyBreakFirstLessLess: 120
+PenaltyBreakString: 1000
+PenaltyBreakTemplateDeclaration: 10
+PenaltyExcessCharacter: 1000000
+PenaltyReturnTypeOnItsOwnLine: 200
+PenaltyIndentedWhitespace: 0
+...

@@ -1,0 +1,13 @@
+{
+  "name": "sqlitemap",
+  "version-string": "1.2.0",
+  "dependencies": [
+    "bw-tempdir",
+    "catch2",
+    "cereal",
+    "nlohmann-json",
+    "sqlite3",
+    "utfcpp",
+    "zlib"
+  ]
+}

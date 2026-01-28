@@ -1,0 +1,477 @@
+﻿C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\CMakeLists.txt:5:set(CMAKE_CXX_STANDARD 17)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\CMakeLists.txt:6:set(CMAKE_CXX_STANDARD_REQUIRED ON)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\CMakeLists.txt:35:add_compile_options(-Wall -Wno-unused-function -Wconversion -Wextra -Wpedantic)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\CMakeLists.txt:38:if(ENABLE_ASAN)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\CMakeLists.txt:39:add_compile_options(-fsanitize=address)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\CMakeLists.txt:40:add_link_options(-fsanitize=address)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\CMakeLists.txt:41:message("Address sanitizer is enabled.")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\CMakeLists.txt:44:if(ENABLE_UBSAN)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\CMakeLists.txt:45:add_compile_options(-fsanitize=undefined)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\CMakeLists.txt:46:add_link_options(-fsanitize=undefined)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\CMakeLists.txt:47:message("Undefined Behavior sanitizer is enabled.")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\CMakeLists.txt:50:if(ENABLE_TSAN)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\CMakeLists.txt:53:# cmake -DCMAKE_BUILD_TYPE=Debug -DENABLE_TSAN=1 -DCMAKE_CXX_COMPILER=/usr/bin/clang++ ..
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\CMakeLists.txt:57:# TSAN_OPTIONS="suppressions=../ci/tsan_suppression.supp" ./bin/litecask_test
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\CMakeLists.txt:59:add_compile_options(-fsanitize=thread)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\CMakeLists.txt:60:add_link_options(-fsanitize=thread)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\CMakeLists.txt:61:message("Thread sanitizer is enabled.")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\CMakeLists.txt:71:# Multithreading is used (both client and server applications)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\CMakeLists.txt:72:set(THREADS_PREFER_PTHREAD_FLAG ON)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\CMakeLists.txt:73:find_package(Threads REQUIRED)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:21:- consistency by using ASAN, TSAN, clang-format, clang-tidy, and custom tests based on [`doctest`](https://github.com/doctest/doctest)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:28:- a lock-free RW-lock (aka shared mutex) reducing both false sharing and kernel access
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:44:// Build with: 'c++ --std=c++17 example.cpp -o example' (Linux) or 'cl.exe /std:c++17 /EHsc example.cpp' (Windows)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:81:#### Monothread performance
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:83:![litecasks-logo](https://github.com/dfeneyrou/litecask/blob/main/doc/images/litecask_benchmark_throughput_monothread.png)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:90:#### Multithread performance
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:91:![litecasks-logo](https://github.com/dfeneyrou/litecask/blob/main/doc/images/litecask_benchmark_throughput_multithread.png)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:95:The read access scales well with the thread quantity thanks to the concurrent hashtable and shared lock implementations.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:96:The full write does not scale with multi-threading due to the one-writer constraint (log-structured design).
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:117:Conditions: *monothread, key size 8 bytes, value size 8 bytes, write buffer size 100KB*
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:132:Conditions:  *monothread, key size 8 bytes, value size 256 bytes, 1 million entries, zipf-1.0 access pattern*
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:141:Note: the cache effect is even bigger effect with multithreaded access.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:750:std::atomic<uint64_t> openCallQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:751:std::atomic<uint64_t> openCallFailedQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:752:std::atomic<uint64_t> closeCallQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:753:std::atomic<uint64_t> closeCallFailedQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:754:std::atomic<uint64_t> putCallQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:755:std::atomic<uint64_t> putCallFailedQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:756:std::atomic<uint64_t> removeCallQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:757:std::atomic<uint64_t> removeCallNotFoundQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:758:std::atomic<uint64_t> removeCallFailedQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:759:std::atomic<uint64_t> getCallQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:760:std::atomic<uint64_t> getCallNotFoundQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:761:std::atomic<uint64_t> getCallCorruptedQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:762:std::atomic<uint64_t> getCallFailedQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:763:std::atomic<uint64_t> getWriteBufferHitQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:764:std::atomic<uint64_t> getCacheHitQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:765:std::atomic<uint64_t> queryCallQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:766:std::atomic<uint64_t> queryCallFailedQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:768:std::atomic<uint64_t> dataFileCreationQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:769:std::atomic<uint64_t> dataFileMaxQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:770:std::atomic<uint64_t> activeDataFileSwitchQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:772:std::atomic<uint64_t> indexArrayCleaningQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:773:std::atomic<uint64_t> indexArrayCleanedEntries;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:775:std::atomic<uint64_t> mergeCycleQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:776:std::atomic<uint64_t> mergeCycleWithMergeQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:777:std::atomic<uint64_t> mergeGainedDataFileQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:778:std::atomic<uint64_t> mergeGainedBytes;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:779:std::atomic<uint64_t> hintFileCreatedQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:797:std::atomic<uint64_t> insertCallQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:798:std::atomic<uint64_t> getCallQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:799:std::atomic<uint64_t> removeCallQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:800:std::atomic<uint32_t> currentInCacheValueQty; // Not a monotonic counter
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:801:std::atomic<uint64_t> hitQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:802:std::atomic<uint64_t> missQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\README.md:803:std::atomic<uint64_t> evictedQty;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\.github\workflows\build.yml:16:sudo apt install -y clang-format clang-tidy python3-autopep8 cmake-format
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\.github\workflows\build.yml:61:sanitizers:
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\.github\workflows\build.yml:62:name: Sanitizers
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\.github\workflows\build.yml:71:- name: Address sanitizer
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\.github\workflows\build.yml:73:mkdir build-asan
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\.github\workflows\build.yml:74:cd build-asan
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\.github\workflows\build.yml:75:cmake -DCMAKE_BUILD_TYPE=Debug -DENABLE_ASAN=1 ..
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\.github\workflows\build.yml:78:- name: Thread sanitizer
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\.github\workflows\build.yml:80:mkdir build-tsan
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\.github\workflows\build.yml:81:cd build-tsan
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\.github\workflows\build.yml:82:cmake -DCMAKE_BUILD_TYPE=Debug -DENABLE_TSAN=1 ..
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\.github\workflows\build.yml:84:TSAN_OPTIONS="suppressions=../ci/tsan_suppression.supp" ./bin/litecask_test sanity -tc="*multithread*"
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\apps\tool\CMakeLists.txt:5:target_link_libraries(litecask_tool PRIVATE libexternal litecask Threads::Threads)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\apps\tool\main.cpp:33:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\apps\tool\main.cpp:154:std::this_thread::sleep_for(std::chrono::milliseconds(100));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:199:DOCTEST_MSVC_SUPPRESS_WARNING(4640) /* construction of local static object not thread-safe */  \
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:228:#define DOCTEST_MAKE_STD_HEADERS_CLEAN_FROM_WARNINGS_ON_WALL_BEGIN                                 \
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:249:#define DOCTEST_MAKE_STD_HEADERS_CLEAN_FROM_WARNINGS_ON_WALL_END DOCTEST_MSVC_SUPPRESS_WARNING_POP
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:307:#define DOCTEST_CONFIG_NO_MULTITHREADING
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:395:#ifndef DOCTEST_NO_SANITIZE_INTEGER
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:397:#define DOCTEST_NO_SANITIZE_INTEGER __attribute__((no_sanitize("integer")))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:399:#define DOCTEST_NO_SANITIZE_INTEGER
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:401:#endif // DOCTEST_NO_SANITIZE_INTEGER
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:512:DOCTEST_MAKE_STD_HEADERS_CLEAN_FROM_WARNINGS_ON_WALL_BEGIN
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:516:DOCTEST_MAKE_STD_HEADERS_CLEAN_FROM_WARNINGS_ON_WALL_END
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:1246:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:1279:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:1310:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:1322:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:1453:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:1465:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:1526:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:1533:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:1667:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:1672:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:2342:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:2348:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:2369:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:2373:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:2446:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:2453:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:2525:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:2561:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:2888:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:2917:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:2920:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:2931:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3146:DOCTEST_MAKE_STD_HEADERS_CLEAN_FROM_WARNINGS_ON_WALL_BEGIN
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3170:#ifndef DOCTEST_CONFIG_NO_MULTITHREADING
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3171:#include <atomic>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3172:#include <mutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3173:#define DOCTEST_DECLARE_MUTEX(name) std::mutex name;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3174:#define DOCTEST_DECLARE_STATIC_MUTEX(name) static DOCTEST_DECLARE_MUTEX(name)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3175:#define DOCTEST_LOCK_MUTEX(name) std::lock_guard<std::mutex> DOCTEST_ANONYMOUS(DOCTEST_ANON_LOCK_)(name);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3176:#else // DOCTEST_CONFIG_NO_MULTITHREADING
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3177:#define DOCTEST_DECLARE_MUTEX(name)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3178:#define DOCTEST_DECLARE_STATIC_MUTEX(name)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3179:#define DOCTEST_LOCK_MUTEX(name)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3180:#endif // DOCTEST_CONFIG_NO_MULTITHREADING
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3231:DOCTEST_MAKE_STD_HEADERS_CLEAN_FROM_WARNINGS_ON_WALL_END
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3246:#ifndef DOCTEST_THREAD_LOCAL
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3247:#if defined(DOCTEST_CONFIG_NO_MULTITHREADING) || DOCTEST_MSVC && (DOCTEST_MSVC < DOCTEST_COMPILER(19, 0, 0))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3248:#define DOCTEST_THREAD_LOCAL
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3250:#define DOCTEST_THREAD_LOCAL thread_local
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3252:#endif // DOCTEST_THREAD_LOCAL
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3254:#ifndef DOCTEST_MULTI_LANE_ATOMICS_THREAD_LANES
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3255:#define DOCTEST_MULTI_LANE_ATOMICS_THREAD_LANES 32
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3258:#ifndef DOCTEST_MULTI_LANE_ATOMICS_CACHE_LINE_SIZE
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3259:#define DOCTEST_MULTI_LANE_ATOMICS_CACHE_LINE_SIZE 64
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3269:#define DOCTEST_CONFIG_NO_MULTI_LANE_ATOMICS
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3335:DOCTEST_THREAD_LOCAL class
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3416:#ifdef DOCTEST_CONFIG_NO_MULTITHREADING
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3418:using Atomic = T;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3419:#else // DOCTEST_CONFIG_NO_MULTITHREADING
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3421:using Atomic = std::atomic<T>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3422:#endif // DOCTEST_CONFIG_NO_MULTITHREADING
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3424:#if defined(DOCTEST_CONFIG_NO_MULTI_LANE_ATOMICS) || defined(DOCTEST_CONFIG_NO_MULTITHREADING)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3426:using MultiLaneAtomic = Atomic<T>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3427:#else // DOCTEST_CONFIG_NO_MULTI_LANE_ATOMICS
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3428:// Provides a multilane implementation of an atomic variable that supports add, sub, load,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3429:// store. Instead of using a single atomic variable, this splits up into multiple ones,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3433:// * Multiple atomics are used, so chance of congestion from the same atomic is reduced.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3434:// * Each atomic sits on a separate cache line, so false sharing is reduced.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3437:// is slower because all atomics have to be accessed.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3439:class MultiLaneAtomic
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3441:struct CacheLineAlignedAtomic
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3443:Atomic<T> atomic{};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3444:char padding[DOCTEST_MULTI_LANE_ATOMICS_CACHE_LINE_SIZE - sizeof(Atomic<T>)];
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3446:CacheLineAlignedAtomic m_atomics[DOCTEST_MULTI_LANE_ATOMICS_THREAD_LANES];
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3448:static_assert(sizeof(CacheLineAlignedAtomic) == DOCTEST_MULTI_LANE_ATOMICS_CACHE_LINE_SIZE,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3449:"guarantee one atomic takes exactly one cache line");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3457:return myAtomic().fetch_add(arg, order);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3461:return myAtomic().fetch_sub(arg, order);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3468:for(auto const& c : m_atomics) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3469:result += c.atomic.load(order);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3481:for(auto& c : m_atomics) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3482:c.atomic.store(desired, order);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3488:// Each thread has a different atomic that it operates on. If more than NumLanes threads
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3489:// use this, some will use the same atomic. So performance will degrade a bit, but still
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3493:// is minimal to no overhead in determining the correct atomic for the current thread.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3496:// 2. Each successive thread will use modulo operation of that counter so it gets an atomic
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3498:// 3. This tlsLaneIdx is stored in the thread local data, so it is directly available with
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3500:Atomic<T>& myAtomic() DOCTEST_NOEXCEPT {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3501:static Atomic<size_t> laneCounter;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3502:DOCTEST_THREAD_LOCAL size_t tlsLaneIdx =
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3503:laneCounter++ % DOCTEST_MULTI_LANE_ATOMICS_THREAD_LANES;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3505:return m_atomics[tlsLaneIdx].atomic;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3508:#endif // DOCTEST_CONFIG_NO_MULTI_LANE_ATOMICS
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3513:MultiLaneAtomic<int> numAssertsCurrentTest_atomic;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3514:MultiLaneAtomic<int> numAssertsFailedCurrentTest_atomic;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3532:Atomic<bool> shouldLogCurrentException;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3548:// update the non-atomic counters
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3549:numAsserts += numAssertsCurrentTest_atomic;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3550:numAssertsFailed += numAssertsFailedCurrentTest_atomic;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3551:numAssertsCurrentTest       = numAssertsCurrentTest_atomic;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3552:numAssertsFailedCurrentTest = numAssertsFailedCurrentTest_atomic;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3593:DOCTEST_THREAD_LOCAL bool g_no_colors;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3830:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:3869:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:4092:(g_cs->numAssertsFailed + g_cs->numAssertsFailedCurrentTest_atomic) >=
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:4160:DOCTEST_NO_SANITIZE_INTEGER
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:4166:DOCTEST_NO_SANITIZE_INTEGER
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:4402:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:4419:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:4446:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:4463:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:4480:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:4494:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:4578:DOCTEST_THREAD_LOCAL std::vector<IContextScope*> g_infoContexts; // for logging with INFO()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:4652:// Multiple threads may enter this filter/handler at once. We want the error message to be printed on the
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:4653:// console just once no matter how many threads have crashed.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:4654:DOCTEST_DECLARE_STATIC_MUTEX(mutex)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:4657:DOCTEST_LOCK_MUTEX(mutex)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:4688:SetThreadStackGuarantee(&guaranteeSize);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:4690:// On Windows uncaught exceptions from another thread, exceptions from
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:4694:// - std::terminate is called FROM THE TEST RUNNER THREAD
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:4695:// - an exception is thrown from a destructor FROM THE TEST RUNNER THREAD
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:4705:// - std::terminate is called FROM A DIFFERENT THREAD
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:4706:// - an exception is thrown from a destructor FROM A DIFFERENT THREAD
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:4707:// - an uncaught exception is thrown FROM A DIFFERENT THREAD
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:4740:SetThreadStackGuarantee(&guaranteeSize);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:4874:g_cs->numAssertsCurrentTest_atomic++;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:4879:g_cs->numAssertsFailedCurrentTest_atomic++;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:5029:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:5413:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:5418:DOCTEST_DECLARE_MUTEX(mutex)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:5580:DOCTEST_LOCK_MUTEX(mutex)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:5601:DOCTEST_LOCK_MUTEX(mutex)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:5627:DOCTEST_LOCK_MUTEX(mutex)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:5712:DOCTEST_DECLARE_MUTEX(mutex)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:5884:DOCTEST_LOCK_MUTEX(mutex)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:5898:DOCTEST_LOCK_MUTEX(mutex)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:5913:DOCTEST_LOCK_MUTEX(mutex)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:5964:DOCTEST_DECLARE_MUTEX(mutex)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:6079:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:6187:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:6341:DOCTEST_LOCK_MUTEX(mutex)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:6380:DOCTEST_LOCK_MUTEX(mutex)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:6396:DOCTEST_LOCK_MUTEX(mutex)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:6416:DOCTEST_THREAD_LOCAL static std::ostringstream oss;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:6446:DOCTEST_THREAD_LOCAL std::ostringstream DebugOutputWindowReporter::oss;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:6613:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:6632:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:6660:// clang-format off
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:6692:// clang-format on
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:6976:// reset atomic counters
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:6977:p->numAssertsFailedCurrentTest_atomic = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:6978:p->numAssertsCurrentTest_atomic       = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\external\doctest.h:7022:p->numAssertsFailed + p->numAssertsFailedCurrentTest_atomic >= p->abort_after) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:35:// Build with: 'c++ --std=c++17 example.cpp -o example' (Linux) or 'cl.exe /std:c++17 /EHsc example.cpp' (Windows)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:91:#include <atomic>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:95:#include <condition_variable>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:100:#include <mutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:101:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:113:// Select the standard shared_mutex or the more performant custom one (default). Follow the definition for more information.
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:114:// #define LITECASK_STANDARD_SHARED_MUTEX
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:115:#ifdef LITECASK_STANDARD_SHARED_MUTEX
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:116:#include <shared_mutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:141:// Macro to disable thread sanitizing on a function
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:145:#define LITECASK_ATTRIBUTE_NO_SANITIZE_THREAD __attribute__((no_sanitize_thread))
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:147:#define LITECASK_ATTRIBUTE_NO_SANITIZE_THREAD
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:179:std::atomic<uint64_t> openCallQty           = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:180:std::atomic<uint64_t> openCallFailedQty     = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:181:std::atomic<uint64_t> closeCallQty          = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:182:std::atomic<uint64_t> closeCallFailedQty    = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:183:std::atomic<uint64_t> putCallQty            = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:184:std::atomic<uint64_t> putCallFailedQty      = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:185:std::atomic<uint64_t> removeCallQty         = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:186:std::atomic<uint64_t> removeCallNotFoundQty = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:187:std::atomic<uint64_t> removeCallFailedQty   = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:188:std::atomic<uint64_t> getCallQty            = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:189:std::atomic<uint64_t> getCallNotFoundQty    = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:190:std::atomic<uint64_t> getCallCorruptedQty   = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:191:std::atomic<uint64_t> getCallFailedQty      = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:192:std::atomic<uint64_t> getWriteBufferHitQty  = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:193:std::atomic<uint64_t> getCacheHitQty        = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:194:std::atomic<uint64_t> queryCallQty          = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:195:std::atomic<uint64_t> queryCallFailedQty    = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:197:std::atomic<uint64_t> dataFileCreationQty     = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:198:std::atomic<uint64_t> dataFileMaxQty          = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:199:std::atomic<uint64_t> activeDataFileSwitchQty = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:201:std::atomic<uint64_t> indexArrayCleaningQty    = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:202:std::atomic<uint64_t> indexArrayCleanedEntries = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:204:std::atomic<uint64_t> mergeCycleQty          = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:205:std::atomic<uint64_t> mergeCycleWithMergeQty = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:206:std::atomic<uint64_t> mergeGainedDataFileQty = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:207:std::atomic<uint64_t> mergeGainedBytes       = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:208:std::atomic<uint64_t> hintFileCreatedQty     = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:212:std::atomic<uint64_t> insertCallQty          = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:213:std::atomic<uint64_t> getCallQty             = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:214:std::atomic<uint64_t> removeCallQty          = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:215:std::atomic<uint32_t> currentInCacheValueQty = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:216:std::atomic<uint64_t> hitQty                 = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:217:std::atomic<uint64_t> missQty                = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:218:std::atomic<uint64_t> evictedQty             = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:322:// Thread safety shall be enforced externally
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:625:if (remainingTryQty != MaxTryQty) { std::this_thread::sleep_for(std::chrono::milliseconds(100)); }
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:756:constexpr uint32_t ValueMutexQty          = 1024;  // "Bucketized" cache lock
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:840:std::atomic<uint32_t> bytes       = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:841:std::atomic<uint32_t> entries     = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:842:std::atomic<uint32_t> tombBytes   = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:843:std::atomic<uint32_t> tombEntries = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:844:std::atomic<uint32_t> deadBytes   = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:845:std::atomic<uint32_t> deadEntries = 0;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:967:#ifdef LITECASK_STANDARD_SHARED_MUTEX
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:969:// The standard shared mutex is a risk-less implementation but its performance does not scale well with increasing thread quantity (on Linux
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:985:std::shared_mutex _mx;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:989:// This custom implementation of shared mutex avoids costly false sharing by having a dedicated cache line per thread to mark its lock
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:990:// request ( more memory is used compared to the standard shared mutex). The cost of the per-reader check is moved on the exclusive lock
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:995:// Soft limit on the thread quantity before switching to exclusive lock as a fallback
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:996:static constexpr uint64_t MaxThreads = 32;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1001:static std::atomic<uint32_t> uniqueIdGenerator = 1;  // Global for all RWLock objects
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1018:if (((++counter) & 0x0FFFFF) == 0) { std::this_thread::yield(); }  // Back to OS scheduler if too long spinning
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1034:// Get the index of this thread in this lock
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1035:int threadIndex = accessIndex();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1037:// Check if the thread has no index yet and there are some potential free index
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1038:if (threadIndex < 0 && stateArraySptr.use_count() <= (int)stateArray.size()) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1043:threadIndex = idx;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1049:if (threadIndex >= 0) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1051:stateArray[threadIndex].state.store(Busy, std::memory_order_seq_cst);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1056:stateArray[threadIndex].state.store(Free, std::memory_order_seq_cst);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1060:if (((++counter) & 0x0FFFFF) == 0) { std::this_thread::yield(); }  // Back to OS scheduler if too long spinning
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1063:stateArray[threadIndex].state.store(Busy, std::memory_order_seq_cst);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1066:// Case more threads than array size: fallback to exclusive lock but without waiting for other readers
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1071:if (((++counter) & 0x0FFFFF) == 0) { std::this_thread::yield(); }  // Back to OS scheduler if too long spinning
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1078:int threadIndex = accessIndex();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1079:if (threadIndex >= 0) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1080:stateArray[threadIndex].state.store(Free, std::memory_order_release);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1082:excLockReq.store(false, std::memory_order_release);  // Case more thread than array size: fallback to exclusive lock
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1095:alignas(CpuCacheLine) std::atomic<int> state{Uninit};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1097:using StateArray     = std::array<State, MaxThreads>;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1100:// Thread local structure bridging between the current thread and all lock instances
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1102:LockContext(int index, const StateArraySptr& ptr) : threadIndex(index), stateArraySptr(ptr) {}
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1103:LockContext(LockContext&& src) noexcept : threadIndex(src.threadIndex), stateArraySptr(std::move(src.stateArraySptr)) {}
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1107:threadIndex    = src.threadIndex;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1113:if (stateArraySptr.use_count() > 0) { (*stateArraySptr)[threadIndex].state--; }
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1116:int            threadIndex;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1122:// These per-thread lookups are shared by all RWlock instances
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1123:thread_local static std::vector<LockContext> perLockContext;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1124:thread_local static std::vector<uint32_t>    perLockId;  // Cache-friendly to find the associated context
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1129:if (perLockId[i] == uniqueLockId) { return perLockContext[i].threadIndex; }
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1134:// Setter case: create a new context in this thread local lookup
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1138:// Take the opportunity to clean all deleted lock in this thread (accessible only from this thread...)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1140:if (perLockContext[i].stateArraySptr->at(perLockContext[i].threadIndex).state < Uninit) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1153:std::atomic<bool>    excLockReq;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1154:const StateArraySptr stateArraySptr;          // Shared with thread local contexts
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1155:uint8_t              reserved[CpuCacheLine];  // Prevent false sharing between threads
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1169:// It is not optimized for threading (as tcmalloc or jemalloc) and less efficient than ptmalloc (derived from dlmalloc described here
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1243:_allocGranularity         = sSysInfo.dwAllocationGranularity;  // Preferred to page size, which is very small for our usage
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1513:uint64_t requiredNewAllocatedSize = _arenaAllocatedBytes + size + TlsfBlockOverhead + firstAllocOverhead;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1514:uint64_t granularNewAllocatedSize = ((requiredNewAllocatedSize + _allocGranularity - 1) / _allocGranularity) * _allocGranularity;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1515:uint64_t granularSize             = granularNewAllocatedSize - _arenaAllocatedBytes - TlsfBlockOverhead - firstAllocOverhead;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1516:if (granularNewAllocatedSize > _arenaMaxAllocatableBytes) { return false; }
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1521:VirtualAlloc(_arenaBasePtr + _arenaAllocatedBytes, granularNewAllocatedSize - _arenaAllocatedBytes, MEM_COMMIT, PAGE_READWRITE);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1546:_arenaAllocatedBytes = granularNewAllocatedSize;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1584:return x & (ValueMutexQty - 1);  // Kind of xorshift output
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1588:lockValueLocation(ValueLoc loc, std::array<std::mutex, ValueMutexQty>& valueMutexes)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1590:valueMutexes[getValueLockIndex(loc)].lock();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1594:unlockValueLocation(ValueLoc loc, std::array<std::mutex, ValueMutexQty>& valueMutexes)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1596:valueMutexes[getValueLockIndex(loc)].unlock();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1657:lockValueLocation(locEvict, _valueMutexes);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1675:unlockValueLocation(locEvict, _valueMutexes);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1715:lockValueLocation(loc, _valueMutexes);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1721:unlockValueLocation(loc, _valueMutexes);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1730:unlockValueLocation(loc, _valueMutexes);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1747:lockValueLocation(loc, _valueMutexes);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1752:unlockValueLocation(loc, _valueMutexes);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1765:unlockValueLocation(loc, _valueMutexes);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1802:lockValueLocation(loc, _valueMutexes);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1819:unlockValueLocation(loc, _valueMutexes);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1895:lockValueLocation(loc, _valueMutexes);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1903:unlockValueLocation(loc, _valueMutexes);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1910:lockValueLocation(loc, _valueMutexes);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1918:unlockValueLocation(loc, _valueMutexes);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1931:std::mutex _mxLrus;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1932:std::mutex _mxMalloc;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:1938:std::array<std::mutex, ValueMutexQty> _valueMutexes;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:2213:std::atomic<Table*> _currentTable       = &_table1;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:2216:std::array<std::atomic<uint32_t>, OptCounterQty> _optimisticsCounters = {0};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:2358:LITECASK_ATTRIBUTE_NO_SANITIZE_THREAD
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:2389:LITECASK_ATTRIBUTE_NO_SANITIZE_THREAD
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:2419:LITECASK_ATTRIBUTE_NO_SANITIZE_THREAD
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:2470:LITECASK_ATTRIBUTE_NO_SANITIZE_THREAD
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:2730:std::atomic<uint64_t> _signalBitmap       = 0;                       // Table 0 and not resizing
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:2735:alignas(CpuCacheLine) std::array<std::atomic<uint32_t>, OptCounterQty> _optimisticsCounters = {0};
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:3016:s = sanitizeAndCollectDataFiles(dbDirectoryPath, _maxDataFileIndex, baseDataFilenames);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:3127:_mergeThread   = std::thread(&Datastore::mergeThreadEntry, this);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:3128:_upkeepThread  = std::thread(&Datastore::upkeepThreadEntry, this);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:3146:// Stop the maintenance threads
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:3148:std::unique_lock<std::mutex> lk(_mergeMutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:3153:std::unique_lock<std::mutex> lk(_upkeepMutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:3157:_mergeThread.join();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:3158:_upkeepThread.join();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:3689:std::unique_lock<std::mutex> lk(_mergeMutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:3936:// occurs after this (atomic) renaming, then the data will be taken into account and the old
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4249:std::unique_lock<std::mutex> lk(_upkeepMutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4259:std::unique_lock<std::mutex> lk(_upkeepMutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4270:void upkeepThreadEntry()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4278:std::unique_lock<std::mutex> lk(_upkeepMutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4309:log(LogLevel::Debug, "Resizing KeyDir in upkeep thread under work");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4315:// Give air to writer threads
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4316:std::this_thread::yield();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4318:log(LogLevel::Debug, "Resizing KeyDir in upkeep thread finished");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4358:void mergeThreadEntry()
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4361:log(LogLevel::Debug, "Merge thread started");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4367:std::unique_lock<std::mutex> lk(_mergeMutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4413:log(LogLevel::Debug, "Merge thread started");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4423:log(LogLevel::Debug, "Merge thread stopped");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4427:// Robustness comes from the atomic nature of some file operations (creation and renaming)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4428:Status sanitizeAndCollectDataFiles(const fs::path& dbDirectory, uint64_t& maxDataFileIndex, lcVector<lcString>& baseDataFilenames)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4838:// Thread-safe forwarding to the handler
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4839:std::lock_guard<std::mutex> lk(_logMx);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4852:// Thread-safe forwarding to the handler
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4854:std::lock_guard<std::mutex> lk(_logMx);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4891:uint64_t                    _dataFileMaxBytes        = 100'000'000;  // Copied from the config for efficiency in multithread environment
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4897:alignas(detail::CpuCacheLine) mutable std::mutex _mxActiveFile;       // lock for using active file (write entry)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4898:alignas(detail::CpuCacheLine) mutable std::mutex _mxKeyDir;           // lock for writing the hashmap
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4899:alignas(detail::CpuCacheLine) mutable std::mutex _mxConfig;           // lock for reading or writing the config
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4901:// Control of merge operations thread. May be long operations
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4902:std::thread             _mergeThread;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4903:std::mutex              _mergeMutex;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4904:std::condition_variable _mergeCv;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4905:std::atomic<bool>       _mergeWork               = false;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4906:std::atomic<bool>       _mergeExit               = false;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4909:// Control of upkeep operations thread (KeyDir resizing, cache queues, ...). Fine granularity
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4910:std::thread             _upkeepThread;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4911:std::mutex              _upkeepMutex;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4912:std::condition_variable _upkeepCv;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4913:std::atomic<bool>       _upkeepWork                        = false;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4914:std::atomic<bool>       _upkeepExit                        = false;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\litecask.h:4920:std::mutex _logMx;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\CMakeLists.txt:10:test_threading.cpp
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\CMakeLists.txt:16:target_link_libraries(litecask_test PRIVATE libexternal litecask Threads::Threads)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\README.md:74:Example of testing with ASAN (Linux):
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\README.md:76:cd build-asan
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\README.md:77:cmake -DCMAKE_BUILD_TYPE=Debug -DENABLE_ASAN=1 ..
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\README.md:82:Example of testing with TSAN (Linux):
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\README.md:84:cd build-tsan
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\README.md:85:cmake -DCMAKE_BUILD_TYPE=Debug -DENABLE_TSAN=1 ..
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\README.md:87:TSAN_OPTIONS="suppressions=../ci/tsan_suppression.supp" ./bin/litecask_test sanity benchmark
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_basic.cpp:29:#include <atomic>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_basic.cpp:33:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_basic.cpp:492:std::this_thread::sleep_for(std::chrono::milliseconds(150));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_basic.cpp:494:CHECK_LE(store.getCounters().mergeCycleQty.load(), 4);  // Loose qty test because gdb and ASAN can be slow
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_benchmark.cpp:30:#include <atomic>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_benchmark.cpp:35:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_benchmark.cpp:70:workerThread(int workerId, Datastore* store, uint16_t keySize, uint32_t valueSize, int readPercentage, int operationQty, bool forcedSync)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_benchmark.cpp:121:baseBenchmark(const lcString& descr, Datastore& store, int threadQty, uint16_t keySize, int valueSize, int readPercentage, int operationQty,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_benchmark.cpp:124:std::vector<std::thread> threadList;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_benchmark.cpp:125:threadList.reserve(threadQty);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_benchmark.cpp:132:for (int threadNbr = 0; threadNbr < threadQty; ++threadNbr) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_benchmark.cpp:133:threadList.push_back(std::thread(&workerThread, threadNbr, &store, keySize, valueSize, readPercentage, operationQty, forcedSync));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_benchmark.cpp:135:for (std::thread& t : threadList) t.join();
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_benchmark.cpp:142:fprintf(gBenchmarkFileHandle, "%s, %d, %d, %d, %d, %d, %" PRIu64 ", %d, %f\n", descr.c_str(), threadQty, keySize, valueSize,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_benchmark.cpp:145:printf("    %8s T=%02d K=%4d V=%5d Read=%3d%% -> %6.3f Mop/s    (cache hit=%5.1f%%)\n", descr.c_str(), threadQty, keySize, valueSize,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_benchmark.cpp:146:readPercentage, (double)operationQty * threadQty / (double)durationUs, 100. * hitRatio);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_benchmark.cpp:164:fprintf(gBenchmarkFileHandle, "#Descr, ThreadQty, KeySize, ValueSize, ReadPercent, OperationQty, DurationUs, ForcedWriteSync\n");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_benchmark.cpp:189:constexpr int      threadQty    = 5;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_benchmark.cpp:206:baseBenchmark("Debug test", store, threadQty, keySize, valueSize, readPercent, batchQty, false);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_benchmark.cpp:210:TEST_CASE("2-Benchmark: Monothread performance")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_benchmark.cpp:221:setup("monothread");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_benchmark.cpp:223:// Fixed value size tests, 1 thread
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_benchmark.cpp:243:baseBenchmark("Monothread", store, 1, fs.keySize, fs.valueSize, readPercent, batchQty, false);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_benchmark.cpp:250:TEST_CASE("2-Benchmark: Multithread performance")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_benchmark.cpp:255:setup("multithread");
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_benchmark.cpp:263:// Zipfian distribution for value size, and multithread
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_benchmark.cpp:274:for (int threadQty = 1; threadQty <= 15; ++threadQty) {
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_benchmark.cpp:275:for (int readPercent : readPercents) { baseBenchmark("Multithread", store, threadQty, 8, 256, readPercent, batchQty, false); }
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_benchmark.cpp:325:std::this_thread::sleep_for(std::chrono::milliseconds(100));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_cache.cpp:27:#include <atomic>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_cache.cpp:30:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_cache.cpp:156:std::this_thread::sleep_for(std::chrono::milliseconds(50));
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_keydir.cpp:138:printf("  > KeyDir lookup benchmark (%d table size, keySize=%d, 1 thread, %2.0f%% table load):\n", mapSize, KeySize,
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_main.cpp:32:#include <mutex>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_main.cpp:60:std::mutex            mutex;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_main.cpp:153:std::lock_guard<std::mutex> lock(mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_main.cpp:168:std::lock_guard<std::mutex> lock(mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_main.cpp:175:std::lock_guard<std::mutex> lock(mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_main.cpp:186:std::lock_guard<std::mutex> lock(mutex);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_main.h:51:static thread_local uint64_t lastValue = 14695981039346656037ULL;
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_threading.cpp:28:#include <thread>
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_threading.cpp:40:readThread(Datastore* store, uint32_t firstNumber, uint32_t qty)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_threading.cpp:59:writeThread(Datastore* store, uint32_t firstNumber, uint32_t qty)
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_threading.cpp:74:TEST_SUITE("Multithreading")
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_threading.cpp:79:const char* databasePath = "/tmp/litecask_test/threading";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_threading.cpp:88:std::thread rt(readThread, &store, firstNumber, qty);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_threading.cpp:89:std::thread wt(writeThread, &store, firstNumber, qty);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_threading.cpp:111:const char* databasePath = "/tmp/litecask_test/threading";
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_threading.cpp:121:std::thread rt(readThread, &store, firstNumber, qty);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_threading.cpp:122:std::thread wt1(writeThread, &store, firstNumber, qty);
+C:\Users\mydehsim\Documents\001_Projeler\003_deepCpp\cpp17_repos\litecask\lib\ut\test_threading.cpp:123:std::thread wt2(writeThread, &store, firstNumber, qty);
